@@ -4788,6 +4788,21 @@ body.loading-s {
   -webkit-text-fill-color: #ffffff !important;
 }
 
+/* Remove white space after footer on product pages */
+.footer__bottombar {
+  margin-bottom: 0 !important;
+}
+
+body {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+html {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
 .footer__iso-logo {
     display: block;
     text-align: center;
