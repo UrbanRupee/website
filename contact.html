@@ -74,8 +74,10 @@
     <header class="header" id="header">
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand logo" href="index.html"
-            ><img src="assets/images/logo/logo.jpeg" alt="img"
+          <a class="navbar-brand logo" href="/">
+            <img
+              src="assets/images/logo/logo.jpeg"
+              alt="UrbanRupee Logo"
           /></a>
           <button
             class="navbar-toggler header-button"
@@ -90,26 +92,34 @@
           </button>
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul
+                        <ul
               class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center"
             >
               <li class="nav-item">
-                <a
-                  class="nav-link flip-animate"
-                  aria-current="page"
-                  href="index.html"
+                <a class="nav-link flip-animate" href="index.html"
                   ><span data-hover="Home">Home</span></a
                 >
               </li>
               <li class="nav-item">
                 <a class="nav-link flip-animate" href="about.html"
-                  ><span data-hover="About">About</span></a
+                  ><span data-hover="About Us">About Us</span></a
                 >
               </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="services.html"
-                  ><span data-hover="Services">Services</span></a
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="payment-services.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
                 >
+                  <span data-hover="Services">Services</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="payment-services.html">Payment Services</a></li>
+                  <li><a class="dropdown-item" href="aml-detector.html">AML Detector</a></li>
+                  <li><a class="dropdown-item" href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                </ul>
               </li>
               <li class="nav-item dropdown">
                 <a
@@ -119,31 +129,40 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span data-hover="Product">Product</span>
+                  <span data-hover="Products">Products</span>
                 </a>
                 <ul class="dropdown-menu">
                   <li><a class="dropdown-item" href="white-label-platform.html">White Label Platform</a></li>
-                  <li><a class="dropdown-item" href="payment-orchestration.html">Payment Orchestration</a></li>
-                  <li><a class="dropdown-item" href="ecommerce-enablement.html">E-commerce Enablement</a></li>
-                  <li><a class="dropdown-item" href="application-development.html">Application Development</a></li>
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="intent-upi.html">Intent UPI</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="static-intent-upi.html">Static</a></li>
+                      <li><a class="dropdown-item" href="dynamic-intent-upi.html">Dynamic Intent</a></li>
+                      <li><a class="dropdown-item" href="p2p-intent-upi.html">P2P</a></li>
+                    </ul>
+                  </li>
+                  <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
+                  <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
+                  <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
                 </ul>
               </li>
-
-              <!-- <li class="nav-item dropdown">
-                            <a class="nav-link" href="index.html" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false"> Blog
-                                <span class="nav-item__icon"><i class="las la-angle-down"></i></span></a>
-                            <ul class="dropdown-menu">
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate" href="blog.html"><span
-                                            data-hover="Blog Single">Blog Single</span></a></li>
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate"
-                                        href="blog-details.html"><span data-hover="Blog Details">Blog Details</span></a>
-                                </li>
-                            </ul>
-                        </li> -->
-
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Resources">Resources</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a class="dropdown-item" href="terms-of-service.html">Terms & Conditions</a></li>
+                </ul>
+              </li>
               <li class="nav-item active">
                 <a class="nav-link flip-animate" href="contact.html"
                   ><span data-hover="Contact">Contact</span></a
@@ -175,234 +194,184 @@
     <main class="overflow-hidden">
       <div id="smooth-wrapper">
         <div id="smooth-content">
-          <!--========================== Banner Section Start ==========================-->
-          <section class="banner__area">
-            <!-- <div class="banner__bg"><img src="assets/images/banner-bg.png" alt="img"></div> -->
+          <!--========================== Contact Page Main Section Start ==========================-->
+          <section class="contact__page" style="padding: 120px 0 80px; background: #ffffff;">
             <div class="container">
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="banner__topbar">
-                    <div class="banner__title">
-                      <h2>Get In touch <span>with us</span></h2>
-                    </div>
-                    <div class="banner__btn">
-                      <a href="index.html" class="common__btn"
-                        ><span>Back to Home</span
-                        ><span><i class="fa-solid fa-arrow-right"></i></span
-                      ></a>
-                    </div>
+              <!-- Top Heading Section -->
+              <div class="row mb-5">
+                <div class="col-lg-12 text-center">
+                  <h1 style="font-size: 3.5rem; font-weight: 700; color: #1e293b; margin-bottom: 20px; line-height: 1.2;">
+                    Connect with us
+                  </h1>
+                  <p style="font-size: 18px; color: #64748b; max-width: 700px; margin: 0 auto;">
+                    Feel free to reach out to us with any questions or inquiries you may have.
+                  </p>
+                  <div style="margin-top: 30px; display: flex; justify-content: center; gap: 8px;">
+                    <span style="display: inline-block; width: 8px; height: 8px; background: #e2e8f0; border-radius: 50%;"></span>
+                    <span style="display: inline-block; width: 8px; height: 8px; background: #e2e8f0; border-radius: 50%;"></span>
+                    <span style="display: inline-block; width: 8px; height: 8px; background: #e2e8f0; border-radius: 50%;"></span>
                   </div>
                 </div>
               </div>
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="banner__thumb">
-                    <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.9613100936094!2d77.43084697571882!3d28.600937475682045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cefc60270c197%3A0x5252304536bd7ed9!2sNX%20ONE%2C%20Techzone-4%2C%20Greater%20Noida%20West!5e0!3m2!1sen!2sin!4v1752483528846!5m2!1sen!2sin"
-                      width="100%"
-                      height="450"
-                      style="border: 0"
-                      allowfullscreen=""
-                      loading="lazy"
-                      referrerpolicy="no-referrer-when-downgrade"
-                    ></iframe>
-                  </div>
-                </div>
-              </div>
-               
-            </div>
-             
-          </section>
-          <!--========================== Banner Section End ==========================--> 
 
-          <!--========================== Contact Info Section Start ==========================-->
-          <section class="contact__info">
-            <div class="container">
-              <div class="row g-4">
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                  <div class="contact__info__single">
-                    <span><i class="fa-solid fa-phone"></i></span>
-                    <h4>Phone Number</h4>
-                    <p><a href="tel:9305697870">+91-9305697870</a></p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                  <div class="contact__info__single">
-                    <span><i class="fa-solid fa-envelope"></i></span>
-                    <h4>Email Address</h4>
-                    <p>
-                      <a href="mailto:support@urbanrupee.com"
-                        >support@urbanrupee.com</a
-                      >
-                    </p>
-                  </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                  <div class="contact__info__single">
-                    <span><i class="fa-solid fa-location-dot"></i></span>
-                    <h4>Our Location</h4>
-                    <p>
-                      NX-One, Tower 3, 2nd Floor, A208, Greater Noida, Uttar
-                      Pradesh, India, 201301
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <!--========================== Contact Info Section End ==========================-->
-
-          <!--========================== Contact Form Section Start ==========================-->
-          <section class="contact__form">
-            <div class="contact__bg">
-              <!-- <img src="assets/images/yellow-sp.png" alt="img" /> -->
-            </div>
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-12">
-                  <div
-                    class="hero__wrap__users"
-                    data-aos="fade-up-left"
-                    data-aos-delay="200"
-                    data-aos-duration="1200"
-                  >
-                    <div class="hero__wrap__users__img">
-                      <span
-                        ><img src="assets/images/hero/user-1.jpg" alt="img"
-                      /></span>
-                      <span
-                        ><img src="assets/images/hero/user-2.jpg" alt="img"
-                      /></span>
-                      <span
-                        ><img src="assets/images/hero/user-3.jpg" alt="img"
-                      /></span>
-                      <span
-                        ><img src="assets/images/hero/user-4.jpg" alt="img"
-                      /></span>
-                    </div>
-                    <div class="hero__wrap__users__title">
-                      <span>support Team</span>
-                    </div>
-                  </div>
-                  <div
-                    class="contact__form__title"
-                    data-aos="zoom-in-up"
-                    data-aos-delay="400"
-                    data-aos-duration="1400"
-                  >
-                    <h2>Contact <span>Us</span></h2>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="contact__form__main">
-                    <form id="contact-form">
-                      <div class="row g-5">
-                        <div class="col-lg-6 col-md-6">
-                          <div class="contact__form__main__single">
-                            <label
-                              for="inputName"
-                              class="form-label form--label"
-                              >Full Name</label
-                            >
-                            <input
-                              type="text"
-                              class="form-control form--control"
-                              id="inputName"
-                              name="name"
-                              placeholder="Enter Name"
-                              required
-                            />
-                          </div>
-                        </div>
-                        <div class="col-lg-6 col-md-6">
-                          <div class="contact__form__main__single">
-                            <label
-                              for="inputEmail"
-                              class="form-label form--label"
-                              >Email Address</label
-                            >
-                            <input
-                              type="email"
-                              class="form-control form--control"
-                              id="inputEmail"
-                              name="email"
-                              placeholder="Enter Email"
-                              required
-                            />
-                          </div>
-                        </div>
-                        <div class="col-lg-6 col-md-6">
-                          <div class="contact__form__main__single">
-                            <label
-                              for="inputNumber"
-                              class="form-label form--label"
-                              >Phone Number</label
-                            >
-                            <input
-                              type="text"
-                              class="form-control form--control"
-                              id="inputNumber"
-                              name="phone"
-                              placeholder="Phone Number"
-                              maxlength="15"
-                              required
-                            />
-                          </div>
-                        </div>
-                        <div class="col-lg-6 col-md-6">
-                          <div class="contact__form__main__single">
-                            <label
-                              for="inputSubject"
-                              class="form-label form--label"
-                              >Subject</label
-                            >
-                            <input
-                              type="text"
-                              class="form-control form--control"
-                              id="inputSubject"
-                              name="subject"
-                              placeholder="Enter Subject"
-                              required
-                            />
-                          </div>
-                        </div>
-                        <div class="col-lg-12">
-                          <div class="contact__form__main__single">
-                            <label
-                              for="inputMessage"
-                              class="form-label form--label"
-                              >Message</label
-                            >
-                            <textarea
-                              class="form-control form--control"
-                              id="inputMessage"
-                              name="message"
-                              placeholder="Type Message"
-                              required
-                            ></textarea>
-                          </div>
-                        </div>
-                        <div class="col-lg-12">
-                          <div class="contact__form__main__single">
-                            <button type="submit" class="common__btn">
-                              <span>Submit Now</span
-                              ><span
-                                ><i class="fa-solid fa-arrow-right"></i
-                              ></span>
-                            </button>
-                          </div>
-                        </div>
+              <!-- Two Column Layout -->
+              <div class="row g-5 align-items-start">
+                <!-- Left Column: Content -->
+                <div class="col-lg-6">
+                  <!-- Get in Touch Section -->
+                  <div class="mb-5">
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                      <div style="width: 48px; height: 48px; background: linear-gradient(135deg, #5de0e6 0%, #0078a6 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-phone" style="color: #ffffff; font-size: 20px;"></i>
                       </div>
+                      <h2 style="font-size: 2rem; font-weight: 700; color: #1e293b; margin: 0;">
+                        Get in touch
+                      </h2>
+                    </div>
+                    <p style="font-size: 16px; line-height: 1.8; color: #475569; margin-bottom: 0;">
+                      A decade+ of Payments expertise at your fingertips. Meet our team to see how UrbanRupee can improve global coverage, improve conversions, enhance customer experience, and reduce fraud.
+                    </p>
+                  </div>
+
+                 
+
+                  <!-- Contact Information -->
+                  <div style="padding: 30px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0;">
+                    <div style="margin-bottom: 20px;">
+                      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                        <i class="fa-solid fa-phone" style="color: #0078a6; font-size: 16px;"></i>
+                        <h4 style="font-size: 14px; font-weight: 600; color: #64748b; margin: 0; text-transform: uppercase; letter-spacing: 0.5px;">Phone Number</h4>
+                      </div>
+                      <p style="margin: 0; padding-left: 28px;">
+                        <a href="tel:9208443313" style="color: #1e293b; text-decoration: none; font-size: 16px; font-weight: 500;">+91 9208443313</a>
+                      </p>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                        <i class="fa-solid fa-envelope" style="color: #0078a6; font-size: 16px;"></i>
+                        <h4 style="font-size: 14px; font-weight: 600; color: #64748b; margin: 0; text-transform: uppercase; letter-spacing: 0.5px;">Email Address</h4>
+                      </div>
+                      <p style="margin: 0; padding-left: 28px;">
+                        <a href="mailto:it.support@urbanrupee.com" style="color: #1e293b; text-decoration: none; font-size: 16px; font-weight: 500;">it.support@urbanrupee.com</a>
+                      </p>
+                    </div>
+                    <div>
+                      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                        <i class="fa-solid fa-location-dot" style="color: #0078a6; font-size: 16px;"></i>
+                        <h4 style="font-size: 14px; font-weight: 600; color: #64748b; margin: 0; text-transform: uppercase; letter-spacing: 0.5px;">Our Location</h4>
+                      </div>
+                      <p style="margin: 0; padding-left: 28px; color: #1e293b; font-size: 16px; line-height: 1.6;">
+                        NX-One, Tower 3, 2nd Floor, A208, Greater Noida, Uttar Pradesh, India, 201301
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right Column: Contact Form Card -->
+                <div class="col-lg-6">
+                  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 40px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);">
+                    <form id="contact-form">
+                      <div class="mb-4">
+                        <label for="inputName" style="display: block; font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 8px;">
+                          Full Name <span style="color: #ef4444;">*</span>
+                        </label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="inputName"
+                          name="name"
+                          placeholder="Enter your full name"
+                          required
+                          style="width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; transition: all 0.3s ease;"
+                          onfocus="this.style.borderColor='#0078a6'; this.style.outline='none';"
+                          onblur="this.style.borderColor='#cbd5e1';"
+                        />
+                      </div>
+
+                      <div class="mb-4">
+                        <label for="inputEmail" style="display: block; font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 8px;">
+                          Email Address <span style="color: #ef4444;">*</span>
+                        </label>
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="inputEmail"
+                          name="email"
+                          placeholder="Enter your email address"
+                          required
+                          style="width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; transition: all 0.3s ease;"
+                          onfocus="this.style.borderColor='#0078a6'; this.style.outline='none';"
+                          onblur="this.style.borderColor='#cbd5e1';"
+                        />
+                      </div>
+
+                      <div class="mb-4">
+                        <label for="inputNumber" style="display: block; font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 8px;">
+                          Phone Number <span style="color: #ef4444;">*</span>
+                        </label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="inputNumber"
+                          name="phone"
+                          placeholder="Enter your phone number"
+                          maxlength="15"
+                          required
+                          style="width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; transition: all 0.3s ease;"
+                          onfocus="this.style.borderColor='#0078a6'; this.style.outline='none';"
+                          onblur="this.style.borderColor='#cbd5e1';"
+                        />
+                      </div>
+
+                      <div class="mb-4">
+                        <label for="inputSubject" style="display: block; font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 8px;">
+                          Subject <span style="color: #ef4444;">*</span>
+                        </label>
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="inputSubject"
+                          name="subject"
+                          placeholder="Enter subject"
+                          required
+                          style="width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; transition: all 0.3s ease;"
+                          onfocus="this.style.borderColor='#0078a6'; this.style.outline='none';"
+                          onblur="this.style.borderColor='#cbd5e1';"
+                        />
+                      </div>
+
+                      <div class="mb-4">
+                        <label for="inputMessage" style="display: block; font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 8px;">
+                          Message <span style="color: #ef4444;">*</span>
+                        </label>
+                        <textarea
+                          class="form-control"
+                          id="inputMessage"
+                          name="message"
+                          placeholder="Type your message here"
+                          rows="5"
+                          required
+                          style="width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; resize: vertical; transition: all 0.3s ease; font-family: inherit;"
+                          onfocus="this.style.borderColor='#0078a6'; this.style.outline='none';"
+                          onblur="this.style.borderColor='#cbd5e1';"
+                        ></textarea>
+                      </div>
+
+                      <button
+                        type="submit"
+                        style="width: 100%; padding: 14px 24px; background: linear-gradient(135deg, #5de0e6 0%, #0078a6 100%); color: #ffffff; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 6px -1px rgba(0, 120, 166, 0.3);"
+                        onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 12px -1px rgba(0, 120, 166, 0.4)';"
+                        onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 6px -1px rgba(0, 120, 166, 0.3)';"
+                      >
+                        Submit Now
+                      </button>
                     </form>
                   </div>
                 </div>
               </div>
             </div>
           </section>
-          <!--========================== Contact Form Section End ==========================-->
+          <!--========================== Contact Page Main Section End ==========================-->
 
           <!-- ==================== Footer Start Here ==================== -->
           <div class="footer__menu">
@@ -423,15 +392,14 @@
                   </div>
                 </div>
 
-              <!-- Column 2: Solutions -->
+                <!-- Column 2: Services -->
                 <div class="col-md-3 col-sm-6 mb-4">
                   <div class="footer__menu__wrap__item">
-                    <h4>Solutions</h4>
+                    <h4>Services</h4>
                     <ul>
-                      <li><a href="services.html">Domestic Solutions</a></li>
-                      <li><a href="services.html">Global Solutions</a></li>
-                      <li><a href="services.html">Payment Orchestration</a></li>
-                      <li><a href="services.html">TSP/PSP Solutions</a></li>
+                      <li><a href="payment-services.html">Payment Services</a></li>
+                      <li><a href="aml-detector.html">AML Detector</a></li>
+                      <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
                     </ul>
                   </div>
                 </div>
@@ -441,109 +409,11 @@
                   <div class="footer__menu__wrap__item">
                     <h4>Products</h4>
                     <ul>
-                      <!-- <li><a href="#">Cashier System</a></li> -->
                       <li><a href="white-label-platform.html">White Label Platform</a></li>
-                      <li><a href="payment-orchestration.html">Payment Orchestration layer</a></li>
-                      <li><a href="ecommerce-enablement.html">E-Com Enablement</a></li>
-                      <li><a href="application-development.html">Application Development</a></li>
-                    </ul>
-                  </div>
-                </div>
-
-                <!-- Social Media Icons (centered in the same row) -->
-                <div class="footer__bottombar">
-                  <div class="container">
-                    <div class="row">
-                      <div class="col-lg-12 text-center">
-                        <div class="footer__iso-logo">
-                          <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
-                        </div>
-                        <div class="footer__copy mt-2">
-                          <span>
-                            Copyright © 2025
-                            <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                            rights reserved.
-                          </span>
-                        </div>
-                        
-                        <!-- Social Media Icons -->
-                        <div class="footer__social text-center mt-3">
-                    <ul
-                      style="
-                        display: inline-flex;
-                        gap: 20px;
-                        list-style: none;
-                        padding: 0;
-                        margin: 0;
-                      "
-                    >
-                      <li>
-                        <a
-                          href="https://www.instagram.com/urbanrupee_/"
-                          target="_blank"
-                          ><i class="fa-brands fa-instagram fa-lg"></i
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.linkedin.com/company/urbanrupeex/"
-                          target="_blank"
-                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                        ></a>
-                      </li>
-                      <!-- <li>
-                        <a href="#" target="_blank"
-                          ><i class="fa-brands fa-facebook-f fa-lg"></i
-                        ></a>
-                      </li> -->
-                      <li>
-                        <a href="https://x.com/urbanrupee" target="_blank"
-                          ><i class="fa-brands fa-twitter fa-lg"></i
-                        ></a>
-                      </li>
-                            <li>
-                              <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
-                          ><i class="fa-brands fa-youtube fa-lg"></i
-                              ></a>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--<div class="col-12 mt-3">
-                  <div class="footer__social text-center">
-                    <ul
-                      style="
-                        display: inline-flex;
-                        gap: 20px;
-                        list-style: none;
-                        padding: 0;
-                        margin: 0;
-                      "
-                    >
-                      <li>
-                        <a
-                          href="https://www.instagram.com/urbanrupee_/"
-                          target="_blank"
-                          ><i class="fa-brands fa-instagram fa-lg"></i
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.linkedin.com/company/urbanrupeex/"
-                          target="_blank"
-                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                        ></a>
-                      </li>
-                      
-                      <li>
-                        <a href="https://x.com/urbanrupee" target="_blank"
-                          ><i class="fa-brands fa-twitter fa-lg"></i
-                        ></a>
-                      </li>
-                      <
+                      <li><a href="intent-upi.html">Intent UPI</a></li>
+                      <li><a href="custom-checkout.html">Custom Checkout</a></li>
+                      <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
+                      <li><a href="payment-orchestration.html">Orchestration</a></li>
                     </ul>
                   </div>
                 </div>
@@ -555,6 +425,9 @@
             <div class="container">
               <div class="row">
                 <div class="col-lg-12 text-center">
+                  <div class="footer__iso-logo">
+                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  </div>
                   <div class="footer__copy mt-2">
                     <span>
                       Copyright © 2025
@@ -562,13 +435,48 @@
                       rights reserved.
                     </span>
                   </div>
-                  <div class="footer__iso-logo">
-                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  
+                  <!-- Social Media Icons -->
+                  <div class="footer__social text-center mt-3">
+                    <ul
+                      style="
+                        display: inline-flex;
+                        gap: 20px;
+                        list-style: none;
+                        padding: 0;
+                        margin: 0;
+                      "
+                    >
+                      <li>
+                        <a
+                          href="https://www.instagram.com/urbanrupee_/"
+                          target="_blank"
+                          ><i class="fa-brands fa-instagram fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.linkedin.com/company/urbanrupeex/"
+                          target="_blank"
+                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://x.com/urbanrupee" target="_blank"
+                          ><i class="fa-brands fa-twitter fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
+                          ><i class="fa-brands fa-youtube fa-lg"></i
+                        ></a>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>
             </div>
-          </div>-->
+          </div>
           <!-- ==================== Footer End Here ==================== -->
         </div>
       </div>

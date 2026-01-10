@@ -63,8 +63,10 @@
     <header class="header" id="header">
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand logo" href="index.html"
-            ><img src="assets/images/logo/logo.jpeg" alt="img"
+          <a class="navbar-brand logo" href="/">
+            <img
+              src="assets/images/logo/logo.jpeg"
+              alt="UrbanRupee Logo"
           /></a>
           <button
             class="navbar-toggler header-button"
@@ -79,26 +81,34 @@
           </button>
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul
+                        <ul
               class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center"
             >
               <li class="nav-item">
-                <a
-                  class="nav-link flip-animate"
-                  aria-current="page"
-                  href="index.html"
+                <a class="nav-link flip-animate" href="index.html"
                   ><span data-hover="Home">Home</span></a
                 >
               </li>
               <li class="nav-item active">
                 <a class="nav-link flip-animate" href="about.html"
-                  ><span data-hover="About">About</span></a
+                  ><span data-hover="About Us">About Us</span></a
                 >
               </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="services.html"
-                  ><span data-hover="Services">Services</span></a
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="payment-services.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
                 >
+                  <span data-hover="Services">Services</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="payment-services.html">Payment Services</a></li>
+                  <li><a class="dropdown-item" href="aml-detector.html">AML Detector</a></li>
+                  <li><a class="dropdown-item" href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                </ul>
               </li>
               <li class="nav-item dropdown">
                 <a
@@ -108,31 +118,40 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span data-hover="Product">Product</span>
+                  <span data-hover="Products">Products</span>
                 </a>
                 <ul class="dropdown-menu">
                   <li><a class="dropdown-item" href="white-label-platform.html">White Label Platform</a></li>
-                  <li><a class="dropdown-item" href="payment-orchestration.html">Payment Orchestration</a></li>
-                  <li><a class="dropdown-item" href="ecommerce-enablement.html">E-commerce Enablement</a></li>
-                  <li><a class="dropdown-item" href="application-development.html">Application Development</a></li>
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="intent-upi.html">Intent UPI</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="static-intent-upi.html">Static</a></li>
+                      <li><a class="dropdown-item" href="dynamic-intent-upi.html">Dynamic Intent</a></li>
+                      <li><a class="dropdown-item" href="p2p-intent-upi.html">P2P</a></li>
+                    </ul>
+                  </li>
+                  <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
+                  <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
+                  <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
                 </ul>
               </li>
-
-              <!-- <li class="nav-item dropdown">
-                            <a class="nav-link" href="index.html" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false"> Blog
-                                <span class="nav-item__icon"><i class="las la-angle-down"></i></span></a>
-                            <ul class="dropdown-menu">
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate" href="blog.html"><span
-                                            data-hover="Blog Single">Blog Single</span></a></li>
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate"
-                                        href="blog-details.html"><span data-hover="Blog Details">Blog Details</span></a>
-                                </li>
-                            </ul>
-                        </li> -->
-
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Resources">Resources</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a class="dropdown-item" href="terms-of-service.html">Terms & Conditions</a></li>
+                </ul>
+              </li>
               <li class="nav-item">
                 <a class="nav-link flip-animate" href="contact.html"
                   ><span data-hover="Contact">Contact</span></a
@@ -164,114 +183,139 @@
     <main class="overflow-hidden">
       <div id="smooth-wrapper">
         <div id="smooth-content">
-          <!--========================== Banner Section Start ==========================-->
-          <section class="banner__area">
-            <!-- <div class="banner__bg"><img src="assets/images/banner-bg.png" alt="img"></div> -->
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="banner__topbar">
-                    <div class="banner__title">
-                      <h2>Let's Talk <span>About Us!</span></h2>
-                    </div>
-                    <div class="banner__btn">
-                      <a href="index.html" class="common__btn"
-                        ><span>Back to Home</span
-                        ><span><i class="fa-solid fa-arrow-right"></i></span
-                      ></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="col-lg-12">
-                  <div class="banner__thumb">
-                    <video autoplay muted loop>
-                      <source
-                        src="assets/images/hero.mp4"
-                        type="video/mp4"
-                      />
-                    </video>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <!--========================== Banner Section End ==========================-->
-
           <!--========================== About Details Section Start ==========================-->
-          <section class="about__details">
+          <section class="about__details" style="padding: 140px 0 80px 0; margin-top: 0;">
             <div class="container">
-              <div class="row">
+              <div class="row mb-5">
+                <div class="col-lg-12 text-center">
+                  <h2 class="section-title-modern" data-aos="fade-up" data-aos-duration="1200">About UrbanRupee</h2>
+                  <p class="section-subtitle-modern" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200" style="max-width: 800px; margin: 0 auto;">
+                    At UrbanRupee, we believe that payments are more than just transactions they are the lifeblood of every business, the bridge between ideas and growth, and the foundation for building trust with customers.
+                  </p>
+                </div>
+              </div>
+              
+              <div class="row mb-5">
+                <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
+                  <div class="about__details__content" style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                    <div class="mb-4">
+                      <i class="las la-rocket" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 20px; font-size: 24px; font-weight: 600;">Our Vision</h3>
+                    <p style="line-height: 1.8; color: #4a5568; font-size: 16px;">
+                      We are a next-generation fintech platform dedicated to transforming the way businesses accept, manage, and move money domestically. Founded with a vision to simplify and modernize payments, UrbanRupee combines advanced technology, deep financial expertise, and a customer-first approach to create solutions that are secure, scalable, and reliable.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
+                  <div class="about__details__content" style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                    <div class="mb-4">
+                      <i class="las la-users" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 20px; font-size: 24px; font-weight: 600;">Our Mission</h3>
+                    <p style="line-height: 1.8; color: #4a5568; font-size: 16px;">
+                      Our platform empowers businesses, fintechs, marketplaces, and enterprises to focus on what matters most: growth, innovation, and delivering exceptional experiences to their customers. We make payments simple, intelligent, and accessible for businesses of all sizes.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row mb-5">
                 <div class="col-lg-12">
-                  <div class="about__details__wrap">
-                    <div class="about__details__label">
-                      <div class="footer__subs__label about-label">
-                        <div class="footer__subs__shr">
-                          <img
-                            src="assets/images/logo/favicon.jpeg"
-                            alt="img"
-                          />
-                          <div class="footer__circle__text">
-                            <!-- <p>We are best for your daily payment & bill pa</p> -->
-                          </div>
-                        </div>
+                  <div class="about__details__content" style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: 50px; border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2);" data-aos="fade-up" data-aos-duration="1200">
+                    <h3 style="margin-bottom: 30px; font-size: 28px; font-weight: 600; text-align: center;">Comprehensive Payment Solutions</h3>
+                    <p style="line-height: 1.9; color: #2d3748; font-size: 17px; text-align: center; max-width: 1000px; margin: 0 auto;">
+                      We offer a comprehensive suite of solutions, including domestic payments, payment orchestration, white-label platforms, e-commerce enablement, TSP/PSP capabilities, end-to-end application development, POS machines, brand vouchers, prepaid cards, and white-label prepaid cards. Each of our offerings is designed to integrate seamlessly, providing businesses with the tools and intelligence they need to optimize operations, improve success rates, and scale effortlessly.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Solutions Grid -->
+              <div class="row mb-5">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
+                  <div style="background: #fff; padding: 35px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+                    <div class="mb-3">
+                      <i class="las la-store" style="font-size: 42px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 15px; font-size: 20px; font-weight: 600;">POS Solutions</h4>
+                    <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
+                      UrbanRupee's POS solutions empower businesses to accept payments in-store, online, or on the go, providing secure, fast, and reliable transaction processing.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                  <div style="background: #fff; padding: 35px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+                    <div class="mb-3">
+                      <i class="las la-gift" style="font-size: 42px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 15px; font-size: 20px; font-weight: 600;">Brand Vouchers</h4>
+                    <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
+                      Our brand vouchers enable businesses to engage customers and drive loyalty through customizable gift and reward programs.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
+                  <div style="background: #fff; padding: 35px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+                    <div class="mb-3">
+                      <i class="las la-credit-card" style="font-size: 42px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 15px; font-size: 20px; font-weight: 600;">Prepaid Cards</h4>
+                    <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
+                      With prepaid cards and white-label prepaid cards, we offer flexible solutions for employee benefits, corporate disbursements, and customer rewards.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Security Section -->
+              <div class="row mb-5">
+                <div class="col-lg-12">
+                  <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);" data-aos="fade-up" data-aos-duration="1200">
+                    <div class="row align-items-center">
+                      <div class="col-lg-2 text-center mb-4 mb-lg-0">
+                        <i class="las la-shield-alt" style="font-size: 64px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                      </div>
+                      <div class="col-lg-10">
+                        <h3 style="margin-bottom: 20px; font-size: 26px; font-weight: 600;">Security, Compliance & Trust</h3>
+                        <p style="line-height: 1.9; color: #2d3748; font-size: 17px;">
+                          Security, compliance, and trust are at the core of everything we do. UrbanRupee's infrastructure is built with enterprise-grade security controls, regulatory alignment, and robust risk management frameworks. Whether handling high-volume transactions, processing prepaid solutions, or managing sensitive financial data, our clients can rely on UrbanRupee to provide secure and uninterrupted payment experiences.
+                        </p>
                       </div>
                     </div>
-                    <div class="about__details__content">
-                      <p>
-                        At <strong>UrbanRupee</strong>,
-                        <br />
-                        We are more than just a payment service provider. We are
-                        a technology partner empowering businesses to scale
-                        effortlessly in the digital payment ecosystem.
-                      </p>
-                      <br />
-                      <p>
-                        As a leading
-                        <strong>PSP (Payment Service Provider)</strong> and
-                        <strong>TSP (Technology Service Provider)</strong>, we
-                        specialize in offering comprehensive, innovative, and
-                        secure payment solutions tailored to businesses of all
-                        sizes across the globe. Whether you are a startup aiming
-                        for rapid growth or an established enterprise seeking
-                        robust payment infrastructure, we have the expertise and
-                        technology to support you.
-                      </p>
-                      <br />
-                      <p>
-                        Our mission is simple: to simplify and enhance the way
-                        businesses accept, manage, and optimize payments. From
-                        card payments, net banking, UPI, wallets, and
-                        international solutions to customized orchestration
-                        platforms, we provide the flexibility and reach
-                        businesses need.
-                      </p>
+                  </div>
+                </div>
+              </div>
 
-                      <p>
-                        Driven by a customer-first approach and backed by
-                        advanced technology, our solutions are designed to
-                        improve conversion rates, reduce operational
-                        complexities, and deliver seamless user experiences. We
-                        help businesses stay ahead in the fast-paced fintech
-                        landscape with agility, security, and innovation at
-                        their core.
-                      </p>
-                      <br />
-                      <p>
-                        At <strong>UrbanRupee</strong>, we believe in building
-                        lasting partnerships. Our team works closely with each
-                        client, providing end-to-end support from integration to
-                        ongoing optimization so they can focus on growth while
-                        we manage their payment infrastructure.
-                      </p>
-                      <br />
-                      <p>
-                        <strong
-                          >Empowering businesses worldwide, one payment at a
-                          time.</strong
-                        >
-                      </p>
+              <!-- Mission Statement -->
+              <div class="row">
+                <div class="col-lg-12">
+                  <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.15), rgba(0, 120, 166, 0.15)); padding: 50px; border-radius: 16px; text-align: center; border: 2px solid rgba(93, 224, 230, 0.3);" data-aos="fade-up" data-aos-duration="1200">
+                    <div class="mb-4">
+                      <i class="las la-lightbulb" style="font-size: 56px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                    </div>
+                    <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600;">Our Commitment</h3>
+                    <p style="line-height: 1.9; color: #2d3748; font-size: 18px; max-width: 900px; margin: 0 auto;">
+                      Our mission is to make payments simple, intelligent, and accessible for businesses of all sizes. We are committed to driving innovation in the fintech space by delivering products and services that reduce complexity, streamline operations, and empower businesses to thrive in an increasingly digital economy.
+                    </p>
+                    <p style="line-height: 1.9; color: #2d3748; font-size: 18px; max-width: 900px; margin: 25px auto 0;">
+                      At UrbanRupee, we do not just provide technology, we partner with businesses to create financial solutions that scale, innovate, and inspire. Our team of fintech experts, technologists, and operations professionals work relentlessly to ensure that every transaction, every integration, and every interaction adds value to our clients' business and their customers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Final Statement -->
+              <div class="row mt-5">
+                <div class="col-lg-12 text-center">
+                  <div style="padding: 40px 20px;" data-aos="fade-up" data-aos-duration="1200">
+                    <p style="font-size: 22px; line-height: 1.8; color: #2d3748; font-weight: 500; max-width: 1000px; margin: 0 auto;">
+                      With UrbanRupee, businesses gain more than a payments platform,they gain a trusted partner dedicated to their growth, equipped with the tools, expertise, and vision to help them succeed in the modern financial landscape. We are here to enable businesses to move faster, operate smarter, and create experiences that customers love.
+                    </p>
+                    <div class="mt-4">
+                      <h2 style="font-size: 32px; font-weight: 700; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        UrbanRupee: Simplifying Payments. Empowering Growth.
+                      </h2>
                     </div>
                   </div>
                 </div>
@@ -320,8 +364,8 @@
           <!--========================== About Mission Section End ==========================-->
 
           <!--========================== About Feature Section Start ==========================-->
-          <section class="about__feature">
-            <!--<div class="about__fsp">
+          <!--<section class="about__feature">
+            <div class="about__fsp">
               <img src="assets/images/yellow-sp.png" alt="img" />
             </div>
             <div class="about__fsp2">
@@ -329,7 +373,7 @@
             </div>
             <div class="about__fsp3">
               <img src="assets/images/wave-sp.png" alt="img" />
-            </div> -->
+            </div> 
             <div class="container">
               <div class="row">
                 <div class="col-lg-12">
@@ -342,7 +386,7 @@
                       Our Awesome <span>Features</span>
                     </h2>
                     <a
-                      href="services.html"
+                      href="payment-services.html"
                       class="common__btn"
                       data-aos="fade-down-right"
                       data-aos-delay="200"
@@ -371,25 +415,13 @@
                         </p>
                         <ul>
                           <li>
-                            <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
-                            >Boots customer trust & conversation
+                            Boots customer trust & conversation
                           </li>
                           <li>
-                            <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
-                            >Faster cash flow
+                            Faster cash flow
                           </li>
                           <li>
-                            <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
-                            >Seamless payment experience for Indian customers
+                            Seamless payment experience for Indian customers
                           </li>
                         </ul>
                       </div>
@@ -413,23 +445,17 @@
                         <ul>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Expand business globally
                           </li>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Receive payments from any country
                           </li>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Grow your international customer base easily
                           </li>
                         </ul>
@@ -454,23 +480,17 @@
                         <ul>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Higher success rates
                           </li>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Lower transaction costs
                           </li>
                           <li>
                             <span
-                              ><img
-                                src="assets/images/about/star.png"
-                                alt="img" /></span
+                              ></span
                             >Simplified payment management from a single
                             platform
                           </li>
@@ -481,7 +501,7 @@
                 </div>
               </div>
             </div>
-          </section>
+          </section>-->
           <!--========================== About Feature Section End ==========================-->
 
           <!--========================== Testimonial Section Start ==========================-->
@@ -683,12 +703,11 @@
                 <!-- Column 2: Solutions -->
                 <div class="col-md-3 col-sm-6 mb-4">
                   <div class="footer__menu__wrap__item">
-                    <h4>Solutions</h4>
+                    <h4>Services</h4>
                     <ul>
-                      <li><a href="services.html">Domestic Solutions</a></li>
-                      <li><a href="services.html">Global Solutions</a></li>
-                      <li><a href="services.html">Payment Orchestration</a></li>
-                      <li><a href="services.html">TSP/PSP Solutions</a></li>
+                      <li><a href="payment-services.html">Payment Services</a></li>
+                      <li><a href="aml-detector.html">AML Detector</a></li>
+                      <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
                     </ul>
                   </div>
                 </div>
@@ -697,78 +716,81 @@
                 <div class="col-md-3 col-sm-6 mb-4">
                   <div class="footer__menu__wrap__item">
                     <h4>Products</h4>
-                    <ul>
-                      <!-- <li><a href="#">Cashier System</a></li> -->
-                      <li><a href="white-label-platform.html">White Label Platform</a></li>
-                      <li><a href="payment-orchestration.html">Payment Orchestration layer</a></li>
-                      <li><a href="ecommerce-enablement.html">E-Com Enablement</a></li>
-                      <li><a href="application-development.html">Application Development</a></li>
+              <ul>
+                <li><a href="white-label-platform.html">White Label Platform</a></li>
+                <li><a href="intent-upi.html">Intent UPI</a></li>
+                <li><a href="custom-checkout.html">Custom Checkout</a></li>
+                <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
+                <li><a href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__bottombar">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12 text-center">
+                  <div class="footer__iso-logo">
+                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  </div>
+                  <div class="footer__copy mt-2">
+                    <span>
+                      Copyright © 2025
+                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
+                      rights reserved.
+                    </span>
+                  </div>
+                  
+                  <!-- Social Media Icons -->
+                  <div class="footer__social text-center mt-3">
+                    <ul
+                      style="
+                        display: inline-flex;
+                        gap: 20px;
+                        list-style: none;
+                        padding: 0;
+                        margin: 0;
+                      "
+                    >
+                      <li>
+                        <a
+                          href="https://www.instagram.com/urbanrupee_/"
+                          target="_blank"
+                          ><i class="fa-brands fa-instagram fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.linkedin.com/company/urbanrupeex/"
+                          target="_blank"
+                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
+                        ></a>
+                      </li>
+                      <!-- <li>
+                        <a href="#" target="_blank"
+                          ><i class="fa-brands fa-facebook-f fa-lg"></i
+                        ></a>
+                      </li> -->
+                      <li>
+                        <a href="https://x.com/urbanrupee" target="_blank"
+                          ><i class="fa-brands fa-twitter fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
+                          ><i class="fa-brands fa-youtube fa-lg"></i
+                        ></a>
+                      </li>
+                      
                     </ul>
                   </div>
                 </div>
-
-                <div class="footer__bottombar">
-                  <div class="container">
-                    <div class="row">
-                      <div class="col-lg-12 text-center">
-                        <div class="footer__iso-logo">
-                          <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
-                        </div>
-                        <div class="footer__copy mt-2">
-                          <span>
-                            Copyright © 2025
-                            <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                            rights reserved.
-                          </span>
-                        </div>
-                        
-                        <!-- Social Media Icons -->
-                        <div class="footer__social text-center mt-3">
-                          <ul
-                            style="
-                              display: inline-flex;
-                              gap: 20px;
-                              list-style: none;
-                              padding: 0;
-                              margin: 0;
-                            "
-                          >
-                            <li>
-                              <a
-                                href="https://www.instagram.com/urbanrupee_/"
-                                target="_blank"
-                                ><i class="fa-brands fa-instagram fa-lg"></i
-                              ></a>
-                            </li>
-                            <li>
-                              <a
-                                href="https://www.linkedin.com/company/urbanrupeex/"
-                                target="_blank"
-                                ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                              ></a>
-                            </li>
-                            <!-- <li>
-                              <a href="#" target="_blank"
-                                ><i class="fa-brands fa-facebook-f fa-lg"></i
-                              ></a>
-                            </li> -->
-                            <li>
-                              <a href="https://x.com/urbanrupee" target="_blank"
-                                ><i class="fa-brands fa-twitter fa-lg"></i
-                              ></a>
-                            </li>
-                            <li>
-                              <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
-                                ><i class="fa-brands fa-youtube fa-lg"></i
-                              ></a>
-                            </li>
-                            
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              </div>
+            </div>
+          </div>
 
                 <!-- Social Media Icons (centered in the same row) --->
                 <!--<div class="col-12 mt-3">
@@ -804,25 +826,6 @@
                       </li>
                       
                     </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="footer__bottombar">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-12 text-center">
-                  <div class="footer__copy mt-2">
-                    <span>
-                      Copyright © 2025
-                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                      rights reserved.
-                    </span>
-                  </div>
-                  <div class="footer__iso-logo">
-                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
                   </div>
                 </div>
               </div>

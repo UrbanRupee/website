@@ -74,8 +74,10 @@
     <header class="header" id="header">
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand logo" href="index.html"
-            ><img src="assets/images/logo/logo.png" alt="img"
+          <a class="navbar-brand logo" href="/">
+            <img
+              src="assets/images/logo/logo.jpeg"
+              alt="UrbanRupee Logo"
           /></a>
           <button
             class="navbar-toggler header-button"
@@ -90,59 +92,75 @@
           </button>
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul
+                        <ul
               class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center"
             >
               <li class="nav-item">
-                <a
-                  class="nav-link flip-animate"
-                  aria-current="page"
-                  href="index.html"
+                <a class="nav-link flip-animate" href="index.html"
                   ><span data-hover="Home">Home</span></a
                 >
               </li>
               <li class="nav-item">
                 <a class="nav-link flip-animate" href="about.html"
-                  ><span data-hover="About">About</span></a
+                  ><span data-hover="About Us">About Us</span></a
                 >
               </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="services.html"
-                  ><span data-hover="Services">Services</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="payment.html"
-                  ><span data-hover="Payment">Payment</span></a
-                >
-              </li>
-              <li class="nav-item dropdown active">
+              <li class="nav-item dropdown">
                 <a
-                  class="nav-link"
-                  href="index.html"
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="payment-services.html"
                   role="button"
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  Blog
-                  <span class="nav-item__icon"
-                    ><i class="las la-angle-down"></i></span
-                ></a>
+                  <span data-hover="Services">Services</span>
+                </a>
                 <ul class="dropdown-menu">
-                  <li class="dropdown-menu__list">
-                    <a
-                      class="dropdown-item dropdown-menu__link flip-animate"
-                      href="blog.html"
-                      ><span data-hover="Blog Single">Blog Single</span></a
-                    >
+                  <li><a class="dropdown-item" href="payment-services.html">Payment Services</a></li>
+                  <li><a class="dropdown-item" href="aml-detector.html">AML Detector</a></li>
+                  <li><a class="dropdown-item" href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Products">Products</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="white-label-platform.html">White Label Platform</a></li>
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="intent-upi.html">Intent UPI</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="static-intent-upi.html">Static</a></li>
+                      <li><a class="dropdown-item" href="dynamic-intent-upi.html">Dynamic Intent</a></li>
+                      <li><a class="dropdown-item" href="p2p-intent-upi.html">P2P</a></li>
+                    </ul>
                   </li>
-                  <li class="dropdown-menu__list">
-                    <a
-                      class="dropdown-item dropdown-menu__link flip-animate"
-                      href="blog-details.html"
-                      ><span data-hover="Blog Details">Blog Details</span></a
-                    >
-                  </li>
+                  <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
+                  <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
+                  <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown active">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Resources">Resources</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a class="dropdown-item" href="terms-of-service.html">Terms & Conditions</a></li>
                 </ul>
               </li>
               <li class="nav-item">
@@ -177,20 +195,17 @@
       <div id="smooth-wrapper">
         <div id="smooth-content">
           <!--========================== Banner Section Start ==========================-->
-          <section class="banner__area">
-            <div class="banner__bg">
-              <img src="assets/images/banner-bg.png" alt="img" />
-            </div>
+          <section class="banner__area blog-banner">
             <div class="container">
               <div class="row">
                 <div class="col-lg-12">
                   <div class="banner__topbar">
                     <div class="banner__title">
-                      <h2>From our <span>Blog</span></h2>
+                      <h2>UrbanRupee <span>Blog</span></h2>
                     </div>
                     <div class="banner__btn">
-                      <a href="index.html" class="common__btn"
-                        ><span>Back to Home</span
+                      <a href="blog.html" class="common__btn"
+                        ><span>Back to Blog</span
                         ><span><i class="fa-solid fa-arrow-right"></i></span
                       ></a>
                     </div>
@@ -202,7 +217,7 @@
                   <div class="banner__thumb">
                     <img
                       src="assets/images/blog/blog-details-thumb1.jpg"
-                      alt="img"
+                      alt="Blog Post"
                     />
                   </div>
                 </div>
@@ -213,9 +228,6 @@
 
           <!--========================== Blog Details Section Start ==========================-->
           <section class="blog__details">
-            <div class="blog__details__sp">
-              <img src="assets/images/yellow-sp.png" alt="img" />
-            </div>
             <div class="container">
               <div class="row">
                 <div class="col-lg-12">
@@ -223,113 +235,60 @@
                     <div class="blog__details__wrap__sidebar">
                       <ul>
                         <li>
+                          <a href="https://www.linkedin.com/company/urbanrupeex/" target="_blank"
+                            ><i class="fa-brands fa-linkedin-in"></i
+                          ></a>
+                        </li>
+                        <li>
+                          <a href="https://x.com/urbanrupee" target="_blank"
+                            ><i class="fa-brands fa-x-twitter"></i
+                          ></a>
+                        </li>
+                        <li>
                           <a href="https://www.facebook.com/" target="_blank"
                             ><i class="fa-brands fa-facebook-f"></i
                           ></a>
                         </li>
                         <li>
-                          <a href="https://www.linkedin.com/" target="_blank"
-                            ><i class="fa-brands fa-linkedin-in"></i
-                          ></a>
-                        </li>
-                        <li>
-                          <a href="https://x.com/" target="_blank"
-                            ><i class="fa-brands fa-x-twitter"></i
-                          ></a>
-                        </li>
-                        <li>
-                          <a href="https://www.instagram.com/" target="_blank"
+                          <a href="https://www.instagram.com/urbanrupee_/" target="_blank"
                             ><i class="fa-brands fa-instagram"></i
                           ></a>
                         </li>
                       </ul>
-                      <h4>Share this post</h4>
+                      <h4>Share</h4>
                     </div>
                     <div class="blog__details__wrap__main">
                       <div class="blog__details__wrap__main__content">
                         <span>Jan 13, 2025</span>
                         <h1>
-                          printing and typesetting industry. Lorem has been when
-                          an unknown
+                          Payment Orchestration: Maximizing Acceptance Rates for Global Merchants
                         </h1>
                         <p>
-                          We love to bring designs to life as a developer & I
-                          aim to do this using whatever front end tools
-                          necessary my preferred tools are more modern
-                          JavaScript libraries like React.js but I like to use
-                          whatever is best for the website need. there are
-                          several reason why a business would consider a
-                          rebrands doesn't necessarily mean the business has
-                          been unsuccessful. yriam was first trained as a
-                          sculptor in Montreal and then in Helsinki, Finland.
-                          She is now based in Quebec but works for clients all
-                          around the globe. From textile design to murals,
-                          editorial illustrations and book covers, her style is
-                          recognized by her simple and perfectly arranged shapes
-                          as well as her rich and vibrant color palette.
-                          Striking pewter studded epaulettes silver zips inner
-                          drawstring waist channel urban edge single-breasted
-                          jacket.
+                          In today's global marketplace, merchants face the challenge of optimizing payment acceptance rates across multiple payment service providers (PSPs) and regions. Payment orchestration has emerged as a critical solution for businesses looking to maximize their transaction success rates while reducing complexity and costs.
                         </p>
                         <p>
-                          Always ready to push the boundaries, especially when
-                          it comes to our own platform, Our analytical eye
-                          create a site that was visually engaging and also
-                          optimised for maximum performance. It also perfectly
-                          reflects the journey to help it tell a story to
-                          increase its understanding and drive action. To create
-                          a site that was visually engaging for maximum
-                          performance.
+                          At UrbanRupee, we understand that every failed transaction represents lost revenue and a potential customer churn. Our payment orchestration platform leverages intelligent routing algorithms and real-time analytics to ensure that each transaction is processed through the most optimal payment gateway, significantly improving acceptance rates and customer satisfaction.
                         </p>
                         <div class="blog__details__quote">
                           <p>
-                            elements and pseudo-class selectors can be chained
-                            with other pseudon classes and pseudo For example,
-                            the following will add a comes to our own platform,
-                            Our analytical eye create a site that was visually
-                            engaging and also optimised
+                            Payment orchestration isn't just about routing transactions—it's about creating a seamless, intelligent payment infrastructure that adapts to changing market conditions and maximizes revenue opportunities for merchants.
                           </p>
                         </div>
                         <p>
-                          Finland. She is now based in Quebec but works for
-                          clients all around the globe. From textile design to
-                          murals, editorial illustrations and book covers, her
-                          style is recognized by her simple and perfectly
-                          arranged shapes as well as her rich and vibrant color
-                          palette. Striking pewter studded epaulettes silver
-                          zips inner drawstring waist channel urban edge
-                          single-breasted jacket.
+                          The key to successful payment orchestration lies in understanding the unique characteristics of each transaction—from the customer's location and payment method to the merchant's industry and transaction amount. By analyzing these factors in real-time, our platform automatically selects the best PSP for each transaction, ensuring optimal success rates.
                         </p>
                         <p>
-                          Always ready to push the boundaries, especially when
-                          it comes to our own platform, Our analytical eye
-                          create a site that was visually engaging and also
-                          optimised for maximum performance. It also perfectly
-                          reflects
+                          Our advanced machine learning algorithms continuously learn from transaction patterns, adapting routing strategies to maximize acceptance rates. This dynamic approach ensures that merchants always benefit from the most up-to-date optimization strategies, regardless of changing market conditions or new payment methods.
                         </p>
                         <img
                           src="assets/images/blog/blog-details-small-thumb1.jpg"
-                          alt="img"
+                          alt="Payment Orchestration Platform"
                         />
                         <p>
-                          JavaScript libraries like React.js but I like to use
-                          whatever is best for the website need. there are
-                          several reason why a business would consider a
-                          rebrands doesn't necessarily mean the business has
-                          been unsuccessful. yriam was first trained as a
-                          sculptor in Montreal and then in Helsinki, Finland.
-                          She is now based in Quebec but works for clients all
-                          around the globe. From textile design to murals,
-                          editorial illustrations and book covers, her style is
-                          recognized by her simple and perfectly arranged
-                          shapes.
+                          Beyond routing optimization, payment orchestration provides merchants with comprehensive insights into their payment performance. Real-time dashboards and detailed analytics help businesses understand transaction patterns, identify bottlenecks, and make data-driven decisions to further improve their payment infrastructure.
                         </p>
                         <p>
-                          unsuccessful. yriam was first trained as a sculptor in
-                          Montreal and then in Helsinki, Finland. She is now
-                          based in Quebec but works for clients here, content
-                          here', making it look like readable English. Many
-                          desktop publishing.
+                          As the payment landscape continues to evolve, merchants who invest in robust payment orchestration solutions will be better positioned to compete in the global marketplace. By maximizing acceptance rates and reducing payment friction, businesses can significantly improve their bottom line while providing customers with the seamless payment experiences they expect.
                         </p>
                       </div>
                       <div class="blog__details__comment">
@@ -558,7 +517,7 @@
               <img src="assets/images/footer/fs-2.png" alt="img" />
             </div>
             <div class="footer__sp3">
-              <img src="assets/images/footer/star.png" alt="img" />
+              
             </div>
             <div class="container">
               <div class="row">
@@ -611,85 +570,117 @@
                 </div>
               </div>
             </div>
-            <div class="footer__menu">
-              <div class="container">
-                <div class="row">
-                  <div class="col-lg-12">
-                    <div class="footer__menu__wrap">
-                      <div class="footer__menu__wrap__item">
-                        <ul>
-                          <li><a href="about.html">About Us</a></li>
-                          <li>
-                            <span><i class="fa-solid fa-circle"></i></span>
-                          </li>
-                          <li><a href="services.html">Our services</a></li>
-                          <li>
-                            <span><i class="fa-solid fa-circle"></i></span>
-                          </li>
-                          <li><a href="contact.html">Contact</a></li>
-                        </ul>
-                      </div>
-                      <div class="footer__menu__wrap__item">
-                        <ul>
-                          <li>
-                            <a href="privacy-policy.html">Privacy policy</a>
-                          </li>
-                          <li>
-                            <span><i class="fa-solid fa-circle"></i></span>
-                          </li>
-                          <li>
-                            <a href="terms-of-Service.html"
-                              >Terms & conditions</a
-                            >
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
+          <div class="footer__menu">
+            <div class="container">
+              <div class="row justify-content-center text-center">
+                <!-- Column 1: Company -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                  <div class="footer__menu__wrap__item">
+                    <h4>Company</h4>
+                    <ul>
+                      <li><a href="#">Our Team</a></li>
+                      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                      <li>
+                        <a href="terms-of-service.html">Terms & Conditions</a>
+                      </li>
+                      <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Column 2: Solutions -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                  <div class="footer__menu__wrap__item">
+                    <h4>Services</h4>
+                    <ul>
+                      <li><a href="payment-services.html">Payment Services</a></li>
+                      <li><a href="aml-detector.html">AML Detector</a></li>
+                      </a></li>
+                      <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Column 3: Products -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                  <div class="footer__menu__wrap__item">
+                    <h4>Products</h4>
+                    <ul>
+                <li><a href="white-label-platform.html">White Label Platform</a></li>
+                <li><a href="intent-upi.html">Intent UPI</a></li>
+                <li><a href="custom-checkout.html">Custom Checkout</a></li>
+                <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
+                <li><a href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="footer__bottombar">
-              <div class="container">
-                <div class="row">
-                  <div class="col-lg-12">
-                    <div class="footer__bottombar__wrap">
-                      <div class="footer__social">
-                        <ul>
-                          <li>
-                            <a href="https://www.facebook.com/"
-                              ><i class="fa-brands fa-facebook-f"></i
-                              >Facebook</a
-                            >
-                          </li>
-                          <li>
-                            <a href="https://www.instagram.com/"
-                              ><i class="fa-brands fa-instagram"></i
-                              >Instagram</a
-                            >
-                          </li>
-                          <li>
-                            <a href="https://www.linkedin.com/"
-                              ><i class="fa-brands fa-linkedin-in"></i
-                              >Linkedin</a
-                            >
-                          </li>
-                        </ul>
-                      </div>
-                      <div class="footer__copy">
-                        <span
-                          >Copyright © <a href="index.html">HavioTop</a> 2025.
-                          All rights reserved.</span
-                        >
-                      </div>
-                      <div class="footer__iso-logo">
-                        <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
-                      </div>
-                    </div>
+          </div>
+
+          <div class="footer__bottombar">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12 text-center">
+                  <div class="footer__iso-logo">
+                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  </div>
+                  <div class="footer__copy mt-2">
+                    <span>
+                      Copyright © 2025
+                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
+                      rights reserved.
+                    </span>
+                  </div>
+                  
+                  <!-- Social Media Icons -->
+                  <div class="footer__social text-center mt-3">
+                    <ul
+                      style="
+                        display: inline-flex;
+                        gap: 20px;
+                        list-style: none;
+                        padding: 0;
+                        margin: 0;
+                      "
+                    >
+                      <li>
+                        <a
+                          href="https://www.instagram.com/urbanrupee_/"
+                          target="_blank"
+                          ><i class="fa-brands fa-instagram fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.linkedin.com/company/urbanrupeex/"
+                          target="_blank"
+                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
+                        ></a>
+                      </li>
+                      <!-- <li>
+                        <a href="#" target="_blank"
+                          ><i class="fa-brands fa-facebook-f fa-lg"></i
+                        ></a>
+                      </li> -->
+                      <li>
+                        <a href="https://x.com/urbanrupee" target="_blank"
+                          ><i class="fa-brands fa-twitter fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.youtube.com/@urbanrupee.1"
+                          target="_blank"
+                          ><i class="fa-brands fa-youtube fa-lg"></i
+                        ></a>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>
             </div>
+          </div>
           </footer>
           <!-- ==================== Footer End Here ==================== -->
         </div>

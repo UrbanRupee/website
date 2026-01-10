@@ -29,6 +29,51 @@
     <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <!-- Main css -->
     <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+      /* Banner Section Responsive Styles */
+      @media (max-width: 991px) {
+        .banner__area {
+          padding-top: 120px !important;
+          padding-bottom: 50px !important;
+        }
+        .banner__topbar h2 {
+          font-size: 2.5rem !important;
+        }
+        .banner__topbar p {
+          font-size: 1rem !important;
+        }
+      }
+      @media (max-width: 767px) {
+        .banner__area {
+          padding-top: 100px !important;
+          padding-bottom: 40px !important;
+        }
+        .banner__topbar {
+          flex-direction: column !important;
+          align-items: flex-start !important;
+        }
+        .banner__topbar h2 {
+          font-size: 2rem !important;
+        }
+        .banner__btn {
+          width: 100%;
+        }
+        .banner__btn .common__btn {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+      @media (max-width: 575px) {
+        .banner__topbar h2 {
+          font-size: 1.75rem !important;
+        }
+      }
+      /* Button Hover Effect */
+      .banner__btn .common__btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(93, 224, 230, 0.4) !important;
+      }
+    </style>
   </head>
 
   <body>
@@ -74,8 +119,10 @@
     <header class="header" id="header">
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand logo" href="index.html"
-            ><img src="assets/images/logo/logo.jpeg" alt="img"
+          <a class="navbar-brand logo" href="/">
+            <img
+              src="assets/images/logo/logo.jpeg"
+              alt="UrbanRupee Logo"
           /></a>
           <button
             class="navbar-toggler header-button"
@@ -90,26 +137,34 @@
           </button>
 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul
+                        <ul
               class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center"
             >
               <li class="nav-item">
-                <a
-                  class="nav-link flip-animate"
-                  aria-current="page"
-                  href="index.html"
+                <a class="nav-link flip-animate" href="index.html"
                   ><span data-hover="Home">Home</span></a
                 >
               </li>
               <li class="nav-item">
                 <a class="nav-link flip-animate" href="about.html"
-                  ><span data-hover="About">About</span></a
+                  ><span data-hover="About Us">About Us</span></a
                 >
               </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="services.html"
-                  ><span data-hover="Services">Services</span></a
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="payment-services.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
                 >
+                  <span data-hover="Services">Services</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="payment-services.html">Payment Services</a></li>
+                  <li><a class="dropdown-item" href="aml-detector.html">AML Detector</a></li>
+                  <li><a class="dropdown-item" href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                </ul>
               </li>
               <li class="nav-item dropdown">
                 <a
@@ -119,29 +174,40 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span data-hover="Product">Product</span>
+                  <span data-hover="Products">Products</span>
                 </a>
                 <ul class="dropdown-menu">
                   <li><a class="dropdown-item" href="white-label-platform.html">White Label Platform</a></li>
-                  <li><a class="dropdown-item" href="payment-orchestration.html">Payment Orchestration</a></li>
-                  <li><a class="dropdown-item" href="ecommerce-enablement.html">E-commerce Enablement</a></li>
-                  <li><a class="dropdown-item" href="application-development.html">Application Development</a></li>
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="intent-upi.html">Intent UPI</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="static-intent-upi.html">Static</a></li>
+                      <li><a class="dropdown-item" href="dynamic-intent-upi.html">Dynamic Intent</a></li>
+                      <li><a class="dropdown-item" href="p2p-intent-upi.html">P2P</a></li>
+                    </ul>
+                  </li>
+                  <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
+                  <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
+                  <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
                 </ul>
               </li>
-              <!-- <li class="nav-item dropdown">
-                            <a class="nav-link" href="index.html" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false"> Blog
-                                <span class="nav-item__icon"><i class="las la-angle-down"></i></span></a>
-                            <ul class="dropdown-menu">
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate" href="blog.html"><span
-                                            data-hover="Blog Single">Blog Single</span></a></li>
-                                <li class="dropdown-menu__list"><a
-                                        class="dropdown-item dropdown-menu__link flip-animate"
-                                        href="blog-details.html"><span data-hover="Blog Details">Blog Details</span></a>
-                                </li>
-                            </ul>
-                        </li> -->
+              <li class="nav-item dropdown active">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Resources">Resources</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a class="dropdown-item" href="terms-of-service.html">Terms & Conditions</a></li>
+                </ul>
+              </li>
               <li class="nav-item">
                 <a class="nav-link flip-animate" href="contact.html"
                   ><span data-hover="Contact">Contact</span></a
@@ -174,17 +240,21 @@
       <div id="smooth-wrapper">
         <div id="smooth-content">
           <!--========================== Banner Section Start ==========================-->
-          <section class="banner__area">
-            <!-- <div class="banner__bg"><img src="assets/images/banner-bg.png" alt="img"></div> -->
-            <div class="container">
-              <div class="row">
+          <section class="banner__area" style="padding-top: 140px; padding-bottom: 60px; background: linear-gradient(135deg, rgba(93, 224, 230, 0.05), rgba(0, 120, 166, 0.05)); position: relative; overflow: hidden;">
+            <div class="container" style="position: relative; z-index: 1;">
+              <div class="row align-items-center">
                 <div class="col-lg-12">
-                  <div class="banner__topbar">
+                  <div class="banner__topbar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
                     <div class="banner__title">
-                      <h2>Our Privacy <span>Policy</span></h2>
+                      <h2 style="font-size: 3.5rem; font-weight: 700; color: #1e293b; margin: 0; line-height: 1.2;">
+                        Our Privacy <span style="background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Policy</span>
+                      </h2>
+                      <p style="font-size: 1.125rem; color: #64748b; margin-top: 16px; margin-bottom: 0; max-width: 600px;">
+                        Your privacy is important to us. Learn how we collect, use, and protect your information
+                      </p>
                     </div>
-                    <div class="banner__btn">
-                      <a href="index.html" class="common__btn"
+                    <div class="banner__btn" style="margin-top: 0;">
+                      <a href="index.html" class="common__btn" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, #5de0e6, #0078a6); color: #ffffff; border-radius: 8px; text-decoration: none; font-weight: 500; transition: transform 0.3s ease, box-shadow 0.3s ease; box-shadow: 0 4px 15px rgba(93, 224, 230, 0.3);"
                         ><span>Back to Home</span
                         ><span><i class="fa-solid fa-arrow-right"></i></span
                       ></a>
@@ -192,6 +262,8 @@
                   </div>
                 </div>
               </div>
+            </div>
+          </section>
               <div class="row">
                 <!-- <div class="col-lg-12">
                   <div class="banner__thumb">
@@ -229,7 +301,7 @@
                               aria-expanded="true"
                               aria-controls="collapseOne"
                             >
-                              <span></span>
+                              
                               Privacy Policy
                             </button>
                           </h2>
@@ -242,58 +314,37 @@
                               <ul>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />Introduction</a
+                                    >Introduction</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />Data We Collect</a
+                                    >Data We Collect</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />How We Use Your Data</a
+                                    >How We Use Your Data</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />Data Sharing</a
+                                    >Data Sharing</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />Security</a
+                                    >Security</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />Cookies and Tracking</a
+                                    >Cookies and Tracking</a
                                   >
                                 </li>
                                 <li>
                                   <a href="#"
-                                    ><img
-                                      src="assets/images/star.png"
-                                      alt="img"
-                                    />User Rights</a
+                                    >User Rights</a
                                   >
                                 </li>
                               </ul>
@@ -460,12 +511,11 @@
                 <!-- Column 2: Solutions -->
                 <div class="col-md-3 col-sm-6 mb-4">
                   <div class="footer__menu__wrap__item">
-                    <h4>Solutions</h4>
+                    <h4>Services</h4>
                     <ul>
-                      <li><a href="services.html">Domestic Solutions</a></li>
-                      <li><a href="services.html">Global Solutions</a></li>
-                      <li><a href="services.html">Payment Orchestration</a></li>
-                      <li><a href="services.html">TSP/PSP Solutions</a></li>
+                      <li><a href="payment-services.html">Payment Services</a></li>
+                      <li><a href="aml-detector.html">AML Detector</a></li>
+                      <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
                     </ul>
                   </div>
                 </div>
@@ -474,19 +524,37 @@
                 <div class="col-md-3 col-sm-6 mb-4">
                   <div class="footer__menu__wrap__item">
                     <h4>Products</h4>
-                    <ul>
-                      <!-- <li><a href="#">Cashier System</a></li> -->
-                      <li><a href="white-label-platform.html">White Label Platform</a></li>
-                      <li><a href="payment-orchestration.html">Payment Orchestration layer</a></li>
-                      <li><a href="ecommerce-enablement.html">E-Com Enablement</a></li>
-                      <li><a href="application-development.html">Application Development</a></li>
-                    </ul>
+              <ul>
+                <li><a href="white-label-platform.html">White Label Platform</a></li>
+                <li><a href="intent-upi.html">Intent UPI</a></li>
+                <li><a href="custom-checkout.html">Custom Checkout</a></li>
+                <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
+                <li><a href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
                   </div>
                 </div>
 
-                <!-- Social Media Icons (centered in the same row) -->
-                <div class="col-12 mt-3">
-                  <div class="footer__social text-center">
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__bottombar">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12 text-center">
+                  <div class="footer__iso-logo">
+                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  </div>
+                  <div class="footer__copy mt-2">
+                    <span>
+                      Copyright © 2025
+                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
+                      rights reserved.
+                    </span>
+                  </div>
+                  
+                  <!-- Social Media Icons -->
+                  <div class="footer__social text-center mt-3">
                     <ul
                       style="
                         display: inline-flex;
@@ -521,30 +589,13 @@
                         ></a>
                       </li>
                       <li>
-                        <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
+                        <a
+                          href="https://www.youtube.com/@urbanrupee.1"
+                          target="_blank"
                           ><i class="fa-brands fa-youtube fa-lg"></i
                         ></a>
                       </li>
                     </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="footer__bottombar">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-12 text-center">
-                  <div class="footer__copy mt-2">
-                    <span>
-                      Copyright © 2025
-                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                      rights reserved.
-                    </span>
-                  </div>
-                  <div class="footer__iso-logo">
-                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
                   </div>
                 </div>
               </div>

@@ -26,8 +26,10 @@
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
           <a class="navbar-brand logo" href="/">
-            <img src="assets/images/logo/logo.jpeg" alt="img" style="width: 500px" />
-          </a>
+            <img
+              src="assets/images/logo/logo.jpeg"
+              alt="UrbanRupee Logo"
+          /></a>
           <button
             class="navbar-toggler header-button"
             type="button"
@@ -40,15 +42,34 @@
             <span id="hiddenNav"><i class="las la-bars"></i></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center">
+                        <ul
+              class="navbar-nav nav-menu ms-auto me-auto align-items-lg-center"
+            >
               <li class="nav-item">
-                <a class="nav-link flip-animate" aria-current="page" href="index.html"><span data-hover="Home">Home</span></a>
+                <a class="nav-link flip-animate" href="index.html"
+                  ><span data-hover="Home">Home</span></a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link flip-animate" href="about.html"><span data-hover="About">About</span></a>
+                <a class="nav-link flip-animate" href="about.html"
+                  ><span data-hover="About Us">About Us</span></a
+                >
               </li>
-              <li class="nav-item">
-                <a class="nav-link flip-animate" href="services.html"><span data-hover="Services">Services</span></a>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="payment-services.html"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Services">Services</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="payment-services.html">Payment Services</a></li>
+                  <li><a class="dropdown-item" href="aml-detector.html">AML Detector</a></li>
+                  <li><a class="dropdown-item" href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
+                </ul>
               </li>
               <li class="nav-item dropdown active">
                 <a
@@ -58,17 +79,44 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  <span data-hover="Product">Product</span>
+                  <span data-hover="Products">Products</span>
                 </a>
                 <ul class="dropdown-menu">
                   <li><a class="dropdown-item" href="white-label-platform.html">White Label Platform</a></li>
-                  <li><a class="dropdown-item" href="payment-orchestration.html">Payment Orchestration</a></li>
-                  <li><a class="dropdown-item" href="ecommerce-enablement.html">E-commerce Enablement</a></li>
-                  <li><a class="dropdown-item" href="application-development.html">Application Development</a></li>
+                  <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="intent-upi.html">Intent UPI</a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="static-intent-upi.html">Static</a></li>
+                      <li><a class="dropdown-item" href="dynamic-intent-upi.html">Dynamic Intent</a></li>
+                      <li><a class="dropdown-item" href="p2p-intent-upi.html">P2P</a></li>
+                    </ul>
+                  </li>
+                  <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
+                  <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
+                  <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle flip-animate"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span data-hover="Resources">Resources</span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                  <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                  <li><a class="dropdown-item" href="privacy-policy.html">Privacy Policy</a></li>
+                  <li><a class="dropdown-item" href="terms-of-service.html">Terms & Conditions</a></li>
                 </ul>
               </li>
               <li class="nav-item">
-                <a class="nav-link flip-animate" href="contact.html"><span data-hover="Contact">Contact</span></a>
+                <a class="nav-link flip-animate" href="contact.html"
+                  ><span data-hover="Contact">Contact</span></a
+                >
               </li>
             </ul>
             <div class="navbar__widgets">
@@ -81,37 +129,214 @@
       </div>
     </header>
 
-    <main class="overflow-hidden" style="padding: 80px 0;">
-      <div class="container">
-        <div class="payment__feature__single">
-          <div class="row g-5 align-items-center">
-            <div class="col-lg-5 col-md-5">
-              <div class="payment__feature__left">
-                <div class="feature__main__thumb">
-                  <div class="feature__main__thumb__inner">
-                    <img src="assets/images/payment/whitelabel.png" alt="White label illustration" />
+    <main class="overflow-hidden">
+      <!-- Hero Section -->
+      <section style="padding: 140px 0 80px 0; background: linear-gradient(135deg, rgba(93, 224, 230, 0.05), rgba(0, 120, 166, 0.05));">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-lg-12 text-center">
+              <h1 class="section-title-modern" data-aos="fade-up" data-aos-duration="1200" style="font-size: 42px; margin-bottom: 20px;">White Label Payment Platform</h1>
+              <p class="section-subtitle-modern" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200" style="max-width: 1000px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #4a5568;">
+                UrbanRupee's White Label Payment Platform is a comprehensive, end-to-end payment solution designed to help businesses launch their own branded payment ecosystem quickly, securely, and at scale. Built for fintech startups, enterprises, platforms, and institutions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Content Section -->
+      <section style="padding: 80px 0;">
+        <div class="container">
+          <!-- Complete Solution Section -->
+          <div class="row mb-5">
+            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
+              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                <div class="mb-4">
+                  <i class="las la-layer-group" style="font-size: 56px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                </div>
+                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">End-to-End Payment Solution</h3>
+                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
+                  The solution eliminates the need to develop complex payment infrastructure while giving complete control over branding, customer experience, and business workflows. With UrbanRupee, businesses can offer payment acceptance, collections, and payouts under their own brand, powered by a robust backend that manages the entire payment lifecycle.
+                </p>
+                <div class="row mt-4">
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Payment Acceptance & Collections</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Complete Payment Lifecycle Management</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Full Brand Control</span>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-lg-7 col-md-7">
-              <div class="payment__feature__right">
-                <h4>White Label Platform</h4>
-                <p>
-                  Build your own branded solution with our white label platform. Urbanrupee offers ready to launch infrastructure that allows you
-                  to operate under your brand with full control. No need to develop everything from scratch. Focus on growth and let us handle
-                  the backend.
+            <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
+              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                <div class="mb-4">
+                  <i class="las la-cogs" style="font-size: 56px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                </div>
+                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">Comprehensive Platform Features</h3>
+                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
+                  The platform supports seamless onboarding, transaction processing, settlement management, refunds, reconciliation, and reporting enabling businesses to operate as a full-fledged payment provider without the technical and regulatory burden. Ready-to-deploy payment infrastructure supports multiple payment methods and channels with custom workflows and operational rules.
                 </p>
-                <ul>
-                  <li><img src="assets/images/payment/star.png" alt="icon" />Scalable Architecture</li>
-                  <li><img src="assets/images/payment/star.png" alt="icon" />Fully Brandable</li>
-                  <li><img src="assets/images/payment/star.png" alt="icon" />Quick Deployment</li>
-                </ul>
+                <div class="row mt-4">
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-user-plus" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Seamless Onboarding</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-sync" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Settlement & Reconciliation</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-chart-bar" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Real-time Reporting</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Customization & Visibility Section -->
+          <div class="row mb-5">
+            <div class="col-lg-12">
+              <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: 60px; border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2);" data-aos="fade-up" data-aos-duration="1200">
+                <div class="row align-items-center">
+                  <div class="col-lg-2 text-center mb-4 mb-lg-0">
+                    <i class="las la-sliders-h" style="font-size: 72px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                  </div>
+                  <div class="col-lg-10">
+                    <h3 style="margin-bottom: 25px; font-size: 32px; font-weight: 600; color: #2d3748;">Customization & Real-time Visibility</h3>
+                    <p style="line-height: 1.9; color: #2d3748; font-size: 17px; margin-bottom: 20px;">
+                      Businesses can configure custom workflows, define operational rules, and design user journeys that align with their business model. Custom dashboards and reporting tools provide real-time visibility into transactions, settlements, and performance metrics, empowering teams with actionable insights and operational control.
+                    </p>
+                    <div class="row mt-4">
+                      <div class="col-md-4 mb-3">
+                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                          <i class="las la-project-diagram" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Custom Workflows</h5>
+                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Configure to your needs</p>
+                        </div>
+                      </div>
+                      <div class="col-md-4 mb-3">
+                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                          <i class="las la-tachometer-alt" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Custom Dashboards</h5>
+                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Real-time visibility</p>
+                        </div>
+                      </div>
+                      <div class="col-md-4 mb-3">
+                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                          <i class="las la-chart-line" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Performance Metrics</h5>
+                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Actionable insights</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security & Scalability Section -->
+          <div class="row mb-5">
+            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
+              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                <div class="mb-4">
+                  <i class="las la-shield-alt" style="font-size: 56px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                </div>
+                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">Security & Compliance</h3>
+                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
+                  Security and compliance are deeply embedded into the UrbanRupee white label platform. Enterprise-grade security controls, data protection mechanisms, and continuous monitoring ensure that sensitive payment information remains protected at all times. Built-in compliance frameworks reduce risk, simplify audits, and help businesses operate confidently in regulated environments.
+                </p>
+                <div class="row mt-4">
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-lock" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Enterprise-Grade Security</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-eye" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Continuous Monitoring</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-certificate" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Built-in Compliance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
+              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
+                <div class="mb-4">
+                  <i class="las la-expand-arrows-alt" style="font-size: 56px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                </div>
+                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">Scalable & Modular Architecture</h3>
+                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
+                  Designed for scalability and long-term growth, the platform leverages a modular and API-driven architecture that allows businesses to extend functionality as they evolve. Whether integrating additional payment services, expanding into new markets, or supporting higher transaction volumes, UrbanRupee's white label platform adapts seamlessly to growing business needs.
+                </p>
+                <div class="row mt-4">
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-plug" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">API-Driven Architecture</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-puzzle-piece" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Modular Design</span>
+                    </div>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                      <i class="las la-rocket" style="font-size: 20px; color: #5de0e6;"></i>
+                      <span style="color: #2d3748; font-weight: 500;">Seamless Growth</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Benefits Section -->
+          <div class="row">
+            <div class="col-lg-12">
+              <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: 50px; border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2); text-align: center;" data-aos="fade-up" data-aos-duration="1200">
+                <div class="mb-4">
+                  <i class="las la-lightbulb" style="font-size: 64px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                </div>
+                <h3 style="margin-bottom: 25px; font-size: 32px; font-weight: 600; color: #2d3748;">Focus on What Matters Most</h3>
+                <p style="line-height: 1.9; color: #2d3748; font-size: 18px; max-width: 900px; margin: 0 auto;">
+                  By handling the complexity of technology, security, and payment operations behind the scenes, UrbanRupee enables businesses to focus on what matters most building their brand, acquiring customers, and driving innovation. The White Label Payment Platform empowers organizations to launch faster, scale smarter, and deliver trusted payment experiences under their own identity.
+                </p>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- Footer -->
@@ -131,12 +356,11 @@
           </div>
           <div class="col-md-3 col-sm-6 mb-4">
             <div class="footer__menu__wrap__item">
-              <h4>Solutions</h4>
+              <h4>Services</h4>
               <ul>
-                <li><a href="services.html">Domestic Solutions</a></li>
-                <li><a href="services.html">Global Solutions</a></li>
-                <li><a href="services.html">Payment Orchestration</a></li>
-                <li><a href="services.html">TSP/PSP Solutions</a></li>
+                <li><a href="payment-services.html">Payment Services</a></li>
+                <li><a href="aml-detector.html">AML Detector</a></li>
+                      <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
               </ul>
             </div>
           </div>
@@ -145,20 +369,11 @@
               <h4>Products</h4>
               <ul>
                 <li><a href="white-label-platform.html">White Label Platform</a></li>
-                <li><a href="payment-orchestration.html">Payment Orchestration layer</a></li>
-                <li><a href="ecommerce-enablement.html">E-Com Enablement</a></li>
-                <li><a href="application-development.html">Application Development</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-12 mt-3">
-            <div class="footer__social text-center">
-              <ul style="display: inline-flex; gap: 20px; list-style: none; padding: 0; margin: 0;">
-                <li><a href="https://www.instagram.com/urbanrupee_/" target="_blank"><i class="fa-brands fa-instagram fa-lg"></i></a></li>
-                <li><a href="https://www.linkedin.com/company/urbanrupeex/" target="_blank"><i class="fa-brands fa-linkedin-in fa-lg"></i></a></li>
-                <li><a href="https://x.com/urbanrupee" target="_blank"><i class="fa-brands fa-twitter fa-lg"></i></a></li>
-                <li><a href="https://www.youtube.com/@urbanrupee.1" target="_blank"><i class="fa-brands fa-youtube fa-lg"></i></a></li>
-              </ul>
+                <li><a href="intent-upi.html">Intent UPI</a></li>
+                <li><a href="custom-checkout.html">Custom Checkout</a></li>
+                <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
+                <li><a href="payment-orchestration.html">Orchestration</a></li>
+                </ul>
             </div>
           </div>
         </div>

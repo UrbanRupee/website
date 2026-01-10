@@ -331,6 +331,64 @@
   });
   // ========================= AOS Js End =====================
 
+  // ========================= Nested Dropdown Js Start =====================
+  // Handle nested dropdown menus - allow navigation and submenu expansion
+  // Don't prevent navigation - allow links to work normally
+  $(document).on('click', '.dropdown-submenu > .dropdown-toggle', function(e) {
+    // Allow navigation to proceed - don't prevent default
+    // The submenu will show on hover, but clicking should navigate to the page
+    // Only prevent if we're specifically trying to toggle (which we're not)
+  });
+
+  // Ensure all dropdown links work
+  $(document).on('click', '.dropdown-menu .dropdown-item', function(e) {
+    // Allow navigation - don't prevent default unless it's a toggle
+    if (!$(this).hasClass('dropdown-toggle') || $(this).parent().hasClass('dropdown-submenu')) {
+      // Allow normal navigation
+      var href = $(this).attr('href');
+      if (href && href !== '#' && href !== 'javascript:void(0)') {
+        // Navigation will proceed normally
+      }
+    }
+  });
+
+  // Handle hover for desktop - show submenu on hover
+  $(document).on('mouseenter', '.dropdown-submenu', function() {
+    if (window.innerWidth > 991) {
+      var $menu = $(this).find('.dropdown-menu');
+      $(this).addClass('show');
+      $menu.show();
+    }
+  });
+
+  $(document).on('mouseleave', '.dropdown-submenu', function() {
+    if (window.innerWidth > 991) {
+      var $this = $(this);
+      setTimeout(function() {
+        if (!$this.is(':hover') && !$this.find('.dropdown-menu').is(':hover')) {
+          $this.find('.dropdown-menu').hide();
+          $this.removeClass('show');
+        }
+      }, 200);
+    }
+  });
+
+  // Ensure submenu items are clickable and navigate properly
+  $(document).on('click', '.dropdown-submenu .dropdown-menu .dropdown-item', function(e) {
+    // Allow navigation to proceed normally - don't prevent default
+    e.stopPropagation(); // Prevent closing parent dropdown but allow navigation
+  });
+
+  // Close nested dropdowns when clicking outside
+  $(document).on('click', function(e) {
+    if (!$(e.target).closest('.dropdown-submenu').length && 
+        !$(e.target).closest('.dropdown-menu').length &&
+        !$(e.target).closest('.nav-item.dropdown').length) {
+      $('.dropdown-submenu').removeClass('show');
+      $('.dropdown-submenu .dropdown-menu').hide();
+    }
+  });
+  // ========================= Nested Dropdown Js End =====================
 
   // ========================= GSAP Js Start =====================
 
