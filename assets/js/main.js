@@ -131,9 +131,9 @@
     navText: ['<i class="fas fa-long-arrow-alt-left"></i>', '<i class="fas fa-long-arrow-alt-right"></i>'],
     autoplay: true,
     smartSpeed: 2000,
-    autoplayTimeout: 2500,
+    autoplayTimeout: 3500,
     items: 3,
-    margin: 80,
+    margin: 50,
     slideToScroll: 1,
     center: true,
     autoplayHoverPause: true,
@@ -142,50 +142,68 @@
     responsive: {
       0: {
         items: 1,
-        stagePadding: 30,
+        stagePadding: 20,
+        margin: 20,
       },
       320: {
         items: 1,
-        stagePadding: 30,
+        stagePadding: 20,
+        margin: 25,
       },
       450: {
         items: 1,
         stagePadding: 30,
+        margin: 30,
       },
       575: {
         items: 2,
-        stagePadding: 0,
-        margin: 40,
+        stagePadding: 20,
+        margin: 30,
       },
       768: {
         items: 2,
-        stagePadding: 0,
-        margin: 50,
+        stagePadding: 20,
+        margin: 40,
       },
       992: {
         items: 2,
-        stagePadding: 0,
+        stagePadding: 30,
+        margin: 45,
       },
       1100: {
         items: 2,
+        stagePadding: 40,
+        margin: 50,
       },
       1200: {
         items: 3,
+        stagePadding: 40,
+        margin: 45,
       },
       1360: {
         items: 3,
+        stagePadding: 50,
+        margin: 50,
       },
       1449: {
         items: 3,
+        stagePadding: 50,
+        margin: 50,
       },
       1500: {
         items: 3,
+        stagePadding: 60,
+        margin: 60,
       },
       1600: {
         items: 3,
+        stagePadding: 70,
+        margin: 70,
       },
       1700: {
         items: 3,
+        stagePadding: 80,
+        margin: 80,
       }
     }
   });
@@ -332,6 +350,114 @@
   // ========================= AOS Js End =====================
 
   // ========================= Nested Dropdown Js Start =====================
+  // Keep Products (and other nav) dropdown open when moving to Custom Checkout, Hyper Checkout, Orchestration
+  $('.navbar .nav-item.dropdown .dropdown-toggle').attr('data-bs-auto-close', 'outside');
+
+  // --- Desktop: hover-based open/close so menu NEVER closes while moving cursor to menu items ---
+  var navDropdownCloseTimer = null;
+  function closeAllNavDropdowns() {
+    $('.navbar .nav-item.dropdown .dropdown-toggle').each(function() {
+      var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance(this);
+      if (dd) dd.hide();
+    });
+  }
+  function showNavDropdown($navItem) {
+    var $toggle = $navItem.find('.dropdown-toggle').eq(0);
+    if ($toggle.length) {
+      var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getOrCreateInstance($toggle[0]);
+      if (dd) dd.show();
+    }
+  }
+  function closeOtherNavDropdowns($exceptNavItem) {
+    closingFromOutsideClick = true;
+    $('.navbar .nav-item.dropdown').each(function() {
+      if ($(this).is($exceptNavItem)) return;
+      var $t = $(this).find('.dropdown-toggle').eq(0);
+      var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($t[0]);
+      if (dd) dd.hide();
+    });
+    setTimeout(function() { closingFromOutsideClick = false; }, 0);
+  }
+  $(document).on('mouseenter', '.navbar .nav-item.dropdown', function() {
+    if (window.innerWidth <= 991) return;
+    clearTimeout(navDropdownCloseTimer);
+    navDropdownCloseTimer = null;
+    var $nav = $(this);
+    closeOtherNavDropdowns($nav);
+    showNavDropdown($nav);
+  });
+  $(document).on('mouseleave', '.navbar .nav-item.dropdown', function() {
+    if (window.innerWidth <= 991) return;
+    var $nav = $(this);
+    navDropdownCloseTimer = setTimeout(function() {
+    if (!$nav.find('.dropdown-toggle').is(':hover') && !$nav.find('.dropdown-menu').is(':hover')) {
+      var $t = $nav.find('.dropdown-toggle').eq(0);
+      var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($t[0]);
+      if (dd) dd.hide();
+    }
+    navDropdownCloseTimer = null;
+    }, 200);
+  });
+  $(document).on('mouseenter', '.navbar .nav-item.dropdown .dropdown-menu', function() {
+    if (window.innerWidth <= 991) return;
+    clearTimeout(navDropdownCloseTimer);
+    navDropdownCloseTimer = null;
+  });
+  $(document).on('mouseleave', '.navbar .nav-item.dropdown .dropdown-menu', function() {
+    if (window.innerWidth <= 991) return;
+    var $menu = $(this);
+    var $nav = $menu.closest('.nav-item.dropdown');
+    navDropdownCloseTimer = setTimeout(function() {
+      var $t = $nav.find('.dropdown-toggle').eq(0);
+      var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($t[0]);
+      if (dd) dd.hide();
+      navDropdownCloseTimer = null;
+    }, 200);
+  });
+
+  // Block Bootstrap from closing dropdown when we're just moving the cursor (only allow our close)
+  var closingFromOutsideClick = false;
+  $(document).on('hide.bs.dropdown', function(e) {
+    if (window.innerWidth <= 991) return;
+    if (closingFromOutsideClick) return;
+    if (!$(e.target).closest('.navbar .nav-item.dropdown').length) return;
+    e.preventDefault();
+  });
+
+  // Close only when user clicks outside (or on toggle again)
+  $(document).on('click', function(e) {
+    if (window.innerWidth <= 991) return;
+    var $clicked = $(e.target).closest('.navbar .nav-item.dropdown');
+    if ($clicked.length) {
+      if ($(e.target).closest('.dropdown-menu').length) return;
+      var $toggle = $(e.target).closest('.dropdown-toggle');
+      if ($toggle.length && $toggle[0].getAttribute('aria-expanded') === 'true') {
+        closingFromOutsideClick = true;
+        var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($toggle[0]);
+        if (dd) dd.hide();
+        setTimeout(function() { closingFromOutsideClick = false; }, 0);
+      }
+      return;
+    }
+    closingFromOutsideClick = true;
+    closeAllNavDropdowns();
+    setTimeout(function() { closingFromOutsideClick = false; }, 0);
+  });
+
+  // Prevent close on scroll when cursor is in menu
+  var scrollJustHappened = false;
+  var scrollGuardTimer;
+  $(window).on('scroll', function() {
+    if (window.innerWidth <= 991) return;
+    scrollJustHappened = true;
+    clearTimeout(scrollGuardTimer);
+    scrollGuardTimer = setTimeout(function() { scrollJustHappened = false; }, 200);
+  });
+  $(document).on('hide.bs.dropdown', '.navbar .nav-item.dropdown', function(e) {
+    if (window.innerWidth <= 991) return;
+    if (scrollJustHappened) e.preventDefault();
+  });
+
   // Handle nested dropdown menus - allow navigation and submenu expansion
   // Don't prevent navigation - allow links to work normally
   $(document).on('click', '.dropdown-submenu > .dropdown-toggle', function(e) {
@@ -352,8 +478,41 @@
     }
   });
 
-  // Handle hover for desktop - show submenu on hover
+  // Handle hover for desktop - show submenu on hover (Intent UPI → Static, Dynamic, P2P)
   $(document).on('mouseenter', '.dropdown-submenu', function() {
+    if (window.innerWidth > 991) {
+      var $sub = $(this);
+      var $menu = $sub.find('> .dropdown-menu').first();
+      $sub.addClass('show');
+      $menu.addClass('show').css({ display: 'block', visibility: 'visible', opacity: '1' });
+    }
+  });
+
+  $(document).on('mouseleave', '.dropdown-submenu', function() {
+    if (window.innerWidth > 991) {
+      var $this = $(this);
+      var $menu = $this.find('> .dropdown-menu').first();
+      setTimeout(function() {
+        if (!$this.find('> .dropdown-item').is(':hover') && !$menu.is(':hover')) {
+          $menu.removeClass('show').css({ display: '', visibility: '', opacity: '' }).hide();
+          $this.removeClass('show');
+        }
+      }, 150);
+    }
+  });
+
+  // Keep submenu visible when hovering over the submenu panel (the three links)
+  $(document).on('mouseenter', '.dropdown-submenu > .dropdown-menu', function() {
+    if (window.innerWidth > 991) {
+      var $menu = $(this);
+      var $sub = $menu.closest('.dropdown-submenu');
+      $sub.addClass('show');
+      $menu.addClass('show').css({ display: 'block', visibility: 'visible', opacity: '1' }).show();
+    }
+  });
+
+  // Handle 3rd level nested dropdowns
+  $(document).on('mouseenter', '.dropdown-menu .dropdown-submenu', function() {
     if (window.innerWidth > 991) {
       var $menu = $(this).find('.dropdown-menu');
       $(this).addClass('show');
@@ -361,7 +520,7 @@
     }
   });
 
-  $(document).on('mouseleave', '.dropdown-submenu', function() {
+  $(document).on('mouseleave', '.dropdown-menu .dropdown-submenu', function() {
     if (window.innerWidth > 991) {
       var $this = $(this);
       setTimeout(function() {
@@ -369,7 +528,7 @@
           $this.find('.dropdown-menu').hide();
           $this.removeClass('show');
         }
-      }, 200);
+      }, 50);
     }
   });
 

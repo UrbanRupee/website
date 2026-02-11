@@ -3262,13 +3262,13 @@ body.loading-s {
 }
 
 .navbar-brand.logo img {
-    max-width: 9rem;
-    max-height: 3.75rem;
+    max-width: 13rem;
+    max-height: 5rem;
 }
 
 @media screen and (max-width: 991px) {
     .navbar-brand.logo img {
-        max-width: 9rem;
+        max-width: 12rem;
     }
 }
 
@@ -3456,13 +3456,25 @@ body.loading-s {
 }
 
 .navbar .navbar__widgets__btn {
-    min-width: 9.6875rem;
+    min-width: 7.5rem;
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
     -webkit-box-pack: end;
     -ms-flex-pack: end;
     justify-content: flex-end;
+}
+
+.navbar .navbar__widgets__btn .common__btn span:first-child {
+    width: 4.75rem;
+    height: 2.5rem;
+    font-size: 0.875rem;
+}
+
+.navbar .navbar__widgets__btn .common__btn span:last-child {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1rem;
 }
 
 /* ========================= Desktop Device Start ========================= */
@@ -3635,7 +3647,7 @@ body.loading-s {
 /* ========================== Laptop Device Start ========================= */
 @media (min-width: 992px) and (max-width: 1200px) {
     .navbar-brand.logo img {
-        max-width: 7rem;
+        max-width: 10.5rem;
     }
 
     .nav-menu .nav-item {
@@ -3655,7 +3667,18 @@ body.loading-s {
     }
 
     .navbar .navbar__widgets__btn {
-        min-width: 8.5625rem;
+        min-width: 7rem;
+    }
+
+    .navbar .navbar__widgets__btn .common__btn span:first-child {
+        width: 4.25rem;
+        height: 2.25rem;
+        font-size: 0.8125rem;
+    }
+
+    .navbar .navbar__widgets__btn .common__btn span:last-child {
+        width: 2.25rem;
+        height: 2.25rem;
     }
 
     .nav-menu .nav-item .nav-link {
@@ -3861,7 +3884,18 @@ body.loading-s {
     }
 
     .navbar .navbar__widgets__btn {
-        min-width: 8.5625rem;
+        min-width: 6.75rem;
+    }
+
+    .navbar .navbar__widgets__btn .common__btn span:first-child {
+        width: 4rem;
+        height: 2rem;
+        font-size: 0.75rem;
+    }
+
+    .navbar .navbar__widgets__btn .common__btn span:last-child {
+        width: 2rem;
+        height: 2rem;
     }
 
     .header.fixed-header {
@@ -4828,22 +4862,50 @@ html {
 }
 
 .footer__iso-logo {
-    display: block;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
     margin-top: 8px;
 }
 
 .footer__iso-logo img {
-    max-width: 80px;
-    height: auto;
+    height: 102px;
+    width: auto;
+    max-width: 200px;
+    max-height: 102px;
+    object-fit: contain;
     /* Show ISO logo with its original colors */
     mix-blend-mode: normal;
     filter: none;
 }
 
+.footer__iso-logo img.pcidss-logo {
+    height: 120px;
+    max-width: 235px;
+    max-height: 120px;
+}
+
+.footer__logo-divider {
+    width: 2px;
+    height: 102px;
+    background: rgba(255, 255, 255, 0.75);
+    margin: 0 18px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
 @media screen and (max-width: 575px) {
     .footer__iso-logo img {
-        max-width: 50px;
+        height: 38px;
+        max-width: 82px;
+        max-height: 38px;
+    }
+    .footer__iso-logo img.pcidss-logo {
+        height: 46px;
+        max-width: 98px;
+        max-height: 46px;
     }
 }
 
@@ -4853,7 +4915,14 @@ html {
     }
     
     .footer__iso-logo img {
-        max-width: 40px;
+        height: 30px;
+        max-width: 66px;
+        max-height: 30px;
+    }
+    .footer__iso-logo img.pcidss-logo {
+        height: 36px;
+        max-width: 78px;
+        max-height: 36px;
     }
 }
 
@@ -5107,9 +5176,9 @@ html {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: start;
-    -ms-flex-align: start;
-    align-items: flex-start;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
     -webkit-box-pack: justify;
     -ms-flex-pack: justify;
     justify-content: space-between;
@@ -5117,6 +5186,9 @@ html {
     -ms-flex-wrap: wrap;
     flex-wrap: wrap;
     margin-bottom: 4.125rem;
+    overflow: visible;
+    padding: 0.5rem 0;
+    min-height: auto;
 }
 
 @media screen and (max-width: 1199px) {
@@ -5188,45 +5260,44 @@ html {
     }
 }
 
+.banner__area .banner__title {
+    min-width: 0;
+    flex: 1 1 auto;
+    overflow: visible;
+    padding-top: 0.15em;
+    padding-bottom: 0.15em;
+}
+
 .banner__area .banner__title h2 {
-    margin-bottom: 0;
-    font-size: 6rem;
+    margin: 0;
+    padding: 0.2em 0 0;
+    font-size: clamp(1.5rem, 4vw, 2.75rem);
+    line-height: 1.4;
     text-transform: uppercase;
     font-weight: 600;
-    background: linear-gradient(90deg, #5de0e6, #0078a6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
-}
-
-@media screen and (max-width: 1399px) {
-    .banner__area .banner__title h2 {
-        font-size: 5rem;
-    }
-}
-
-@media screen and (max-width: 1199px) {
-    .banner__area .banner__title h2 {
-        font-size: 4.0625rem;
-    }
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    visibility: visible;
 }
 
 @media screen and (max-width: 991px) {
     .banner__area .banner__title h2 {
-        font-size: 3.125rem;
+        font-size: clamp(1.35rem, 3.5vw, 2rem);
     }
 }
 
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 575px) {
     .banner__area .banner__title h2 {
-        font-size: 2.25rem;
+        font-size: 1.35rem;
     }
 }
 
 .banner__area .banner__title h2 span {
     display: block;
     font-weight: 300;
+    color: rgba(255, 255, 255, 0.95);
 }
 
 .banner__area .banner__btn .common__btn span:first-child {
@@ -8075,8 +8146,8 @@ html {
     text-align: center;
     -webkit-box-shadow: 0.875rem -0.25rem 4.6875rem hsl(var(--black)/0.04);
     box-shadow: 0.875rem -0.25rem 4.6875rem hsl(var(--black)/0.04);
-    border-radius: 2.5rem;
-    padding: 9.375rem 2.5rem;
+    border-radius: 1.5rem;
+    padding: 3rem 1.75rem;
     position: relative;
     z-index: 1;
     background: linear-gradient(90deg, #5de0e6, #0078a6);
@@ -8085,28 +8156,30 @@ html {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-height: 400px;
+    min-height: 220px;
     height: 100%;
 }
 
 
 @media screen and (max-width: 1499px) {
     .counter__area .counter__main__single {
-        padding: 6.875rem 2.5rem;
+        padding: 2.75rem 1.5rem;
     }
 }
 
 @media screen and (max-width: 1199px) {
     .counter__area .counter__main__single {
         border-radius: 1.25rem;
-        padding: 5.625rem 1.875rem;
+        padding: 2.25rem 1.25rem;
+        min-height: 200px;
     }
 }
 
 @media screen and (max-width: 991px) {
     .counter__area .counter__main__single {
         border-radius: 1.25rem;
-        padding: 3.75rem 1.25rem;
+        padding: 2rem 1.25rem;
+        min-height: 180px;
     }
 }
 
@@ -8117,36 +8190,36 @@ html {
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
     z-index: -1;
-    width: 20rem;
-    height: 20rem;
+    width: 12rem;
+    height: 12rem;
     content: "";
     background-color: hsl(var(--base));
     border-radius: 50%;
-    -webkit-filter: blur(4.375rem);
-    filter: blur(4.375rem);
+    -webkit-filter: blur(3rem);
+    filter: blur(3rem);
     opacity: 0.4;
 }
 
 @media screen and (max-width: 1499px) {
     .counter__area .counter__main__single::after {
-        width: 13.75rem;
-        height: 13.75rem;
+        width: 10rem;
+        height: 10rem;
     }
 }
 
 @media screen and (max-width: 1199px) {
     .counter__area .counter__main__single::after {
-        width: 9.375rem;
-        height: 9.375rem;
+        width: 8rem;
+        height: 8rem;
     }
 }
 
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 991px) {
     .counter__area .counter__main__single::after {
-        width: 6.25rem;
-        height: 6.25rem;
-        -webkit-filter: blur(2.5rem);
-        filter: blur(2.5rem);
+        width: 6rem;
+        height: 6rem;
+        -webkit-filter: blur(2rem);
+        filter: blur(2rem);
     }
 }
 
@@ -8156,32 +8229,32 @@ html {
 
 
 .counter__area .counter__main__single h4 {
-    font-size: 11.25rem;
+    font-size: 5rem;
     font-weight: 700;
     margin-bottom: 0;
 }
 
 @media screen and (max-width: 1499px) {
     .counter__area .counter__main__single h4 {
-        font-size: 8.75rem;
+        font-size: 4.5rem;
     }
 }
 
 @media screen and (max-width: 1399px) {
     .counter__area .counter__main__single h4 {
-        font-size: 7.5rem;
+        font-size: 4rem;
     }
 }
 
 @media screen and (max-width: 1199px) {
     .counter__area .counter__main__single h4 {
-        font-size: 6.25rem;
+        font-size: 3.5rem;
     }
 }
 
 @media screen and (max-width: 991px) {
     .counter__area .counter__main__single h4 {
-        font-size: 4.375rem;
+        font-size: 3rem;
     }
 }
 
@@ -8189,48 +8262,48 @@ html {
     -webkit-text-fill-color: transparent;
     -webkit-text-stroke-width: 0.0625rem;
     -webkit-text-stroke-color: hsl(var(--heading-color));
-    font-size: 6.875rem;
+    font-size: 3.25rem;
 }
 
 @media screen and (max-width: 1499px) {
     .counter__area .counter__main__single h4 .counter__stroke {
-        font-size: 5.625rem;
+        font-size: 2.875rem;
     }
 }
 
 @media screen and (max-width: 1399px) {
     .counter__area .counter__main__single h4 .counter__stroke {
-        font-size: 5rem;
+        font-size: 2.5rem;
     }
 }
 
 @media screen and (max-width: 1199px) {
     .counter__area .counter__main__single h4 .counter__stroke {
-        font-size: 3.75rem;
+        font-size: 2.25rem;
     }
 }
 
 @media screen and (max-width: 991px) {
     .counter__area .counter__main__single h4 .counter__stroke {
-        font-size: 2.5rem;
+        font-size: 1.875rem;
     }
 }
 
 .counter__area .counter__main__single p {
-    font-size: 1.5rem;
+    font-size: 1.125rem;
     font-weight: 300;
     text-transform: uppercase;
 }
 
 @media screen and (max-width: 1499px) {
     .counter__area .counter__main__single p {
-        font-size: 1.25rem;
+        font-size: 1.0625rem;
     }
 }
 
 @media screen and (max-width: 1199px) {
     .counter__area .counter__main__single p {
-        font-size: 1.0625rem;
+        font-size: 1rem;
     }
 }
 
@@ -12492,41 +12565,92 @@ body:has(.about__details) .about__details:first-of-type {
 }
 
 .navbar-brand.logo img {
-  max-width: 160px;
+  max-width: 220px;
   height: auto;
   transition: all 0.3s ease;
 }
 
 @media (max-width: 991px) {
   .navbar-brand.logo img {
-    max-width: 120px;
+    max-width: 165px;
   }
 }
 
-/* Modern Dropdown Menus */
-.navbar-nav .dropdown-menu {
+/* Modern Dropdown Menus - block visible ONLY when hover/open (like About section: no block when not needed) */
+.navbar-nav .dropdown-menu,
+.nav-menu .nav-item.dropdown .dropdown-menu {
   border: none;
   border-radius: 12px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-  padding: 12px 0;
-  margin-top: 8px;
-  min-width: 220px;
+  padding: 16px 0;
+  margin-top: 2px;
+  min-width: 300px;
   background: #ffffff;
-  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  opacity: 0;
-  transform: translateY(-10px);
-  pointer-events: none;
-  display: block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transform: translateY(-4px);
+  pointer-events: none !important;
+  display: none !important;
 }
 
-.navbar-nav .dropdown-menu.show {
-  opacity: 1;
+.navbar-nav .dropdown-menu.show,
+.nav-menu .nav-item.dropdown .dropdown-menu.show {
+  opacity: 1 !important;
+  visibility: visible !important;
   transform: translateY(0);
-  pointer-events: auto;
+  pointer-events: auto !important;
+  display: block !important;
+}
+
+/* Desktop: show block only on hover or when .show (same as About – no stray block) */
+@media (min-width: 992px) {
+  .header .navbar,
+  .header .navbar-collapse,
+  .navbar-nav {
+    overflow: visible;
+  }
+  .navbar .nav-item.dropdown {
+    position: relative;
+  }
+  /* Override theme .dropdown-menu { display: block } – keep hidden until hover/show */
+  .nav-menu .nav-item.dropdown .dropdown-menu,
+  .navbar-nav .nav-item.dropdown .dropdown-menu {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  .navbar .nav-item.dropdown:hover .dropdown-menu,
+  .navbar .nav-item.dropdown .dropdown-menu.show,
+  .nav-menu .nav-item.dropdown:hover .dropdown-menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(0) !important;
+  }
+  .navbar-nav .dropdown-menu::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: 24px;
+    margin-bottom: 2px;
+    pointer-events: auto;
+  }
+  .navbar-nav .dropdown-menu:not(.show)::before,
+  .nav-menu .nav-item.dropdown .dropdown-menu:not(.show)::before {
+    pointer-events: none;
+  }
+  .navbar .nav-item.dropdown:hover .dropdown-menu::before {
+    pointer-events: auto;
+  }
 }
 
 .navbar-nav .dropdown-menu .dropdown-item {
-  padding: 10px 24px;
+  padding: 14px 28px;
   font-size: 14px;
   color: #334155;
   transition: all 0.2s ease;
@@ -12549,6 +12673,26 @@ body:has(.about__details) .about__details:first-of-type {
 
 .navbar-nav .dropdown-toggle[aria-expanded="true"]::after {
   transform: rotate(180deg);
+}
+
+/* Remove blue bar / focus outline on Services, Products, Resources when dropdown is open or focused */
+.navbar .nav-item.dropdown .dropdown-toggle:focus,
+.navbar .nav-item.dropdown .dropdown-toggle:focus-visible,
+.navbar .nav-item.dropdown .dropdown-toggle.show,
+.navbar .nav-item.dropdown .dropdown-toggle[aria-expanded="true"] {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  -webkit-box-shadow: none !important;
+}
+.navbar .nav-item.dropdown .nav-link.dropdown-toggle:focus,
+.navbar .nav-item.dropdown .nav-link.dropdown-toggle:focus-visible,
+.navbar .nav-item.dropdown .nav-link.dropdown-toggle.show,
+.navbar .nav-item.dropdown .nav-link.dropdown-toggle[aria-expanded="true"] {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  -webkit-box-shadow: none !important;
 }
 
 /* Modern Hero Section */
@@ -13185,10 +13329,47 @@ body:has(.about__details) .about__details:first-of-type {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* Override any horizontal flex so Company, Services, Products columns stack links vertically (fixes Products truncation) */
+.footer__area .footer__menu__wrap__item ul,
+.footer__menu .footer__menu__wrap__item ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center;
+  gap: 0;
+  flex-wrap: nowrap;
 }
 
 .footer__menu__wrap__item ul li {
   margin-bottom: 12px;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.footer__area .footer__menu__wrap__item ul li,
+.footer__menu .footer__menu__wrap__item ul li {
+  display: block !important;
+  flex: none !important;
+  width: 100%;
+  text-align: center;
+}
+
+.footer__menu .footer__menu__wrap__item ul li a,
+.footer__area .footer__menu .footer__menu__wrap__item ul li a {
+  white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+  .footer__menu .footer__menu__wrap__item ul li a,
+  .footer__area .footer__menu .footer__menu__wrap__item ul li a {
+    white-space: normal;
+  }
 }
 
 .footer__menu__wrap__item ul li a {
@@ -13353,10 +13534,14 @@ body:has(.about__details) .about__details:first-of-type {
 }
 
 .banner__area {
-  padding: 80px 0 60px;
+  padding: 8rem 0 3rem;
   background: var(--brand-gradient);
   position: relative;
-  overflow: hidden;
+  overflow: visible;
+}
+
+.banner__area .container {
+  width: 100%;
 }
 
 .banner__title h2 {
@@ -13923,33 +14108,47 @@ body {
 /* ========================= Modern Blog Styles End ======================== */
 /* ========================= Modern UI Redesign End ======================== */
   
-/* Nested Dropdown Support - Inline Expansion */
+/* Nested Dropdown Support - Inline Expansion so hover always works */
 .dropdown-submenu {
   position: relative;
 }
 
-.dropdown-submenu > .dropdown-menu {
-  position: static !important;
-  top: auto;
-  left: auto;
-  margin-top: 0;
-  margin-left: 0;
-  display: none;
-  min-width: auto;
-  width: 100%;
-  background: transparent;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  padding: 0;
-  padding-left: 20px;
-  padding-top: 4px;
-  padding-bottom: 4px;
-}
+@media (min-width: 992px) {
+  .dropdown-submenu > .dropdown-menu {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    margin-top: 0 !important;
+    margin-left: 0 !important;
+    display: none !important;
+    min-width: auto !important;
+    width: 100% !important;
+    background: rgba(0, 0, 0, 0.02) !important;
+    border: none !important;
+    border-radius: 0 0 8px 8px !important;
+    box-shadow: none !important;
+    padding: 4px 0 8px 20px !important;
+    float: none !important;
+    border-left: 3px solid rgba(93, 224, 230, 0.4) !important;
+  }
 
-.dropdown-submenu:hover > .dropdown-menu,
-.dropdown-submenu.show > .dropdown-menu {
-  display: block !important;
+  .dropdown-submenu:hover > .dropdown-menu,
+  .dropdown-submenu.show > .dropdown-menu {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Force Intent UPI submenu (Static, Dynamic, P2P) to show - override Bootstrap */
+  .navbar-nav .dropdown-menu .dropdown-submenu:hover > .dropdown-menu,
+  .navbar-nav .dropdown-menu .dropdown-submenu.show > .dropdown-menu {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: static !important;
+  }
 }
 
 .dropdown-submenu > .dropdown-item {
@@ -13983,7 +14182,7 @@ body {
 }
 
 .dropdown-submenu .dropdown-menu .dropdown-item {
-  padding-left: 32px;
+  padding: 12px 28px 12px 32px;
   font-size: 13px;
   color: #64748b;
   pointer-events: auto !important;
@@ -13995,7 +14194,7 @@ body {
 .dropdown-submenu .dropdown-menu .dropdown-item:hover {
   background: linear-gradient(90deg, rgba(93, 224, 230, 0.08), rgba(0, 120, 166, 0.08));
   color: #0078a6;
-  padding-left: 36px;
+  padding: 12px 28px 12px 36px;
 }
 
 .dropdown-submenu .dropdown-menu {
@@ -14052,8 +14251,161 @@ body {
     border: none;
     padding-left: 1rem;
   }
-  
+
   .dropdown-submenu > .dropdown-item::after {
     content: "▼";
   }
+}
+
+/* Dropdown submenu - desktop: keep inline below Intent UPI */
+@media (min-width: 992px) {
+  .dropdown-submenu > .dropdown-menu {
+    pointer-events: auto !important;
+    z-index: 1 !important;
+  }
+
+  /* Override flyout: Intent UPI submenu stays inline (Static, Dynamic, P2P visible) */
+  .navbar-nav .dropdown-menu .dropdown-submenu > .dropdown-menu {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+  }
+}
+
+/* Nested dropdowns 3rd level - flyout only outside navbar (navbar uses inline above) */
+
+/* Ensure submenu connects seamlessly to parent dropdown */
+@media (min-width: 992px) {
+  .dropdown-menu > .dropdown-submenu > .dropdown-item {
+    position: relative;
+    padding-right: 2rem !important;
+  }
+  
+  .dropdown-menu > .dropdown-submenu > .dropdown-item::after {
+    content: "›";
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: hsl(var(--heading-color)/0.6);
+    transition: transform 0.3s ease;
+  }
+  
+  /* Remove gap between dropdown and submenu */
+  .nav-menu .dropdown-menu {
+    padding: 0.5rem !important;
+  }
+  
+  .nav-menu .dropdown-menu .dropdown-item {
+    padding: 0.625rem 1rem !important;
+  }
+  
+  /* Ensure parent dropdown item has pointer events */
+  .nav-menu .nav-item .nav-link {
+    pointer-events: auto;
+  }
+}
+
+/* Testimonial Improved Spacing */
+.testimonial__wrap {
+    display: flex !important;
+    gap: 48px !important;
+    padding: 32px 24px !important;
+    overflow-x: auto !important;
+    scroll-behavior: smooth !important;
+}
+
+.testimonial__wrap .testimonial__single {
+    flex: 0 0 auto !important;
+    width: 320px !important;
+    margin: 0 !important;
+    padding: 28px 24px !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    transition: all 0.3s ease !important;
+    -webkit-transition: all 0.3s ease !important;
+}
+
+.testimonial__wrap .testimonial__single:hover {
+    transform: translateY(-5px) !important;
+    -webkit-transform: translateY(-5px) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.testimonial__wrap .testimonial__single__title {
+    margin-bottom: 18px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.testimonial__wrap .testimonial__single__title span {
+    flex-shrink: 0 !important;
+}
+
+.testimonial__wrap .testimonial__single__title h3 {
+    font-size: 1rem !important;
+}
+
+.testimonial__wrap .testimonial__single__content {
+    margin-bottom: 18px !important;
+}
+
+.testimonial__wrap .testimonial__single__content p {
+    line-height: 1.7 !important;
+    font-size: 14px !important;
+    color: #64748b !important;
+}
+
+.testimonial__wrap .testimonial__single__user {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.testimonial__wrap .testimonial__single__user__img {
+    width: 48px !important;
+    height: 48px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    flex-shrink: 0 !important;
+}
+
+.testimonial__wrap .testimonial__single__user__img img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+.testimonial__wrap .testimonial__single__user__info h4 {
+    font-size: 16px !important;
+    margin-bottom: 4px !important;
+    font-weight: 600 !important;
+}
+
+.testimonial__wrap .testimonial__single__user__info p {
+    font-size: 13px !important;
+    color: #94a3b8 !important;
+}
+
+/* Custom scrollbar for testimonial */
+.testimonial__wrap::-webkit-scrollbar {
+    height: 8px !important;
+}
+
+.testimonial__wrap::-webkit-scrollbar-track {
+    background: #f1f5f9 !important;
+    border-radius: 10px !important;
+}
+
+.testimonial__wrap::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #5de0e6, #0078a6) !important;
+    border-radius: 10px !important;
+}
+
+.testimonial__wrap::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(90deg, #0078a6, #5de0e6) !important;
 }
