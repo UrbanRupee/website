@@ -12,9 +12,9 @@
     <link rel="stylesheet" href="assets/css/nice-select.css" />
     <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="assets/css/slick.css" />
-    <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
+<link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/urbanrupee-design-system.css" />
   </head>
   <body class="home-page">
     <div class="body-overlay"></div>
@@ -122,30 +122,84 @@
     </header>
 
     <main class="overflow-hidden">
-      <!-- Hero Section -->
-      <section class="faq__area" style="padding: 140px 0 80px 0; background: linear-gradient(135deg, rgba(93, 224, 230, 0.05), rgba(0, 120, 166, 0.05)); position: relative;">
-        <div class="faq__sp">
-          <img src="assets/images/wave-sp.png" alt="img" />
+      <!-- Hero — same wave / grid / glow treatment as Payment Services -->
+      <section class="banner__area ur-services-banner">
+        <div class="ur-services-banner__glow" aria-hidden="true"></div>
+        <div class="ur-services-banner__grid" aria-hidden="true"></div>
+        <div class="ur-services-banner__waves" aria-hidden="true">
+          <svg
+            class="ur-services-banner__svg"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 2400 200"
+            preserveAspectRatio="none"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient id="urFaqBannerFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+                <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.09" />
+                <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.04" />
+              </linearGradient>
+            </defs>
+            <g class="ur-services-banner__band ur-services-banner__band--back">
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                transform="translate(1200 0)"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--mid">
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                transform="translate(1200 0)"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--front">
+              <path
+                fill="url(#urFaqBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+              <path
+                fill="url(#urFaqBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                transform="translate(1200 0)"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+            </g>
+          </svg>
         </div>
-        <div class="faq__sp sp2">
-          <img src="assets/images/faq/sp1.png" alt="img" />
-        </div>
-        <div class="faq__sp sp3">
-          <img src="assets/images/faq/arrow.png" alt="img" />
-        </div>
-        <div class="container">
+        <div class="container position-relative">
           <div class="row">
-            <div class="col-lg-12">
-              <div
-                class="faq__title"
-                data-aos="flip-up"
-                data-aos-delay="200"
-                data-aos-duration="1200"
-              >
-                <h2>Frequently Asked <span style="background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Questions</span></h2>
-                <p style="font-size: 18px; color: #4a5568; margin-top: 20px; max-width: 700px; margin-left: auto; margin-right: auto;">
-                  Find answers to common questions about UrbanRupee's payment solutions and services.
-                </p>
+            <div class="col-lg-12 text-center">
+              <div class="banner__topbar justify-content-center">
+                <div class="banner__title">
+                  <h1 class="ur-services-banner__title" data-aos="fade-up" data-aos-duration="1200">
+                    Frequently Asked <span>Questions</span>
+                  </h1>
+                  <p class="ur-services-banner__lead" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                    Find answers to common questions about UrbanRupee's payment solutions and services.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -153,7 +207,7 @@
       </section>
 
       <!-- FAQ Content Section -->
-      <section style="padding: 80px 0; background: #f8f9fa;">
+      <section class="faq__area" style="padding: 80px 0;">
         <div class="container">
           <div class="row">
             <div class="col-lg-12">
@@ -339,7 +393,7 @@
     <div class="footer__menu">
       <div class="container">
         <div class="row justify-content-center text-center">
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Company</h4>
               <ul>
@@ -350,7 +404,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Services</h4>
               <ul>
@@ -360,7 +414,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Products</h4>
               <ul>
@@ -380,11 +434,11 @@
         <div class="row">
           <div class="col-lg-12 text-center">
             <div class="footer__iso-logo">
-              <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
+              <img class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
 
               <span class="footer__logo-divider"></span>
 
-              <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
             </div>
             <div class="footer__copy mt-2">
               <span>
@@ -406,18 +460,19 @@
       </div>
     </div>
 
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/boostrap.bundle.min.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <script src="assets/js/slick.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/counter.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/jquery-3.7.1.min.js"></script>
+    <script defer src="assets/js/boostrap.bundle.min.js"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/ScrollToPlugin.min.js"></script>
+<script defer src="assets/js/aos.js"></script>
+    <script defer src="assets/js/owl.carousel.min.js"></script>
+    <script defer src="assets/js/jquery.nice-select.min.js"></script>
+    <script defer src="assets/js/waypoints.min.js"></script>
+    <script defer src="assets/js/counter.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot.js"></script>
   </body>
 </html>
 

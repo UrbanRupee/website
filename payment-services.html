@@ -12,9 +12,9 @@
     <link rel="stylesheet" href="assets/css/nice-select.css" />
     <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="assets/css/slick.css" />
-    <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
+<link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/urbanrupee-design-system.css" />
   </head>
   <body class="home-page">
     <div class="body-overlay"></div>
@@ -122,17 +122,85 @@
     </header>
 
     <main class="overflow-hidden">
-      <!-- Hero Section -->
-      <section style="padding: 140px 0 80px 0; background: linear-gradient(135deg, rgba(93, 224, 230, 0.05), rgba(0, 120, 166, 0.05));">
-        <div class="container">
-          <div class="row mb-5">
+      <!-- Hero — same wave / grid / glow treatment as Services “Our exclusive services” banner -->
+      <section class="banner__area ur-services-banner">
+        <div class="ur-services-banner__glow" aria-hidden="true"></div>
+        <div class="ur-services-banner__grid" aria-hidden="true"></div>
+        <div class="ur-services-banner__waves" aria-hidden="true">
+          <svg
+            class="ur-services-banner__svg"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 2400 200"
+            preserveAspectRatio="none"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient id="urPayBannerFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+                <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.09" />
+                <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.04" />
+              </linearGradient>
+            </defs>
+            <g class="ur-services-banner__band ur-services-banner__band--back">
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                transform="translate(1200 0)"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--mid">
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                transform="translate(1200 0)"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--front">
+              <path
+                fill="url(#urPayBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+              <path
+                fill="url(#urPayBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                transform="translate(1200 0)"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="container position-relative">
+          <div class="row">
             <div class="col-lg-12 text-center">
-              <h1 class="section-title-modern" data-aos="fade-up" data-aos-duration="1200" style="font-size: 48px; margin-bottom: 20px; font-weight: 700; color: #1e293b;">
-                Payment <span style="background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Services</span>
-              </h1>
-              <p class="section-subtitle-modern" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200" style="max-width: 900px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #4a5568;">
-                Comprehensive payment processing solutions designed to streamline transactions, enhance user experience, and maximize conversion rates. UrbanRupee's Payment Services provide end-to-end payment infrastructure for businesses of all sizes.
-              </p>
+              <div class="banner__topbar justify-content-center">
+                <div class="banner__title">
+                  <h1 class="ur-services-banner__title" data-aos="fade-up" data-aos-duration="1200">
+                    Payment <span>Services</span>
+                  </h1>
+                  <p class="ur-services-banner__lead" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                    Comprehensive payment processing solutions designed to streamline transactions, enhance user experience, and maximize conversion rates. UrbanRupee's Payment Services provide end-to-end payment infrastructure for businesses of all sizes.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -216,36 +284,112 @@
           <!-- Advanced Features Section -->
           <div class="row mb-5">
             <div class="col-lg-12">
-              <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: 60px; border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2);" data-aos="fade-up" data-aos-duration="1200">
-                <div class="row align-items-center">
-                  <div class="col-lg-2 text-center mb-4 mb-lg-0">
-                    <i class="fa-solid fa-gear" style="font-size: 72px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
-                  </div>
-                  <div class="col-lg-10">
-                    <h3 style="margin-bottom: 25px; font-size: 32px; font-weight: 600; color: #2d3748;">Advanced Payment Features</h3>
-                    <p style="line-height: 1.9; color: #2d3748; font-size: 17px; margin-bottom: 20px;">
-                      Leverage advanced payment features including recurring payments, split payments, refund management, and automated reconciliation. Built-in fraud detection and risk management ensure secure transactions.
-                    </p>
-                    <div class="row mt-4">
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-repeat" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Recurring Payments</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Automated subscription billing</p>
+              <div class="ur-advanced-pay-features" data-aos="fade-up" data-aos-duration="1200">
+                <div class="ur-advanced-pay-features__shimmer" aria-hidden="true"></div>
+                <div class="ur-advanced-pay-features__waves" aria-hidden="true">
+                  <svg
+                    class="ur-advanced-pay-features__svg"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 2400 200"
+                    preserveAspectRatio="none"
+                    focusable="false"
+                  >
+                    <defs>
+                      <linearGradient id="urApfWaveFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#5de0e6" stop-opacity="0.35" />
+                        <stop offset="50%" stop-color="#38a2c0" stop-opacity="0.18" />
+                        <stop offset="100%" stop-color="#0078a6" stop-opacity="0.07" />
+                      </linearGradient>
+                      <pattern id="urApfGrid" width="44" height="13" patternUnits="userSpaceOnUse">
+                        <path d="M0 12.5H44" fill="none" stroke="rgba(0,120,166,0.09)" stroke-width="0.55" />
+                      </pattern>
+                    </defs>
+                    <rect width="2400" height="200" fill="url(#urApfGrid)" opacity="0.55" />
+                    <g class="ur-advanced-pay-features__band ur-advanced-pay-features__band--back">
+                      <path
+                        fill="none"
+                        stroke="#94a3b8"
+                        stroke-width="2"
+                        stroke-opacity="0.45"
+                        d="M0 52 C320 10 640 118 1200 52"
+                      />
+                      <path
+                        fill="none"
+                        stroke="#94a3b8"
+                        stroke-width="2"
+                        stroke-opacity="0.45"
+                        transform="translate(1200 0)"
+                        d="M0 52 C320 10 640 118 1200 52"
+                      />
+                    </g>
+                    <g class="ur-advanced-pay-features__band ur-advanced-pay-features__band--mid">
+                      <path
+                        fill="none"
+                        stroke="#64748b"
+                        stroke-width="1.35"
+                        stroke-opacity="0.38"
+                        d="M0 78 C400 122 720 28 1200 78"
+                      />
+                      <path
+                        fill="none"
+                        stroke="#64748b"
+                        stroke-width="1.35"
+                        stroke-opacity="0.38"
+                        transform="translate(1200 0)"
+                        d="M0 78 C400 122 720 28 1200 78"
+                      />
+                    </g>
+                    <g class="ur-advanced-pay-features__band ur-advanced-pay-features__band--front">
+                      <path
+                        fill="url(#urApfWaveFill)"
+                        stroke="#38a2c0"
+                        stroke-width="2"
+                        d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                      />
+                      <path
+                        fill="url(#urApfWaveFill)"
+                        stroke="#38a2c0"
+                        stroke-width="2"
+                        transform="translate(1200 0)"
+                        d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                      />
+                    </g>
+                  </svg>
+                </div>
+                <div class="ur-advanced-pay-features__inner">
+                  <div class="row align-items-center">
+                    <div class="col-lg-2 text-center mb-4 mb-lg-0">
+                      <i
+                        class="fa-solid fa-gear ur-advanced-pay-features__gear"
+                        aria-hidden="true"
+                      ></i>
+                    </div>
+                    <div class="col-lg-10">
+                      <h3 class="ur-advanced-pay-features__title">Advanced Payment Features</h3>
+                      <p class="ur-advanced-pay-features__lead">
+                        Leverage advanced payment features including recurring payments, split payments, refund management, and automated reconciliation. Built-in fraud detection and risk management ensure secure transactions.
+                      </p>
+                      <div class="row mt-4">
+                        <div class="col-md-4 mb-3">
+                          <div class="ur-advanced-pay-features__card">
+                            <i class="fa-solid fa-repeat ur-advanced-pay-features__card-icon" aria-hidden="true"></i>
+                            <h5 class="ur-advanced-pay-features__card-title">Recurring Payments</h5>
+                            <p class="ur-advanced-pay-features__card-text">Automated subscription billing</p>
+                          </div>
                         </div>
-                      </div>
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-share-nodes" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Split Payments</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Multi-party payment processing</p>
+                        <div class="col-md-4 mb-3">
+                          <div class="ur-advanced-pay-features__card">
+                            <i class="fa-solid fa-share-nodes ur-advanced-pay-features__card-icon" aria-hidden="true"></i>
+                            <h5 class="ur-advanced-pay-features__card-title">Split Payments</h5>
+                            <p class="ur-advanced-pay-features__card-text">Multi-party payment processing</p>
+                          </div>
                         </div>
-                      </div>
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-arrow-turn-down-left" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Smart Refunds</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Instant refund processing</p>
+                        <div class="col-md-4 mb-3">
+                          <div class="ur-advanced-pay-features__card">
+                            <i class="fa-solid fa-arrow-turn-down-left ur-advanced-pay-features__card-icon" aria-hidden="true"></i>
+                            <h5 class="ur-advanced-pay-features__card-title">Smart Refunds</h5>
+                            <p class="ur-advanced-pay-features__card-text">Instant refund processing</p>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -254,40 +398,48 @@
               </div>
             </div>
           </div>
+        </div>
 
-          <!-- Benefits Grid -->
-          <div class="row">
-            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
-                <div class="mb-3">
-                  <i class="fa-solid fa-chart-line" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+        <!-- Benefits — full-width dark gradient + glitter (brand cyan/teal) -->
+        <div class="ur-pay-benefits-showcase">
+          <div class="ur-pay-benefits-showcase__mesh" aria-hidden="true"></div>
+          <div class="ur-pay-benefits-showcase__gridlines" aria-hidden="true"></div>
+          <div class="ur-pay-benefits-showcase__glitter" aria-hidden="true"></div>
+          <div class="ur-pay-benefits-showcase__glow" aria-hidden="true"></div>
+          <div class="container position-relative">
+            <div class="row g-4 g-lg-4 justify-content-center">
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
+                <div class="ur-pay-benefits-showcase__card">
+                  <div class="mb-3">
+                    <i class="fa-solid fa-chart-line ur-pay-benefits-showcase__icon" aria-hidden="true"></i>
+                  </div>
+                  <h4 class="ur-pay-benefits-showcase__title">Higher Conversion Rates</h4>
+                  <p class="ur-pay-benefits-showcase__text">
+                    Optimized payment flows and intelligent routing help increase conversion rates by up to 10%.
+                  </p>
                 </div>
-                <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Higher Conversion Rates</h4>
-                <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
-                  Optimized payment flows and intelligent routing help increase conversion rates by up to 10%.
-                </p>
               </div>
-            </div>
-            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
-                <div class="mb-3">
-                  <i class="fa-solid fa-lock" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                <div class="ur-pay-benefits-showcase__card">
+                  <div class="mb-3">
+                    <i class="fa-solid fa-lock ur-pay-benefits-showcase__icon" aria-hidden="true"></i>
+                  </div>
+                  <h4 class="ur-pay-benefits-showcase__title">Enterprise Security</h4>
+                  <p class="ur-pay-benefits-showcase__text">
+                    PCI-DSS compliant infrastructure with end-to-end encryption and fraud detection capabilities.
+                  </p>
                 </div>
-                <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Enterprise Security</h4>
-                <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
-                  PCI-DSS compliant infrastructure with end-to-end encryption and fraud detection capabilities.
-                </p>
               </div>
-            </div>
-            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
-                <div class="mb-3">
-                  <i class="fa-solid fa-code" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
+                <div class="ur-pay-benefits-showcase__card">
+                  <div class="mb-3">
+                    <i class="fa-solid fa-code ur-pay-benefits-showcase__icon" aria-hidden="true"></i>
+                  </div>
+                  <h4 class="ur-pay-benefits-showcase__title">Easy Integration</h4>
+                  <p class="ur-pay-benefits-showcase__text">
+                    Simple REST APIs and SDKs for seamless integration. Get started in minutes, not days.
+                  </p>
                 </div>
-                <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Easy Integration</h4>
-                <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
-                  Simple REST APIs and SDKs for seamless integration. Get started in minutes, not days.
-                </p>
               </div>
             </div>
           </div>
@@ -300,7 +452,7 @@
       <div class="container">
         <div class="row justify-content-center text-center">
           <!-- Column 1: Company -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Company</h4>
               <ul>
@@ -315,7 +467,7 @@
           </div>
 
           <!-- Column 2: Services -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Services</h4>
               <ul>
@@ -327,7 +479,7 @@
           </div>
 
           <!-- Column 3: Products -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Products</h4>
               <ul>
@@ -347,11 +499,11 @@
         <div class="row">
           <div class="col-lg-12 text-center">
             <div class="footer__iso-logo">
-              <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
+              <img class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
 
               <span class="footer__logo-divider"></span>
 
-              <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
             </div>
             <div class="footer__copy mt-2">
               <span>
@@ -403,18 +555,19 @@
       </div>
     </div>
 
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/boostrap.bundle.min.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <script src="assets/js/slick.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/counter.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/jquery-3.7.1.min.js"></script>
+    <script defer src="assets/js/boostrap.bundle.min.js"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/ScrollToPlugin.min.js"></script>
+<script defer src="assets/js/aos.js"></script>
+    <script defer src="assets/js/owl.carousel.min.js"></script>
+    <script defer src="assets/js/jquery.nice-select.min.js"></script>
+    <script defer src="assets/js/waypoints.min.js"></script>
+    <script defer src="assets/js/counter.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot.js"></script>
   </body>
 </html>
 

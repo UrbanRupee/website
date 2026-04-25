@@ -119,12 +119,14 @@
 
 
   // ========================= Nice Select Js Start ===================
-  $('select').niceSelect();
+  if ($('select').length) {
+    $('select').niceSelect();
+  }
   // ========================= Nice Select Js End ===================
 
 
   // ========================= Owl Carousel Js Start ===================
-  $('.testimonial__wrap').owlCarousel({
+  if ($('.testimonial__wrap').length) $('.testimonial__wrap').owlCarousel({
     dots: true,
     loop: true,
     nav: false,
@@ -133,77 +135,77 @@
     smartSpeed: 2000,
     autoplayTimeout: 3500,
     items: 3,
-    margin: 50,
+    margin: 22,
     slideToScroll: 1,
     center: true,
     autoplayHoverPause: true,
-    stagePadding: 50,
+    stagePadding: 28,
 
     responsive: {
       0: {
         items: 1,
-        stagePadding: 20,
-        margin: 20,
+        stagePadding: 16,
+        margin: 14,
       },
       320: {
         items: 1,
-        stagePadding: 20,
-        margin: 25,
+        stagePadding: 16,
+        margin: 16,
       },
       450: {
         items: 1,
-        stagePadding: 30,
-        margin: 30,
+        stagePadding: 20,
+        margin: 18,
       },
       575: {
         items: 2,
-        stagePadding: 20,
-        margin: 30,
+        stagePadding: 16,
+        margin: 18,
       },
       768: {
         items: 2,
-        stagePadding: 20,
-        margin: 40,
+        stagePadding: 18,
+        margin: 20,
       },
       992: {
         items: 2,
-        stagePadding: 30,
-        margin: 45,
+        stagePadding: 22,
+        margin: 22,
       },
       1100: {
         items: 2,
-        stagePadding: 40,
-        margin: 50,
+        stagePadding: 24,
+        margin: 22,
       },
       1200: {
         items: 3,
-        stagePadding: 40,
-        margin: 45,
+        stagePadding: 24,
+        margin: 22,
       },
       1360: {
         items: 3,
-        stagePadding: 50,
-        margin: 50,
+        stagePadding: 28,
+        margin: 24,
       },
       1449: {
         items: 3,
-        stagePadding: 50,
-        margin: 50,
+        stagePadding: 28,
+        margin: 24,
       },
       1500: {
         items: 3,
-        stagePadding: 60,
-        margin: 60,
+        stagePadding: 32,
+        margin: 26,
       },
       1600: {
         items: 3,
-        stagePadding: 70,
-        margin: 70,
+        stagePadding: 36,
+        margin: 28,
       },
       1700: {
         items: 3,
-        stagePadding: 80,
-        margin: 80,
+        stagePadding: 40,
+        margin: 28,
       }
     }
   });
@@ -211,7 +213,7 @@
 
 
   // ========================= Owl Carousel Js Start ===================
-  $('.payment__main__slider').owlCarousel({
+  if ($('.payment__main__slider').length) $('.payment__main__slider').owlCarousel({
     dots: false,
     loop: true,
     nav: false,
@@ -228,7 +230,7 @@
 
 
   // ========================= Owl Carousel Js Start ===================
-  $('.service__brand__main').owlCarousel({
+  if ($('.service__brand__main').length) $('.service__brand__main').owlCarousel({
     dots: false,
     loop: true,
     nav: false,
@@ -277,10 +279,12 @@
 
 
   // ========================= Counter Js Start ===================
-  $('.counter').counterUp({
-    delay: 10,
-    time: 1000,
-  });
+  if ($('.counter').length) {
+    $('.counter').counterUp({
+      delay: 10,
+      time: 1000,
+    });
+  }
   // ========================= Counter Js End ===================
 
 
@@ -344,9 +348,16 @@
 
 
   // ========================= AOS Js Start =====================
-  AOS.init({
-    easing: 'ease-out-back',
-  });
+  if (typeof AOS !== 'undefined') {
+    AOS.init({
+      easing: 'ease-out-cubic',
+      duration: 650,
+      once: true,
+      mirror: false,
+      offset: 40,
+      disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+    });
+  }
   // ========================= AOS Js End =====================
 
   // ========================= Nested Dropdown Js Start =====================
@@ -551,8 +562,10 @@
 
   // ========================= GSAP Js Start =====================
 
-  // 20. Register GSAP
-  gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+  var _urScrollGsapSelectors =
+    '.hero__wrap__title,.hero__thumb,.hero__thumb__sr1,.hero__thumb__sr2,.app__main__img,.app__main__sp.sp1,.app__main__sp.sp2,.app__main__sp.sp3,.app__main__sp.sp4,.counter__main__single,.blog__details__wrap__sidebar,.service__details__left,.service__dsp';
+  if ($(_urScrollGsapSelectors).length) {
+    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
   if (window.matchMedia("(max-width: 767px)").matches) {
 
@@ -736,6 +749,7 @@
         }
       });
     }
+  }
   }
 
   // ========================= GSAP Js End =====================

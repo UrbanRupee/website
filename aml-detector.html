@@ -12,9 +12,9 @@
     <link rel="stylesheet" href="assets/css/nice-select.css" />
     <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="assets/css/slick.css" />
-    <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
+<link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/urbanrupee-design-system.css" />
   </head>
   <body class="home-page">
     <div class="body-overlay"></div>
@@ -122,96 +122,170 @@
     </header>
 
     <main class="overflow-hidden">
-      <!-- Hero Section -->
-      <section style="padding: 140px 0 80px 0; background: linear-gradient(135deg, rgba(93, 224, 230, 0.05), rgba(0, 120, 166, 0.05));">
-        <div class="container">
-          <div class="row mb-5">
+      <!-- Hero — same wave / grid / glow as Payment Services -->
+      <section class="banner__area ur-services-banner">
+        <div class="ur-services-banner__glow" aria-hidden="true"></div>
+        <div class="ur-services-banner__grid" aria-hidden="true"></div>
+        <div class="ur-services-banner__waves" aria-hidden="true">
+          <svg
+            class="ur-services-banner__svg"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 2400 200"
+            preserveAspectRatio="none"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient id="urAmlBannerFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+                <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.09" />
+                <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.04" />
+              </linearGradient>
+            </defs>
+            <g class="ur-services-banner__band ur-services-banner__band--back">
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+              <path
+                fill="none"
+                stroke="rgba(125,211,252,0.26)"
+                stroke-width="2"
+                transform="translate(1200 0)"
+                d="M0 52 C320 10 640 118 1200 52"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--mid">
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+              <path
+                fill="none"
+                stroke="rgba(94,234,212,0.2)"
+                stroke-width="1.25"
+                transform="translate(1200 0)"
+                d="M0 78 C400 122 720 28 1200 78"
+              />
+            </g>
+            <g class="ur-services-banner__band ur-services-banner__band--front">
+              <path
+                fill="url(#urAmlBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+              <path
+                fill="url(#urAmlBannerFill)"
+                stroke="rgba(45,212,191,0.38)"
+                stroke-width="1.8"
+                transform="translate(1200 0)"
+                d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="container position-relative">
+          <div class="row">
             <div class="col-lg-12 text-center">
-              <h1 class="section-title-modern" data-aos="fade-up" data-aos-duration="1200" style="font-size: 48px; margin-bottom: 20px; font-weight: 700; color: #1e293b;">
-                AML <span style="background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Detector</span>
-              </h1>
-              <p class="section-subtitle-modern" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200" style="max-width: 900px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #4a5568;">
-                Advanced Anti-Money Laundering detection system powered by AI and machine learning. Protect your business from financial crimes with real-time transaction monitoring and intelligent risk assessment.
-              </p>
+              <div class="banner__topbar justify-content-center">
+                <div class="banner__title">
+                  <h1 class="ur-services-banner__title" data-aos="fade-up" data-aos-duration="1200">
+                    AML <span>Detector</span>
+                  </h1>
+                  <p class="ur-services-banner__lead" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                    Advanced Anti-Money Laundering detection system powered by AI and machine learning. Protect your business from financial crimes with real-time transaction monitoring and intelligent risk assessment.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- Main Content Section -->
-      <section style="padding: 80px 0;">
-        <div class="container">
-          <!-- Key Features Section -->
-          <div class="row mb-5">
-            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
-              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
-                <div class="mb-4">
-                  <i class="fa-solid fa-shield-halved" style="font-size: 56px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
-                </div>
-                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">Real-Time Transaction Monitoring</h3>
-                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
-                  Monitor every transaction in real-time with advanced pattern recognition. Our AI-powered system detects suspicious activities, unusual patterns, and potential money laundering attempts instantly.
-                </p>
-                <div class="row mt-4">
-                  <div class="col-6 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Pattern Detection</span>
-                    </div>
+      <section class="ur-aml-main-section">
+        <div class="ur-aml-key-features">
+          <div class="ur-aml-key-features__grid" aria-hidden="true"></div>
+          <div class="container ur-aml-key-features__inner">
+            <!-- Key Features Section -->
+            <div class="row mb-5 g-4">
+              <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
+                <div class="ur-aml-key-features__card">
+                  <div class="mb-4">
+                    <i class="fa-solid fa-shield-halved ur-aml-key-features__icon-xl" aria-hidden="true"></i>
                   </div>
-                  <div class="col-6 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Risk Scoring</span>
+                  <h3 class="ur-aml-key-features__title">Real-Time Transaction Monitoring</h3>
+                  <p class="ur-aml-key-features__lead">
+                    Monitor every transaction in real-time with advanced pattern recognition. Our AI-powered system detects suspicious activities, unusual patterns, and potential money laundering attempts instantly.
+                  </p>
+                  <div class="row mt-4">
+                    <div class="col-6 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-check-circle ur-aml-key-features__check" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Pattern Detection</span>
+                      </div>
                     </div>
-                  </div>
-                  <div class="col-6 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Instant Alerts</span>
+                    <div class="col-6 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-check-circle ur-aml-key-features__check" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Risk Scoring</span>
+                      </div>
                     </div>
-                  </div>
-                  <div class="col-6 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-check-circle" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Compliance Ready</span>
+                    <div class="col-6 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-check-circle ur-aml-key-features__check" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Instant Alerts</span>
+                      </div>
+                    </div>
+                    <div class="col-6 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-check-circle ur-aml-key-features__check" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Compliance Ready</span>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
-              <div style="background: #fff; padding: 50px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
-                <div class="mb-4">
-                  <i class="fa-solid fa-brain" style="font-size: 56px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
-                </div>
-                <h3 style="margin-bottom: 25px; font-size: 28px; font-weight: 600; color: #2d3748;">AI-Powered Risk Assessment</h3>
-                <p style="line-height: 1.9; color: #4a5568; font-size: 16px; margin-bottom: 25px;">
-                  Leverage machine learning algorithms that continuously learn and adapt to new threats. Our system analyzes thousands of data points to provide accurate risk assessments and reduce false positives.
-                </p>
-                <div class="row mt-4">
-                  <div class="col-12 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-robot" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Machine Learning Models</span>
-                    </div>
+              <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
+                <div class="ur-aml-key-features__card">
+                  <div class="mb-4">
+                    <i class="fa-solid fa-brain ur-aml-key-features__icon-xl" aria-hidden="true"></i>
                   </div>
-                  <div class="col-12 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-chart-pie" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Behavioral Analytics</span>
+                  <h3 class="ur-aml-key-features__title">AI-Powered Risk Assessment</h3>
+                  <p class="ur-aml-key-features__lead">
+                    Leverage machine learning algorithms that continuously learn and adapt to new threats. Our system analyzes thousands of data points to provide accurate risk assessments and reduce false positives.
+                  </p>
+                  <div class="row mt-4">
+                    <div class="col-12 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-robot ur-aml-key-features__accent-icon" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Machine Learning Models</span>
+                      </div>
                     </div>
-                  </div>
-                  <div class="col-12 mb-3">
-                    <div style="display: flex; align-items: center; gap: 10px;">
-                      <i class="fa-solid fa-database" style="font-size: 20px; color: #5de0e6;"></i>
-                      <span style="color: #2d3748; font-weight: 500;">Global Watchlists</span>
+                    <div class="col-12 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-chart-pie ur-aml-key-features__accent-icon" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Behavioral Analytics</span>
+                      </div>
+                    </div>
+                    <div class="col-12 mb-3">
+                      <div class="ur-aml-key-features__row-line">
+                        <i class="fa-solid fa-database ur-aml-key-features__accent-icon" aria-hidden="true"></i>
+                        <span class="ur-aml-key-features__label">Global Watchlists</span>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="container ur-aml-main-section__body">
 
           <!-- Advanced Features Section -->
           <div class="row mb-5">
@@ -258,7 +332,7 @@
           <!-- Benefits Grid -->
           <div class="row">
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
                   <i class="fa-solid fa-stopwatch" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -269,7 +343,7 @@
               </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
                   <i class="fa-solid fa-filter-circle-dollar" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -280,7 +354,7 @@
               </div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
                   <i class="fa-solid fa-globe" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -300,7 +374,7 @@
       <div class="container">
         <div class="row justify-content-center text-center">
           <!-- Column 1: Company -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Company</h4>
               <ul>
@@ -315,7 +389,7 @@
           </div>
 
           <!-- Column 2: Services -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Services</h4>
               <ul>
@@ -327,7 +401,7 @@
           </div>
 
           <!-- Column 3: Products -->
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Products</h4>
               <ul>
@@ -347,11 +421,11 @@
         <div class="row">
           <div class="col-lg-12 text-center">
             <div class="footer__iso-logo">
-              <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
+              <img class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
 
               <span class="footer__logo-divider"></span>
 
-              <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
             </div>
             <div class="footer__copy mt-2">
               <span>
@@ -403,18 +477,19 @@
       </div>
     </div>
 
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/boostrap.bundle.min.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <script src="assets/js/slick.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/counter.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/jquery-3.7.1.min.js"></script>
+    <script defer src="assets/js/boostrap.bundle.min.js"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/ScrollToPlugin.min.js"></script>
+<script defer src="assets/js/aos.js"></script>
+    <script defer src="assets/js/owl.carousel.min.js"></script>
+    <script defer src="assets/js/jquery.nice-select.min.js"></script>
+    <script defer src="assets/js/waypoints.min.js"></script>
+    <script defer src="assets/js/counter.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot.js"></script>
   </body>
 </html>
 

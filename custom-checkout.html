@@ -12,9 +12,9 @@
     <link rel="stylesheet" href="assets/css/nice-select.css" />
     <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="assets/css/slick.css" />
-    <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
+<link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/urbanrupee-design-system.css" />
   </head>
   <body class="home-page">
     <div class="body-overlay"></div>
@@ -122,15 +122,93 @@
     </header>
 
     <main class="overflow-hidden">
-      <!-- Hero Section -->
-      <section style="padding: 140px 0 80px 0; background: linear-gradient(135deg, rgba(93, 224, 230, 0.08), rgba(0, 120, 166, 0.08));">
-        <div class="container">
-          <div class="row mb-5">
+      <!-- Hero — same light ice treatment as White Label (grid + ribbon waves) -->
+      <section class="banner__area ur-wl-hero">
+        <div class="ur-wl-hero__glow" aria-hidden="true"></div>
+        <div class="ur-wl-hero__grid" aria-hidden="true"></div>
+        <div class="ur-wl-hero__waves" aria-hidden="true">
+          <svg
+            class="ur-wl-hero__svg"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 2400 220"
+            preserveAspectRatio="none"
+            focusable="false"
+          >
+            <defs>
+              <linearGradient id="urCcHeroFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+                <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.1" />
+                <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.06" />
+              </linearGradient>
+            </defs>
+            <g class="ur-wl-hero__strand ur-wl-hero__strand--a">
+              <path
+                fill="none"
+                stroke="rgba(14,165,233,0.42)"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                d="M0 46 Q200 14 400 46 T800 46 T1200 46"
+              />
+              <path
+                fill="none"
+                stroke="rgba(14,165,233,0.42)"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                transform="translate(1200 0)"
+                d="M0 46 Q200 14 400 46 T800 46 T1200 46"
+              />
+            </g>
+            <g class="ur-wl-hero__strand ur-wl-hero__strand--b">
+              <path
+                fill="none"
+                stroke="rgba(56,189,248,0.38)"
+                stroke-width="1.45"
+                stroke-dasharray="10 14"
+                stroke-linecap="round"
+                d="M0 78 Q240 112 480 78 T960 78 T1200 78"
+              />
+              <path
+                fill="none"
+                stroke="rgba(56,189,248,0.38)"
+                stroke-width="1.45"
+                stroke-dasharray="10 14"
+                stroke-linecap="round"
+                transform="translate(1200 0)"
+                d="M0 78 Q240 112 480 78 T960 78 T1200 78"
+              />
+            </g>
+            <g class="ur-wl-hero__strand ur-wl-hero__strand--c">
+              <path
+                fill="url(#urCcHeroFill)"
+                stroke="rgba(125,211,252,0.55)"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                d="M0 108 Q360 70 720 128 Q1080 86 1200 108 L1200 220 L0 220 Z"
+              />
+              <path
+                fill="url(#urCcHeroFill)"
+                stroke="rgba(125,211,252,0.55)"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                transform="translate(1200 0)"
+                d="M0 108 Q360 70 720 128 Q1080 86 1200 108 L1200 220 L0 220 Z"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="container position-relative">
+          <div class="row">
             <div class="col-lg-12 text-center">
-              <h1 class="section-title-modern" data-aos="fade-up" data-aos-duration="1200" style="font-size: 42px; margin-bottom: 20px;">Custom Checkout</h1>
-              <p class="section-subtitle-modern" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200" style="max-width: 1000px; margin: 0 auto; font-size: 18px; line-height: 1.8; color: #4a5568;">
-                Create a fully branded, seamless checkout experience that converts visitors into customers and boosts your revenue.
-              </p>
+              <div class="banner__topbar justify-content-center">
+                <div class="banner__title">
+                  <h1 class="ur-wl-hero__title" data-aos="fade-up" data-aos-duration="1200">
+                    Custom <span>Checkout</span>
+                  </h1>
+                  <p class="ur-wl-hero__lead" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
+                    Create a fully branded, seamless checkout experience that converts visitors into customers and boosts your revenue.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -159,7 +237,7 @@
       </section>
 
       <!-- Key Features Section -->
-      <section style="padding: 80px 0; background: #f8fafc;">
+      <section class="ur-fintech-feature-band" style="padding: 80px 0;">
         <div class="container">
           <div class="row mb-5">
             <div class="col-lg-12 text-center">
@@ -170,7 +248,7 @@
           <div class="row g-4">
             <!-- Feature 1 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-palette" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -182,7 +260,7 @@
             </div>
             <!-- Feature 2 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-mobile-alt" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -194,7 +272,7 @@
             </div>
             <!-- Feature 3 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-credit-card" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -206,7 +284,7 @@
             </div>
             <!-- Feature 4 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-bolt" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -218,7 +296,7 @@
             </div>
             <!-- Feature 5 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-shield-alt" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -230,7 +308,7 @@
             </div>
             <!-- Feature 6 -->
             <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600" data-aos-duration="1200">
-              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 8px 30px rgba(0,0,0,0.12)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)'">
+              <div style="background: #fff; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%;">
                 <div class="mb-4 text-center">
                   <i class="las la-chart-line" style="font-size: 48px; background: linear-gradient(90deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
@@ -320,17 +398,19 @@
         </div>
       </section>
 
-      <!-- CTA Section -->
-      <section style="padding: 80px 0; background: linear-gradient(135deg, #0078a6, #5de0e6);">
-        <div class="container">
+      <!-- CTA — single-row button (avoid common__btn + inline-block, which stacked pill + circle) -->
+      <section class="ur-cta-strip" aria-labelledby="ur-cta-checkout-title">
+        <div class="ur-cta-strip__grid" aria-hidden="true"></div>
+        <div class="container position-relative">
           <div class="row justify-content-center text-center">
             <div class="col-lg-8">
-              <h2 style="font-size: 36px; font-weight: 700; color: #fff; margin-bottom: 20px;">Ready to Transform Your Checkout?</h2>
-              <p style="font-size: 18px; color: rgba(255,255,255,0.9); margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">
+              <h2 id="ur-cta-checkout-title" class="ur-cta-strip__title">Ready to transform your checkout?</h2>
+              <p class="ur-cta-strip__lead">
                 Get a custom checkout that reflects your brand and drives more conversions.
               </p>
-              <a href="contact.html" class="common__btn" style="background: #fff; color: #0078a6; padding: 16px 40px; font-size: 18px; font-weight: 600; border-radius: 50px; text-decoration: none; display: inline-block; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
-                <span>Get Started</span><span><i class="fa-solid fa-arrow-right" style="margin-left: 10px;"></i></span>
+              <a href="contact.html" class="ur-cta-strip__btn">
+                <span class="ur-cta-strip__btn-label">Get Started</span>
+                <span class="ur-cta-strip__btn-icon" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
               </a>
             </div>
           </div>
@@ -342,7 +422,7 @@
     <div class="footer__menu">
       <div class="container">
         <div class="row justify-content-center text-center">
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Company</h4>
               <ul>
@@ -353,7 +433,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Services</h4>
               <ul>
@@ -363,7 +443,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-md-3 col-sm-6 mb-4">
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Products</h4>
               <ul>
@@ -383,11 +463,11 @@
         <div class="row">
           <div class="col-lg-12 text-center">
             <div class="footer__iso-logo">
-              <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
+              <img class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
 
               <span class="footer__logo-divider"></span>
 
-              <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
             </div>
             <div class="footer__copy mt-2">
               <span>
@@ -409,17 +489,18 @@
       </div>
     </div>
 
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/boostrap.bundle.min.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <script src="assets/js/slick.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/counter.min.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script defer src="assets/js/jquery-3.7.1.min.js"></script>
+    <script defer src="assets/js/boostrap.bundle.min.js"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/ScrollToPlugin.min.js"></script>
+<script defer src="assets/js/aos.js"></script>
+    <script defer src="assets/js/owl.carousel.min.js"></script>
+    <script defer src="assets/js/jquery.nice-select.min.js"></script>
+    <script defer src="assets/js/waypoints.min.js"></script>
+    <script defer src="assets/js/counter.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot.js"></script>
   </body>
 </html>

@@ -9,8 +9,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Title -->
     <title>Urbanrupee - Online Payment Platform & PSP Services.</title>
+    <meta name="description" content="UrbanRupee services — payment infrastructure, orchestration, and solutions for businesses." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Services | Urbanrupee" />
+    <meta property="og:url" content="https://urbanrupee.in/services.html" />
+    <meta property="og:image" content="https://urbanrupee.in/assets/images/logo/logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://urbanrupee.in/assets/images/logo/logo.jpeg" />
+    <link rel="canonical" href="https://urbanrupee.in/services.html" />
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/images/logo/favicon.jpeg" />
+    <link rel="shortcut icon" href="assets/images/logo/favicon.jpeg" type="image/jpeg" />
+    <link rel="apple-touch-icon" href="assets/images/logo/favicon.jpeg" />
     <!-- Bootstrap -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <!-- Fontasosome -->
@@ -23,15 +32,14 @@
     <link rel="stylesheet" href="assets/css/aos.css" />
     <!-- Owl Carousel -->
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
-    <!-- Slick -->
-    <link rel="stylesheet" href="assets/css/slick.css" />
     <!-- line awesome -->
     <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
     <!-- Main css -->
     <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/urbanrupee-design-system.css" />
   </head>
 
-  <body>
+  <body class="ur-services-page">
     <!--==================== Preloader Start ====================-->
     <!-- <div class="preloader">
         <div class="animation-container">
@@ -189,14 +197,77 @@
       <div id="smooth-wrapper">
         <div id="smooth-content">
           <!--========================== Banner Section Start ==========================-->
-          <section class="banner__area">
-            <!-- <div class="banner__bg"><img src="assets/images/banner-bg.png" alt="img"></div> -->
-            <div class="container">
+          <section class="banner__area ur-services-banner">
+            <div class="ur-services-banner__glow" aria-hidden="true"></div>
+            <div class="ur-services-banner__grid" aria-hidden="true"></div>
+            <div class="ur-services-banner__waves" aria-hidden="true">
+              <svg
+                class="ur-services-banner__svg"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 2400 200"
+                preserveAspectRatio="none"
+                focusable="false"
+              >
+                <defs>
+                  <linearGradient id="urSvcBannerFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+                    <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.09" />
+                    <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.04" />
+                  </linearGradient>
+                </defs>
+                <g class="ur-services-banner__band ur-services-banner__band--back">
+                  <path
+                    fill="none"
+                    stroke="rgba(125,211,252,0.26)"
+                    stroke-width="2"
+                    d="M0 52 C320 10 640 118 1200 52"
+                  />
+                  <path
+                    fill="none"
+                    stroke="rgba(125,211,252,0.26)"
+                    stroke-width="2"
+                    transform="translate(1200 0)"
+                    d="M0 52 C320 10 640 118 1200 52"
+                  />
+                </g>
+                <g class="ur-services-banner__band ur-services-banner__band--mid">
+                  <path
+                    fill="none"
+                    stroke="rgba(94,234,212,0.2)"
+                    stroke-width="1.25"
+                    d="M0 78 C400 122 720 28 1200 78"
+                  />
+                  <path
+                    fill="none"
+                    stroke="rgba(94,234,212,0.2)"
+                    stroke-width="1.25"
+                    transform="translate(1200 0)"
+                    d="M0 78 C400 122 720 28 1200 78"
+                  />
+                </g>
+                <g class="ur-services-banner__band ur-services-banner__band--front">
+                  <path
+                    fill="url(#urSvcBannerFill)"
+                    stroke="rgba(45,212,191,0.38)"
+                    stroke-width="1.8"
+                    d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                  />
+                  <path
+                    fill="url(#urSvcBannerFill)"
+                    stroke="rgba(45,212,191,0.38)"
+                    stroke-width="1.8"
+                    transform="translate(1200 0)"
+                    d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div class="container position-relative">
               <div class="row">
                 <div class="col-lg-12">
                   <div class="banner__topbar">
                     <div class="banner__title">
-                      <h2>Our's exclusive <span>services</span></h2>
+                      <h2 class="ur-services-banner__title">Our exclusive <span>services</span></h2>
                     </div>
                   </div>
                 </div>
@@ -273,13 +344,78 @@
           <!--========================== Service Brand Section End ==========================-->
 
           <!--========================== Service Details Section Start ==========================-->
-          <section class="service__details">
-            <div class="service__dsp">
-              <!-- <img src="assets/images/yellow-sp.png" alt="img" /> -->
+          <section class="service__details ur-services-details ur-services-details--prism ur-section-gap">
+            <div class="ur-services-details__prism" aria-hidden="true"></div>
+            <div class="ur-services-details__prism-sheen" aria-hidden="true"></div>
+            <div class="ur-services-details__grid" aria-hidden="true"></div>
+            <div class="ur-services-details__waves" aria-hidden="true">
+              <svg
+                class="ur-services-details__svg"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 2400 200"
+                preserveAspectRatio="none"
+                focusable="false"
+              >
+                <defs>
+                  <linearGradient id="urSvcDetailsFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#5de0e6" stop-opacity="0.14" />
+                    <stop offset="50%" stop-color="#38a2c0" stop-opacity="0.08" />
+                    <stop offset="100%" stop-color="#0078a6" stop-opacity="0.04" />
+                  </linearGradient>
+                </defs>
+                <g class="ur-services-details__band ur-services-details__band--back">
+                  <path
+                    fill="none"
+                    stroke="rgba(0,120,166,0.14)"
+                    stroke-width="2"
+                    d="M0 52 C320 10 640 118 1200 52"
+                  />
+                  <path
+                    fill="none"
+                    stroke="rgba(0,120,166,0.14)"
+                    stroke-width="2"
+                    transform="translate(1200 0)"
+                    d="M0 52 C320 10 640 118 1200 52"
+                  />
+                </g>
+                <g class="ur-services-details__band ur-services-details__band--mid">
+                  <path
+                    fill="none"
+                    stroke="rgba(93,224,230,0.22)"
+                    stroke-width="1.25"
+                    d="M0 78 C400 122 720 28 1200 78"
+                  />
+                  <path
+                    fill="none"
+                    stroke="rgba(93,224,230,0.22)"
+                    stroke-width="1.25"
+                    transform="translate(1200 0)"
+                    d="M0 78 C400 122 720 28 1200 78"
+                  />
+                </g>
+                <g class="ur-services-details__band ur-services-details__band--front">
+                  <path
+                    fill="url(#urSvcDetailsFill)"
+                    stroke="rgba(0,120,166,0.2)"
+                    stroke-width="1.8"
+                    d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                  />
+                  <path
+                    fill="url(#urSvcDetailsFill)"
+                    stroke="rgba(0,120,166,0.2)"
+                    stroke-width="1.8"
+                    transform="translate(1200 0)"
+                    d="M0 106 C380 44 620 168 1200 106 L1200 200 L0 200 Z"
+                  />
+                </g>
+              </svg>
             </div>
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-5 col-md-4">
+            <div class="service__dsp">
+              <!-- <img src="assets/images/yellow-sp.webp" alt="img" /> -->
+            </div>
+            <div class="container ur-services-details__container">
+              <div class="row g-3 g-lg-4 align-items-start">
+                <div class="col-lg-4 col-md-5">
                   <div class="service__details__left">
                     <h4>Get best <span>Services</span></h4>
                     <div class="about__mission__wrap__curtomers">
@@ -318,7 +454,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-lg-7 col-md-8">
+                <div class="col-lg-8 col-md-7">
                   <div class="service__details__main">
                     <div class="accordion" id="accordionExample">
                       <div class="accordion-item accor-one">
@@ -733,27 +869,22 @@
           </section>
           <!--========================== Service Details Section End ==========================-->
 
-          <!-- ==================== Footer Start Here ==================== -->
+          <!-- ==================== Footer (same structure as homepage — design-system band + bottom bar) ==================== -->
           <div class="footer__menu">
             <div class="container">
               <div class="row justify-content-center text-center">
-                <!-- Column 1: Company -->
-                <div class="col-md-3 col-sm-6 mb-4">
+                <div class="col-12 col-sm-6 col-lg-4 mb-3">
                   <div class="footer__menu__wrap__item">
                     <h4>Company</h4>
                     <ul>
                       <li><a href="#">Our Team</a></li>
                       <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                      <li>
-                        <a href="terms-of-service.html">Terms & Conditions</a>
-                      </li>
+                      <li><a href="terms-of-service.html">Terms & Conditions</a></li>
                       <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                   </div>
                 </div>
-
-               <!-- Column 2: Solutions -->
-                <div class="col-md-3 col-sm-6 mb-4">
+                <div class="col-12 col-sm-6 col-lg-4 mb-3">
                   <div class="footer__menu__wrap__item">
                     <h4>Solutions</h4>
                     <ul>
@@ -764,119 +895,14 @@
                     </ul>
                   </div>
                 </div>
-
-                <!-- Column 3: Products -->
-                <div class="col-md-3 col-sm-6 mb-4">
+                <div class="col-12 col-sm-6 col-lg-4 mb-3">
                   <div class="footer__menu__wrap__item">
                     <h4>Products</h4>
                     <ul>
-                      <!-- <li><a href="#">Cashier System</a></li> -->
                       <li><a href="product.html">White Label Platform</a></li>
                       <li><a href="product.html">Payment Orchestration layer</a></li>
                       <li><a href="product.html">E-Com Enablement</a></li>
                       <li><a href="product.html">Application Development</a></li>
-                    </ul>
-                  </div>
-                </div>
-
-                <!-- Social Media Icons (centered in the same row) -->
-                <div class="footer__bottombar">
-                  <div class="container">
-                    <div class="row">
-                      <div class="col-lg-12 text-center">
-                        <div class="footer__iso-logo">
-                          <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
-
-                          <span class="footer__logo-divider"></span>
-
-                          <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
-                        </div>
-                        <div class="footer__copy mt-2">
-                          <span>
-                            Copyright © 2025
-                            <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                            rights reserved.
-                          </span>
-                        </div>
-                        
-                        <!-- Social Media Icons -->
-                        <div class="footer__social text-center mt-3">
-                          <ul
-                            style="
-                              display: inline-flex;
-                              gap: 20px;
-                              list-style: none;
-                              padding: 0;
-                              margin: 0;
-                            "
-                          >
-                            <li>
-                              <a
-                                href="https://www.instagram.com/urbanrupee_/"
-                                target="_blank"
-                                ><i class="fa-brands fa-instagram fa-lg"></i
-                              ></a>
-                            </li>
-                            <li>
-                              <a
-                                href="https://www.linkedin.com/company/urbanrupeex/"
-                                target="_blank"
-                                ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                              ></a>
-                            </li>
-                            <!-- <li>
-                              <a href="#" target="_blank"
-                                ><i class="fa-brands fa-facebook-f fa-lg"></i
-                              ></a>
-                            </li> -->
-                            <li>
-                              <a href="https://x.com/urbanrupee" target="_blank"
-                                ><i class="fa-brands fa-twitter fa-lg"></i
-                              ></a>
-                            </li>
-                            <li>
-                              <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
-                                ><i class="fa-brands fa-youtube fa-lg"></i
-                              ></a>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--<div class="col-12 mt-3">
-                  <div class="footer__social text-center">
-                    <ul
-                      style="
-                        display: inline-flex;
-                        gap: 20px;
-                        list-style: none;
-                        padding: 0;
-                        margin: 0;
-                      "
-                    >
-                      <li>
-                        <a
-                          href="https://www.instagram.com/urbanrupee_/"
-                          target="_blank"
-                          ><i class="fa-brands fa-instagram fa-lg"></i
-                        ></a>
-                      </li>
-                      <li>
-                        <a
-                          href="https://www.linkedin.com/company/urbanrupeex/"
-                          target="_blank"
-                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                        ></a>
-                      </li>
-                      
-                      <li>
-                        <a href="https://x.com/urbanrupee" target="_blank"
-                          ><i class="fa-brands fa-twitter fa-lg"></i
-                        ></a>
-                      </li>
-                      
                     </ul>
                   </div>
                 </div>
@@ -888,56 +914,83 @@
             <div class="container">
               <div class="row">
                 <div class="col-lg-12 text-center">
+                  <div class="footer__iso-logo">
+                    <img loading="lazy" decoding="async" class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
+                    <span class="footer__logo-divider"></span>
+                    <img loading="lazy" decoding="async" src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
+                  </div>
                   <div class="footer__copy mt-2">
                     <span>
                       Copyright © 2025
-                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                      rights reserved.
+                      <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All rights reserved.
                     </span>
                   </div>
-                  <div class="footer__iso-logo">
-                    <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
-
-                    <span class="footer__logo-divider"></span>
-
-                    <img src="assets/images/footer/isooooo.png" alt="ISO 27001:2022 Certification" />
+                  <div class="footer__social text-center mt-3">
+                    <ul
+                      style="
+                        display: inline-flex;
+                        gap: 20px;
+                        list-style: none;
+                        padding: 0;
+                        margin: 0;
+                      "
+                    >
+                      <li>
+                        <a href="https://www.instagram.com/urbanrupee_/" target="_blank" rel="noopener noreferrer"
+                          ><i class="fa-brands fa-instagram fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://www.linkedin.com/company/urbanrupeex/" target="_blank" rel="noopener noreferrer"
+                          ><i class="fa-brands fa-linkedin-in fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://x.com/urbanrupee" target="_blank" rel="noopener noreferrer"
+                          ><i class="fa-brands fa-twitter fa-lg"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="https://www.youtube.com/@urbanrupee.1" target="_blank" rel="noopener noreferrer"
+                          ><i class="fa-brands fa-youtube fa-lg"></i
+                        ></a>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>
             </div>
-          </div>-->
+          </div>
           <!-- ==================== Footer End Here ==================== -->
         </div>
       </div>
     </main>
     <!-- Jquery js -->
-    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script defer src="assets/js/jquery-3.7.1.min.js"></script>
     <!-- Bootstrap Bundle Js -->
-    <script src="assets/js/boostrap.bundle.min.js"></script>
+    <script defer src="assets/js/boostrap.bundle.min.js"></script>
     <!-- GSAP js -->
-    <script src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
     <!-- ScrollTrigger js -->
-    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
     <!-- ScrollToPlugin js -->
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <!-- Slick js -->
-    <script src="assets/js/slick.min.js"></script>
+    <script defer src="assets/js/ScrollToPlugin.min.js"></script>
     <!-- AOS js -->
-    <script src="assets/js/aos.js"></script>
+    <script defer src="assets/js/aos.js"></script>
     <!-- Owl Carousel js -->
-    <script src="assets/js/owl.carousel.min.js"></script>
+    <script defer src="assets/js/owl.carousel.min.js"></script>
     <!-- Nice Select js -->
-    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script defer src="assets/js/jquery.nice-select.min.js"></script>
     <!-- Waypoint js -->
-    <script src="assets/js/waypoints.min.js"></script>
+    <script defer src="assets/js/waypoints.min.js"></script>
     <!-- Counter js -->
-    <script src="assets/js/counter.min.js"></script>
+    <script defer src="assets/js/counter.min.js"></script>
 
     <!-- main js -->
-    <script src="assets/js/main.js"></script>
-        <script id="messenger-widget-b" src="https://cdn.botpenguin.com/website-bot.js" defer data-bot="687911808c9a1b09fefe90a0,6878828c0a4b8fba25808d9a"></script>
-
-  </body>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
+    <script defer src="assets/js/urbanrupee-chatbot.js"></script>
+</body>
 
   <!-- Mirrored from coui.site/iTop-live/services.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 08 Apr 2025 00:23:13 GMT -->
 </html>
