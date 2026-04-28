@@ -44,6 +44,22 @@
 (function ($) {
   'use strict';
 
+  function urPrefersReducedMotion() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  function urThrottleRaf(fn) {
+    var scheduled = false;
+    return function () {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(function () {
+        scheduled = false;
+        fn();
+      });
+    };
+  }
+
   // ============== Header Hide Click On Body Js Start ========
   $('.header-button').on('click', function () {
     $('.body-overlay').toggleClass('show');
@@ -55,7 +71,7 @@
   // =============== Header Hide Click On Body Js End =========
 
   // // ========================= Header Sticky Js Start ==============
-  $(window).on('scroll', function () {
+  var urUpdateHeaderSticky = urThrottleRaf(function () {
     if ($(window).scrollTop() >= 300) {
       $('.header').addClass('fixed-header');
     } else {
@@ -67,7 +83,7 @@
   // //============================ Scroll To Top Icon Js Start =========
   var btn = $('.scroll-top');
 
-  $(window).on('scroll', function () {
+  var urUpdateScrollTopBtn = urThrottleRaf(function () {
     if ($(window).scrollTop() > 300) {
       btn.addClass('show');
     } else {
@@ -132,8 +148,8 @@
     nav: false,
     navText: ['<i class="fas fa-long-arrow-alt-left"></i>', '<i class="fas fa-long-arrow-alt-right"></i>'],
     autoplay: true,
-    smartSpeed: 2000,
-    autoplayTimeout: 3500,
+    smartSpeed: 650,
+    autoplayTimeout: 5200,
     items: 3,
     margin: 22,
     slideToScroll: 1,
@@ -219,7 +235,7 @@
     nav: false,
     navText: ['<i class="fas fa-long-arrow-alt-left"></i>', '<i class="fas fa-long-arrow-alt-right"></i>'],
     autoplay: true,
-    smartSpeed: 3000,
+    smartSpeed: 800,
     autoplayTimeout: 4500,
     items: 1,
     margin: 20,
@@ -236,8 +252,8 @@
     nav: false,
     navText: ['<i class="fas fa-long-arrow-alt-left"></i>', '<i class="fas fa-long-arrow-alt-right"></i>'],
     autoplay: true,
-    smartSpeed: 3000,
-    autoplayTimeout: 2500,
+    smartSpeed: 800,
+    autoplayTimeout: 4000,
     items: 6,
     margin: 40,
     slideToScroll: 1,
@@ -351,11 +367,17 @@
   if (typeof AOS !== 'undefined') {
     AOS.init({
       easing: 'ease-out-cubic',
-      duration: 650,
+      duration: 520,
       once: true,
       mirror: false,
-      offset: 40,
-      disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+      offset: 32,
+      disableMutationObserver: true,
+      throttleDelay: 120,
+      debounceDelay: 80,
+      disable: function () {
+        if (urPrefersReducedMotion()) return true;
+        return window.innerWidth < 768;
+      },
     });
   }
   // ========================= AOS Js End =====================
@@ -458,12 +480,22 @@
   // Prevent close on scroll when cursor is in menu
   var scrollJustHappened = false;
   var scrollGuardTimer;
-  $(window).on('scroll', function() {
+  function urOnNavScrollGuard() {
     if (window.innerWidth <= 991) return;
     scrollJustHappened = true;
     clearTimeout(scrollGuardTimer);
-    scrollGuardTimer = setTimeout(function() { scrollJustHappened = false; }, 200);
-  });
+    scrollGuardTimer = setTimeout(function () {
+      scrollJustHappened = false;
+    }, 200);
+  }
+
+  /** One passive window scroll listener (fewer main-thread listeners than multiple jQuery scroll binds). */
+  function urOnWindowScrollCombined() {
+    urUpdateHeaderSticky();
+    urUpdateScrollTopBtn();
+    urOnNavScrollGuard();
+  }
+  window.addEventListener('scroll', urOnWindowScrollCombined, { passive: true });
   $(document).on('hide.bs.dropdown', '.navbar .nav-item.dropdown', function(e) {
     if (window.innerWidth <= 991) return;
     if (scrollJustHappened) e.preventDefault();
@@ -563,9 +595,17 @@
   // ========================= GSAP Js Start =====================
 
   var _urScrollGsapSelectors =
-    '.hero__wrap__title,.hero__thumb,.hero__thumb__sr1,.hero__thumb__sr2,.app__main__img,.app__main__sp.sp1,.app__main__sp.sp2,.app__main__sp.sp3,.app__main__sp.sp4,.counter__main__single,.blog__details__wrap__sidebar,.service__details__left,.service__dsp';
-  if ($(_urScrollGsapSelectors).length) {
+    '.hero__wrap__title,.hero__thumb,.hero__thumb__sr1,.hero__thumb__sr2,.counter__main__single';
+  if (!urPrefersReducedMotion() && $(_urScrollGsapSelectors).length) {
     gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+    try {
+      if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.config) {
+        ScrollTrigger.config({
+          limitCallbacks: true,
+          ignoreMobileResize: true,
+        });
+      }
+    } catch (e) {}
 
   if (window.matchMedia("(max-width: 767px)").matches) {
 
@@ -621,73 +661,8 @@
     }
   }
 
-
-  // App Section
-  if ($('.app__main__img').length) {
-    gsap.to(".app__main__img", {
-      scrollTrigger: {
-        trigger: ".app__main__img", // The element you want to make sticky
-        start: "top top+=100px", // Start pinning when ".element" reaches the top of the viewport
-        endTrigger: ".app__main__platform", // End pinning when ".second-element" enters the viewport
-        end: "top center", // End pinning when ".second-element" reaches the center of the viewport
-        pin: true, // Makes the element sticky
-        pinSpacing: true, // Optional: Adds space for the pinned element
-      }
-    });
-  }
-
-  if ($('.app__main__sp.sp1').length) {
-    gsap.to(".app__main__sp.sp1", {
-      scrollTrigger: {
-        trigger: ".app__main__sp.sp1", // The element you want to make sticky
-        start: "top top+=500px", // Start pinning when ".element" reaches the top of the viewport
-        endTrigger: ".app__main__platform", // End pinning when ".second-element" enters the viewport
-        end: "top bottom", // End pinning when ".second-element" reaches the center of the viewport
-        pin: true, // Makes the element sticky
-        pinSpacing: true, // Optional: Adds space for the pinned element
-      }
-    });
-  }
-
-  if ($('.app__main__sp.sp2').length) {
-    gsap.to(".app__main__sp.sp2", {
-      scrollTrigger: {
-        trigger: ".app__main__sp.sp2", // The element you want to make sticky
-        start: "top top+=500px", // Start pinning when ".element" reaches the top of the viewport
-        endTrigger: ".app__main__platform", // End pinning when ".second-element" enters the viewport
-        end: "top bottom", // End pinning when ".second-element" reaches the center of the viewport
-        pin: true, // Makes the element sticky
-        pinSpacing: true, // Optional: Adds space for the pinned element
-      }
-    });
-  }
-
-  if ($('.app__main__sp.sp3').length) {
-    gsap.to(".app__main__sp.sp3", {
-      scrollTrigger: {
-        trigger: ".app__main__sp.sp3", // The element you want to make sticky
-        start: "top top+=300px", // Start pinning when ".element" reaches the top of the viewport
-        endTrigger: ".app__main__platform", // End pinning when ".second-element" enters the viewport
-        end: "top bottom", // End pinning when ".second-element" reaches the center of the viewport
-        pin: true, // Makes the element sticky
-        pinSpacing: true, // Optional: Adds space for the pinned element
-      }
-    });
-  }
-
-  if ($('.app__main__sp.sp4').length) {
-    gsap.to(".app__main__sp.sp4", {
-      scrollTrigger: {
-        trigger: ".app__main__sp.sp4", // The element you want to make sticky
-        start: "top top+=300px", // Start pinning when ".element" reaches the top of the viewport
-        endTrigger: ".app__main__platform", // End pinning when ".second-element" enters the viewport
-        end: "top bottom", // End pinning when ".second-element" reaches the center of the viewport
-        pin: true, // Makes the element sticky
-        pinSpacing: true, // Optional: Adds space for the pinned element
-      }
-    });
-  }
-
+  /* App section: removed GSAP ScrollTrigger pin stack (5 concurrent pins caused severe scroll jank).
+     Layout stays in normal document flow; see urbanrupee-design-system.css for any spacing tweaks. */
 
   // Counter Section
   if ($('.counter__main__single').length) {
@@ -703,66 +678,28 @@
   }
 
 
-  // Blog Details Section
-  if ($('.blog__details__wrap__sidebar').length) {
-    gsap.to(".blog__details__wrap__sidebar", {
-      scrollTrigger: {
-        trigger: ".blog__details__wrap__sidebar",
-        start: "top top+=80", // When the top of the sticky element hits the top of the viewport
-        endTrigger: ".blog__details__wrap__main",
-        end: "bottom center+=400", // When the bottom of the target element hits the top of the viewport
-        pin: true, // Make the sticky element "stick" in place
-        pinSpacing: false, // Prevent extra space from being added
-        scrub: true // Smoothly transition with scroll
-      }
-    });
-  }
+  /* Blog / service sidebars: pin removed — use CSS position:sticky in urbanrupee-design-system.css */
 
+  // Service Accordion (GSAP pin removed for scroll performance)
 
-  // Service Accordion
-
-  if (window.matchMedia("(max-width: 769px)").matches) {
-
-  } else {
-    if ($('.service__details__left').length) {
-      gsap.to(".service__details__left", {
-        scrollTrigger: {
-          trigger: ".service__details__left", // The element you want to make sticky
-          start: "top top", // Start pinning when ".element" reaches the top of the viewport
-          endTrigger: ".service__details__main", // End pinning when ".second-element" enters the viewport
-          end: "bottom bottom", // End pinning when ".second-element" reaches the center of the viewport
-          pin: true, // Makes the element sticky
-          pinSpacing: true, // Optional: Adds space for the pinned element
-        }
-      });
-    }
-
-    if ($('.service__dsp').length) {
-      gsap.to(".service__dsp", {
-        scrollTrigger: {
-          trigger: ".service__dsp", // The element you want to make sticky
-          start: "top top", // Start pinning when ".element" reaches the top of the viewport
-          endTrigger: ".service__details__main", // End pinning when ".second-element" enters the viewport
-          end: "bottom bottom+=200", // End pinning when ".second-element" reaches the center of the viewport
-          pin: true, // Makes the element sticky
-          pinSpacing: true, // Optional: Adds space for the pinned element
-        }
-      });
-    }
-  }
   }
 
   // ========================= GSAP Js End =====================
 
 
   // ========================= Cursor Js Start =====================
-  if ($('.cursor').length) {
+  if (
+    $('.cursor').length &&
+    !urPrefersReducedMotion() &&
+    window.matchMedia &&
+    window.matchMedia('(pointer: fine)').matches
+  ) {
     gsap.set(".cursor", {
       xPercent: -50,
       yPercent: -50
     });
 
-    let xTo = gsap.quickTo(".cursor", "x", {
+    var xTo = gsap.quickTo(".cursor", "x", {
         duration: 0.3,
         ease: "power3"
       }),
@@ -771,10 +708,24 @@
         ease: "power3"
       });
 
-    window.addEventListener("mousemove", e => {
-      xTo(e.clientX);
-      yTo(e.clientY);
-    });
+    var urCursorX = 0;
+    var urCursorY = 0;
+    var urCursorScheduled = false;
+    window.addEventListener(
+      'mousemove',
+      function (e) {
+        urCursorX = e.clientX;
+        urCursorY = e.clientY;
+        if (urCursorScheduled) return;
+        urCursorScheduled = true;
+        requestAnimationFrame(function () {
+          urCursorScheduled = false;
+          xTo(urCursorX);
+          yTo(urCursorY);
+        });
+      },
+      { passive: true }
+    );
   }
   // ========================= Cursor Js End =====================
 

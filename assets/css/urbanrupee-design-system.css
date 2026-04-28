@@ -76,33 +76,8 @@
 }
 
 .hero__area--modern::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to bottom, rgba(0, 120, 166, 0.22) 1px, transparent 1px),
-    linear-gradient(to right, rgba(56, 189, 248, 0.2) 1px, transparent 1px);
-  background-size: 24px 24px;
-  background-position: 0 0;
-  opacity: 0.92;
-  -webkit-mask-image: radial-gradient(
-    ellipse 108% 94% at 50% 44%,
-    #000 0%,
-    #000 48%,
-    rgba(0, 0, 0, 0.5) 72%,
-    rgba(0, 0, 0, 0.14) 90%,
-    transparent 100%
-  );
-  mask-image: radial-gradient(
-    ellipse 108% 94% at 50% 44%,
-    #000 0%,
-    #000 48%,
-    rgba(0, 0, 0, 0.5) 72%,
-    rgba(0, 0, 0, 0.14) 90%,
-    transparent 100%
-  );
+  content: none;
+  display: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -414,7 +389,7 @@
   z-index: 2;
 }
 
-/* Domestic slide — Juspay mark over phone (swap official SVG in /assets/images/partners/ anytime) */
+/* Domestic slide — Urbanrupee mark over phone (SVG in /assets/images/partners/) */
 .service__area--cards .service-card__image--partner {
   position: relative;
 }
@@ -500,7 +475,7 @@
   width: min(220px, 72%);
 }
 
-/* About page — “About UrbanRupee” hero title (brand #5de0e6 · #0078a6) */
+/* About page — “About Urbanrupee” hero title (brand #5de0e6 · #0078a6) */
 .about__details .section-title-modern {
   color: #0078a6;
   background-image: linear-gradient(100deg, #5de0e6 0%, #3db9c9 40%, #0d7aa3 78%, #0078a6 100%);
@@ -613,26 +588,14 @@
 }
 
 .footer__menu .footer__menu__wrap__item {
-  padding: 1.15rem 1rem 1.25rem;
-  border-radius: 14px;
-  border: 1px solid rgba(125, 211, 252, 0.14);
-  background: linear-gradient(165deg, rgba(15, 23, 42, 0.72) 0%, rgba(15, 23, 42, 0.45) 100%);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow:
-    0 14px 40px rgba(0, 0, 0, 0.35),
-    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  padding: 0.5rem 0.75rem 1rem;
+  border-radius: 0;
+  border: none;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
   height: 100%;
-  transition:
-    border-color 0.35s var(--ur-ease-soft),
-    background 0.35s ease,
-    box-shadow 0.35s ease;
-}
-
-.footer__menu .footer__menu__wrap__item:hover {
-  border-color: rgba(93, 224, 230, 0.32);
-  background: rgba(255, 255, 255, 0.07);
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
 }
 
 .footer__menu .footer__menu__wrap__item h4 {
@@ -796,25 +759,25 @@ a.common__btn:active,
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(to bottom, rgba(45, 212, 191, 0.42) 1px, transparent 1px),
-    linear-gradient(to right, rgba(56, 189, 248, 0.34) 1px, transparent 1px);
+    linear-gradient(to bottom, rgba(94, 234, 212, 0.58) 1px, transparent 1px),
+    linear-gradient(to right, rgba(56, 189, 248, 0.5) 1px, transparent 1px);
   background-size: 24px 24px;
-  background-position: 0 0;
+  background-position: 0 0, 0 0;
   opacity: 1;
   -webkit-mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 42%,
-    rgba(0, 0, 0, 0.72) 56%,
-    rgba(0, 0, 0, 0.22) 72%,
+    #000 48%,
+    rgba(0, 0, 0, 0.82) 58%,
+    rgba(0, 0, 0, 0.38) 74%,
     transparent 100%
   );
   mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 42%,
-    rgba(0, 0, 0, 0.72) 56%,
-    rgba(0, 0, 0, 0.22) 72%,
+    #000 48%,
+    rgba(0, 0, 0, 0.82) 58%,
+    rgba(0, 0, 0, 0.38) 74%,
     transparent 100%
   );
 }
@@ -830,17 +793,12 @@ a.common__btn:active,
 
 @media (prefers-reduced-motion: no-preference) {
   .ur-why-choose-dark__grid {
-    animation: ur-why-choose-grid-flow 9s linear infinite;
+    animation: ur-why-choose-grid-flow 6s linear infinite;
   }
 }
 
 .ur-why-choose-dark__waves {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-  opacity: 0.42;
+  display: none;
 }
 
 .ur-why-choose-dark__svg {
@@ -1073,7 +1031,7 @@ a.common__btn:active,
   letter-spacing: -0.02em;
 }
 
-/* Hero → below fold: UrbanRupee “bridge” — cyan → navy, grid, glass feature chips */
+/* Hero → below fold: Urbanrupee “bridge” — cyan → navy, grid, glass feature chips */
 .ur-brand-bridge {
   position: relative;
   isolation: isolate;
@@ -1165,8 +1123,117 @@ a.common__btn:active,
   transform: scale(1.08);
 }
 
+/* Home — banking partner single-line rotating rail */
+.ur-banking-partners {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.25rem, 3vw, 2rem) 0 clamp(1.5rem, 3.25vw, 2.4rem);
+  background: linear-gradient(180deg, #f8fbff 0%, #f1f7fb 100%);
+  border-bottom: 1px solid rgba(2, 44, 68, 0.1);
+}
+
+.ur-banking-partners__head {
+  text-align: center;
+  margin-bottom: clamp(0.8rem, 2vw, 1.2rem);
+}
+
+.ur-banking-partners__head h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 1.05rem + 1vw, 2rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #08304b;
+}
+
+.ur-banking-partners__rail {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ur-banking-partners__rail::before,
+.ur-banking-partners__rail::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: clamp(40px, 6vw, 90px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ur-banking-partners__rail::before {
+  left: 0;
+  background: linear-gradient(90deg, #f3f8fc 0%, rgba(243, 248, 252, 0) 100%);
+}
+
+.ur-banking-partners__rail::after {
+  right: 0;
+  background: linear-gradient(270deg, #f3f8fc 0%, rgba(243, 248, 252, 0) 100%);
+}
+
+.ur-banking-partners__track {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 2vw, 1.25rem);
+  width: max-content;
+  padding: 0 clamp(0.75rem, 2vw, 1.5rem);
+  animation: ur-bank-logos-scroll 28s linear infinite;
+}
+
+.ur-banking-partners__item {
+  width: clamp(170px, 18vw, 240px);
+  height: clamp(88px, 9vw, 110px);
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid rgba(2, 44, 68, 0.12);
+  box-shadow: 0 10px 22px rgba(2, 44, 68, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  flex: 0 0 auto;
+}
+
+.ur-banking-partners__item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ur-banking-partners__logo--kotak {
+  transform: scale(1.42);
+  transform-origin: center;
+}
+
+.ur-banking-partners__logo--jio {
+  max-width: 84%;
+  max-height: 64%;
+}
+
+@keyframes ur-bank-logos-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 767px) {
+  .ur-banking-partners__item {
+    width: clamp(140px, 44vw, 180px);
+    height: clamp(78px, 22vw, 95px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ur-brand-bridge::before {
+    animation: none !important;
+  }
+
+  .ur-banking-partners__track {
     animation: none !important;
   }
 
@@ -1187,6 +1254,8 @@ a.common__btn:active,
     linear-gradient(to right, rgba(0, 120, 166, 0.085) 1px, transparent 1px) !important;
   background-size: var(--ur-space-4) var(--ur-space-4) !important;
   background-repeat: repeat !important;
+  padding-top: clamp(1.35rem, 3vw, 2.25rem) !important;
+  padding-bottom: clamp(1.35rem, 3vw, 2.25rem) !important;
 }
 
 @keyframes ur-testimonial-grid-pan {
@@ -1237,7 +1306,7 @@ a.common__btn:active,
 
 .testimonial__area .owl-carousel .owl-stage-outer {
   padding-top: var(--ur-space-3) !important;
-  padding-bottom: clamp(3.1rem, 5.5vw, 4.75rem) !important;
+  padding-bottom: clamp(1rem, 2.6vw, 1.8rem) !important;
 }
 
 @media screen and (max-width: 767px) {
@@ -1255,7 +1324,12 @@ a.common__btn:active,
 
 .testimonial__area .testimonial__wrap.owl-carousel {
   padding-top: var(--ur-space-2) !important;
-  padding-bottom: var(--ur-space-2) !important;
+  padding-bottom: 0.35rem !important;
+}
+
+.testimonial__wrap {
+  gap: 12px !important;
+  padding: 12px 8px !important;
 }
 
 /* Testimonial carousel — card interior + dots (beats legacy 5rem title spacing inside owl) */
@@ -2121,12 +2195,68 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background-color: #f8fafc;
-  background-image:
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.11) 1px, transparent 1px),
-    linear-gradient(to right, rgba(148, 163, 184, 0.11) 1px, transparent 1px);
-  background-size: 40px 40px;
-  background-position: 0 0;
+  background:
+    linear-gradient(180deg, #020b16 0%, #071a2f 52%, #0b223a 100%);
+}
+
+.ur-contact-page-shell__globe {
+  display: none !important;
+}
+
+.ur-contact-page-shell__globe::before {
+  content: none;
+}
+
+.ur-contact-page-shell__globe::after {
+  content: none;
+}
+
+.ur-contact-page-shell__globe-core {
+  display: none !important;
+}
+
+@keyframes ur-contact-globe-ring-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes ur-contact-globe-core-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes ur-contact-globe-pulse {
+  0%,
+  100% {
+    transform: scale(0.992);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.012);
+    opacity: 0.98;
+  }
+}
+
+@media (max-width: 991px) {
+  .ur-contact-page-shell__globe::after {
+    width: 140vw;
+    height: 140vw;
+    top: 52%;
+  }
+
+  .ur-contact-page-shell__globe-core {
+    width: 128vw;
+    height: 128vw;
+    top: 52%;
+  }
 }
 
 .ur-contact-page-shell::before {
@@ -2136,8 +2266,25 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 85% 55% at 50% -18%, rgba(56, 189, 248, 0.12), transparent 55%),
-    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(0, 120, 166, 0.06), transparent 52%);
+    linear-gradient(180deg, rgba(1, 8, 16, 0.02) 0%, rgba(2, 12, 24, 0.18) 40%, rgba(4, 19, 36, 0.46) 74%, rgba(7, 26, 47, 0.68) 100%),
+    url("../images/contact-earth-large.jpg");
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, 100% auto;
+  background-position: center top, center top;
+  filter: saturate(1.25) contrast(1.14) brightness(1.06);
+}
+
+.ur-contact-page-shell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.09) 1px, transparent 1px),
+    linear-gradient(to right, rgba(45, 212, 191, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.08;
 }
 
 .ur-contact-page-shell__inner {
@@ -2147,7 +2294,7 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
 
 .ur-contact-page__intro {
   font-size: 1.125rem;
-  color: #64748b;
+  color: rgba(226, 232, 240, 0.9);
   max-width: 700px;
   margin: 0 auto;
   line-height: 1.65;
@@ -2194,16 +2341,19 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
 .ur-contact-welcome__title {
   font-size: 2rem;
   font-weight: 700;
-  color: #1e293b;
+  color: #eaf7ff;
   margin: 0;
   letter-spacing: -0.02em;
+  text-shadow: 0 2px 12px rgba(2, 6, 23, 0.4);
 }
 
 .ur-contact-welcome__text {
   font-size: 16px;
   line-height: 1.8;
-  color: #475569;
+  color: rgba(226, 232, 240, 0.94);
   margin-bottom: 0;
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(2, 6, 23, 0.35);
 }
 
 .ur-contact-hero--lift {
@@ -3220,6 +3370,48 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
   font-weight: 400;
 }
 
+.ur-services-intro {
+  padding: clamp(1.1rem, 2.5vw, 2rem) 0 clamp(0.35rem, 1.1vw, 0.8rem);
+}
+
+.ur-services-intro__panel {
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(240, 249, 255, 0.86)),
+    linear-gradient(120deg, rgba(56, 189, 248, 0.08), rgba(45, 212, 191, 0.06));
+  box-shadow: 0 14px 32px rgba(2, 44, 68, 0.08);
+  padding: clamp(0.95rem, 2vw, 1.25rem) clamp(0.95rem, 2.5vw, 1.5rem);
+}
+
+.ur-services-intro__eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #036b96;
+  font-weight: 700;
+}
+
+.ur-services-intro__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.ur-services-intro__chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(2, 132, 199, 0.18);
+  background: rgba(255, 255, 255, 0.86);
+  color: #0f3450;
+  font-size: 0.83rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
 /* -------------------------------------------------------------------------- */
 /* White Label — light ice hero (Payment-style stack; unique ribbon waves) */
 /* -------------------------------------------------------------------------- */
@@ -3625,6 +3817,15 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
 
 .ur-services-page .service__details__left {
   padding-top: clamp(1.25rem, 3.5vw, 2.75rem) !important;
+  border-radius: 16px;
+  padding-left: clamp(1rem, 2.2vw, 1.35rem);
+  padding-right: clamp(1rem, 2.2vw, 1.35rem);
+  padding-bottom: clamp(1rem, 2.4vw, 1.45rem);
+  border: 1px solid rgba(15, 118, 110, 0.14);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(241, 245, 249, 0.9)),
+    linear-gradient(140deg, rgba(45, 212, 191, 0.08), rgba(56, 189, 248, 0.08));
+  box-shadow: 0 14px 28px rgba(2, 44, 68, 0.08);
 }
 
 @media (min-width: 992px) {
@@ -3691,6 +3892,8 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
   min-width: 0;
   text-align: left;
   line-height: 1.55;
+  font-weight: 700;
+  color: #0f2f44;
   overflow-wrap: anywhere;
   hyphens: auto;
 }
@@ -3716,6 +3919,135 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
 
 .ur-services-page .service__details__main .accordion-item + .accordion-item {
   margin-top: clamp(0.35rem, 1.2vw, 0.85rem);
+}
+
+.ur-services-page .service__details__main .accordion-item {
+  border-radius: 14px !important;
+  border: 1px solid rgba(15, 118, 110, 0.12) !important;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(2, 44, 68, 0.07);
+}
+
+/* All Services — remove persistent left gutter by stacking intro + accordion full width */
+.ur-services-page .ur-services-details .row.align-items-start > .col-lg-4,
+.ur-services-page .ur-services-details .row.align-items-start > .col-lg-8 {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.ur-services-page .service__details__left {
+  position: static !important;
+  top: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin-bottom: clamp(1rem, 2.4vw, 1.6rem);
+}
+
+.ur-services-page .service__details__main {
+  border-left: 0 !important;
+  border-right: 0 !important;
+}
+
+/* Custom Checkout — key features in same dark fintech grid mood as home "Why Choose" */
+.ur-key-features-dark {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 78% 62% at 50% -16%, rgba(45, 212, 191, 0.2), transparent 56%),
+    radial-gradient(ellipse 56% 44% at 8% 100%, rgba(56, 189, 248, 0.14), transparent 52%),
+    radial-gradient(ellipse 52% 42% at 100% 24%, rgba(30, 64, 175, 0.2), transparent 50%),
+    linear-gradient(165deg, #051b34 0%, #07294a 48%, #03162c 100%) !important;
+  border-top: 1px solid rgba(125, 211, 252, 0.16);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.ur-key-features-dark::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.12) 1px, transparent 1px),
+    linear-gradient(to right, rgba(45, 212, 191, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.72;
+}
+
+.ur-key-features-dark > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.ur-key-features-dark .section-title-modern {
+  color: #dbf4ff !important;
+}
+
+.ur-key-features-dark .section-subtitle-modern {
+  color: rgba(203, 225, 240, 0.88) !important;
+}
+
+.ur-key-features-dark .col-lg-4 > div {
+  background: linear-gradient(180deg, rgba(8, 47, 73, 0.82), rgba(10, 43, 68, 0.76)) !important;
+  border: 1px solid rgba(125, 211, 252, 0.18) !important;
+  box-shadow: 0 14px 28px rgba(2, 6, 23, 0.42) !important;
+  backdrop-filter: blur(2px);
+}
+
+.ur-key-features-dark .col-lg-4 > div h4 {
+  color: #dff6ff !important;
+}
+
+.ur-key-features-dark .col-lg-4 > div p {
+  color: rgba(203, 225, 240, 0.86) !important;
+}
+
+/* Hyper Checkout — "Revenue lives in the last mile" dark premium statement card */
+.ur-hyper-mile-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+  box-shadow: 0 18px 34px rgba(2, 6, 23, 0.38);
+  background:
+    radial-gradient(ellipse 82% 64% at 50% -22%, rgba(45, 212, 191, 0.22), transparent 58%),
+    radial-gradient(ellipse 55% 44% at 8% 100%, rgba(56, 189, 248, 0.14), transparent 54%),
+    linear-gradient(165deg, #051a32 0%, #07294a 52%, #041426 100%);
+}
+
+.ur-hyper-mile-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.12) 1px, transparent 1px),
+    linear-gradient(to right, rgba(45, 212, 191, 0.1) 1px, transparent 1px);
+  background-size: 26px 26px;
+  opacity: 0.68;
+}
+
+.ur-hyper-mile-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.ur-hyper-mile-card .las {
+  background: linear-gradient(90deg, #a5f3fc, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ur-hyper-mile-card h3 {
+  color: #def6ff !important;
+}
+
+.ur-hyper-mile-card p {
+  color: rgba(214, 234, 246, 0.92) !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3936,3 +4268,108 @@ main [style*="box-shadow: 0 4px 20px rgba(0,0,0,0.08)"]:hover {
    <link rel="dns-prefetch" href="https://YOUR-CDN-HOST">
    <link rel="preconnect" href="https://YOUR-CDN-HOST" crossorigin>
    and switch asset URLs to that host. */
+
+/* -------------------------------------------------------------------------- */
+/* Performance — scroll / paint (replaces heavy GSAP pin where removed)        */
+/* -------------------------------------------------------------------------- */
+
+@media (pointer: coarse) {
+  .cursor {
+    display: none !important;
+    pointer-events: none !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .blog__details__wrap__sidebar {
+    position: sticky;
+    top: 92px;
+    align-self: flex-start;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+  }
+
+  .ur-services-page .service__details__left {
+    position: sticky !important;
+    top: 108px !important;
+    align-self: flex-start;
+    z-index: 3;
+    min-height: calc(100vh - 150px);
+    max-height: none;
+    overflow: visible;
+  }
+
+  .ur-services-page .service__details__left .about__mission__wrap__curtomers {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .footer__menu .footer__menu__wrap__item,
+  .why-choose-modern.ur-why-choose-dark .feature-card-modern,
+  .ur-brand-bridge__cell,
+  .ur-contact-form-card,
+  .ur-contact-hero--lift,
+  .ur-pay-benefits-showcase__card,
+  .feature__area.ur-features-fintech .feature-row .feature__main {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .hero__area--modern::before,
+  .ur-about-commitment__grid,
+  .ur-about-brand-grid-band::before,
+  .ur-about-solutions-trio-band__grid,
+  .footer__menu::before,
+  .ur-why-choose-dark__ambient,
+  .ur-why-choose-dark__grid,
+  .ur-why-choose-dark__svg,
+  .ur-why-choose-dark__band--back,
+  .ur-why-choose-dark__band--mid,
+  .ur-why-choose-dark__band--front,
+  .ur-brand-bridge::before,
+  .testimonial__area,
+  .counter__area::before,
+  .ur-features-fintech__gradient,
+  .ur-features-fintech__dots,
+  .ur-features-fintech__node,
+  .ur-advanced-pay-features__shimmer,
+  .ur-advanced-pay-features__svg,
+  .ur-advanced-pay-features__band--back,
+  .ur-advanced-pay-features__band--mid,
+  .ur-advanced-pay-features__band--front,
+  .ur-pay-benefits-showcase__mesh,
+  .ur-pay-benefits-showcase__gridlines,
+  .ur-pay-benefits-showcase__glitter,
+  .ur-about-finale__glow,
+  .ur-about-finale__svg,
+  .ur-about-finale__band--back,
+  .ur-about-finale__band--mid,
+  .ur-about-finale__band--front,
+  .ur-about-vision-card__glow,
+  .ur-about-vision-card__svg,
+  .ur-about-vision-card__band--back,
+  .ur-about-vision-card__band--mid,
+  .ur-about-vision-card__band--front,
+  .ur-services-banner__grid,
+  .ur-services-banner__svg,
+  .ur-services-banner__band--back,
+  .ur-services-banner__band--mid,
+  .ur-services-banner__band--front,
+  .ur-wl-hero__grid,
+  .ur-wl-hero__svg,
+  .ur-wl-hero__strand--a,
+  .ur-wl-hero__strand--b,
+  .ur-wl-hero__strand--c,
+  .ur-wl-visibility-panel__grid,
+  .ur-services-details__grid,
+  .ur-services-details__svg,
+  .ur-services-details__band--back,
+  .ur-services-details__band--mid,
+  .ur-services-details__band--front,
+  .ur-fintech-feature-band::before,
+  .ur-cta-strip__grid,
+  body.home-page main.overflow-hidden > section[style*="rgba(93, 224, 230, 0.05)"]::before {
+    animation: none !important;
+  }
+}

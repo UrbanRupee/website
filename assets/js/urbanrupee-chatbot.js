@@ -12,7 +12,7 @@
     return typeof window !== "undefined" && window.URBANRUPEE_CHATBOT_WIKIPEDIA === true;
   }
 
-  var STYLE_ID = "urbanrupee-chatbot-inline-css-v10";
+  var STYLE_ID = "urbanrupee-chatbot-inline-css-v11";
   var FAB_SVG =
     '<svg class="ur-chat__fab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
 
@@ -116,17 +116,28 @@
       "#ur-chat-root textarea.ur-chat__input{resize:none;min-height:72px;max-height:132px;line-height:1.45;padding:10px 14px;border-radius:16px;overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none}" +
       "#ur-chat-root textarea.ur-chat__input::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}" +
       "#ur-chat-root .ur-chat__count{font-size:.65rem;color:#64748b;white-space:nowrap;align-self:flex-end;padding-bottom:4px}" +
-      "#ur-chat-root .ur-chat__head-actions{display:flex;align-items:center;gap:4px;flex-shrink:0;margin-left:4px}" +
-      "#ur-chat-root .ur-chat__lang-btn{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;border-radius:8px;padding:4px 8px;font-size:.65rem;font-weight:600;cursor:pointer}" +
-      "#ur-chat-root .ur-chat__lang-btn[aria-pressed=true]{background:rgba(255,255,255,.35)}" +
+      "#ur-chat-root .ur-chat__head-actions{position:relative;display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:4px}" +
+      "#ur-chat-root .ur-chat__lang-trigger{display:inline-flex;align-items:center;gap:8px;max-width:170px;border:1px solid rgba(255,255,255,.42);background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,.12));color:#fff;border-radius:10px;padding:7px 10px;font-size:.68rem;font-weight:700;cursor:pointer;outline:none;line-height:1.1;box-shadow:0 3px 10px rgba(0,0,0,.12)}" +
+      "#ur-chat-root .ur-chat__lang-trigger:focus-visible{border-color:rgba(255,255,255,.78);box-shadow:0 0 0 2px rgba(255,255,255,.2)}" +
+      "#ur-chat-root .ur-chat__lang-trigger-label{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
+      "#ur-chat-root .ur-chat__lang-caret{font-size:.9rem;opacity:.9;line-height:1}" +
+      "#ur-chat-root .ur-chat__lang-menu{position:absolute;top:calc(100% + 8px);right:0;min-width:220px;max-width:min(80vw,280px);max-height:min(240px,52vh);overflow:auto;padding:8px;background:#fff;border:1px solid rgba(26,126,162,.2);border-radius:12px;box-shadow:0 14px 36px rgba(15,23,42,.24);z-index:2147483647}" +
+      "#ur-chat-root .ur-chat__lang-option{display:block;width:100%;text-align:left;padding:7px 10px;border:none;background:transparent;color:#0f172a;font-size:.72rem;font-weight:600;border-radius:8px;cursor:pointer}" +
+      "#ur-chat-root .ur-chat__lang-option:hover{background:rgba(56,189,248,.12)}" +
+      "#ur-chat-root .ur-chat__lang-option.is-active{background:rgba(26,126,162,.16);color:#075985}" +
+      "#ur-chat-root .ur-chat__head{z-index:6!important}" +
+      "#ur-chat-root .ur-chat__messages-wrap,#ur-chat-root .ur-chat__typing,#ur-chat-root .ur-chat__foot,#ur-chat-root .ur-chat__team-cta{z-index:1!important}" +
       "#ur-chat-root .ur-chat__team-cta{text-align:center;padding:8px 12px 10px;background:rgba(248,250,252,.65);border-top:1px solid rgba(26,126,162,.1)}" +
       "#ur-chat-root .ur-chat__team-cta a{color:#1a7ea2;font-weight:600;font-size:.72rem;text-decoration:none}" +
       "#ur-chat-root .ur-chat__team-cta a:hover{text-decoration:underline}" +
-      "#ur-chat-root .ur-chat__msg-tools{display:flex;gap:6px;margin-top:6px;align-items:center}" +
-      "#ur-chat-root .ur-chat__thumb{border:none;background:transparent;cursor:pointer;font-size:.85rem;opacity:.65;padding:0 2px}" +
-      "#ur-chat-root .ur-chat__thumb:hover{opacity:1}" +
+      "#ur-chat-root .ur-chat__msg-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center;position:relative;z-index:5;pointer-events:auto}" +
+      "#ur-chat-root .ur-chat__feedback-note{font-size:.68rem;color:#4b5b70;font-weight:700;line-height:1.2;max-width:100%;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.22);border-radius:999px;padding:4px 10px;letter-spacing:.01em}" +
+      "#ur-chat-root .ur-chat__thumb{border:1px solid rgba(26,126,162,.24);background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(240,249,255,.92));cursor:pointer;font-size:1rem;line-height:1;opacity:.92;padding:6px 10px;min-width:44px;min-height:44px;border-radius:12px;pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(15,23,42,.08);transition:transform .18s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease,opacity .2s ease}" +
+      "#ur-chat-root .ur-chat__thumb:hover:not(:disabled){opacity:1;background:linear-gradient(145deg,rgba(240,249,255,.95),rgba(224,242,254,.95));border-color:rgba(26,126,162,.35);box-shadow:0 6px 14px rgba(15,23,42,.12);transform:translateY(-1px)}" +
+      "#ur-chat-root .ur-chat__thumb.ur-chat__thumb--selected{border-color:rgba(26,126,162,.55);background:linear-gradient(145deg,rgba(186,230,253,.75),rgba(125,211,252,.55));box-shadow:0 8px 16px rgba(26,126,162,.18);opacity:1}" +
+      "#ur-chat-root .ur-chat__thumb:disabled{opacity:.7;cursor:default}" +
       "#ur-chat-root .ur-chat__msg-body{white-space:pre-wrap}" +
-      "@media (prefers-color-scheme:dark){#ur-chat-root .ur-chat__panel{background:#0f172a;border-color:rgba(56,162,192,.35)}#ur-chat-root .ur-chat__wave-bg{opacity:.22}#ur-chat-root .ur-chat__head{filter:brightness(.92)}#ur-chat-root .ur-chat__foot{background:linear-gradient(180deg,rgba(15,23,42,.96) 0%,rgba(30,41,59,.92) 100%)}#ur-chat-root .ur-chat__typing{background:rgba(30,41,59,.9);color:#7dd3fc}#ur-chat-root .ur-chat__count{color:#94a3b8}#ur-chat-root .ur-chat__team-cta{background:rgba(15,23,42,.55);border-top-color:rgba(56,162,192,.22)}#ur-chat-root textarea.ur-chat__input{background:#334155;color:#f8fafc;border-color:rgba(88,209,215,.25)}#ur-chat-root .ur-chat__messages{background:linear-gradient(180deg,rgba(30,41,59,.75) 0%,rgba(15,23,42,.55) 100%),radial-gradient(circle at 20% 20%,rgba(88,209,215,.06) 0,transparent 45%)}}" +
+      "@media (prefers-color-scheme:dark){#ur-chat-root .ur-chat__panel{background:#0f172a;border-color:rgba(56,162,192,.35)}#ur-chat-root .ur-chat__wave-bg{opacity:.22}#ur-chat-root .ur-chat__head{filter:brightness(.92)}#ur-chat-root .ur-chat__foot{background:linear-gradient(180deg,rgba(15,23,42,.96) 0%,rgba(30,41,59,.92) 100%)}#ur-chat-root .ur-chat__typing{background:rgba(30,41,59,.9);color:#7dd3fc}#ur-chat-root .ur-chat__count{color:#94a3b8}#ur-chat-root .ur-chat__team-cta{background:rgba(15,23,42,.55);border-top-color:rgba(56,162,192,.22)}#ur-chat-root textarea.ur-chat__input{background:#334155;color:#f8fafc;border-color:rgba(88,209,215,.25)}#ur-chat-root .ur-chat__messages{background:linear-gradient(180deg,rgba(30,41,59,.75) 0%,rgba(15,23,42,.55) 100%),radial-gradient(circle at 20% 20%,rgba(88,209,215,.06) 0,transparent 45%)}#ur-chat-root .ur-chat__feedback-note{color:#cbd5e1;background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.28)}#ur-chat-root .ur-chat__lang-trigger{background:linear-gradient(145deg,rgba(148,163,184,.28),rgba(51,65,85,.4));border-color:rgba(148,163,184,.48);color:#e2e8f0}#ur-chat-root .ur-chat__lang-menu{background:#0f172a;border-color:rgba(125,211,252,.24);box-shadow:0 14px 38px rgba(0,0,0,.42)}#ur-chat-root .ur-chat__lang-option{color:#e2e8f0}#ur-chat-root .ur-chat__lang-option:hover{background:rgba(56,189,248,.16)}#ur-chat-root .ur-chat__lang-option.is-active{background:rgba(14,116,144,.4);color:#bae6fd}#ur-chat-root .ur-chat__thumb{background:linear-gradient(145deg,rgba(51,65,85,.96),rgba(30,41,59,.96));border-color:rgba(125,211,252,.26);box-shadow:0 3px 10px rgba(0,0,0,.28)}#ur-chat-root .ur-chat__thumb:hover:not(:disabled){background:linear-gradient(145deg,rgba(71,85,105,.96),rgba(51,65,85,.96));border-color:rgba(125,211,252,.42)}#ur-chat-root .ur-chat__thumb.ur-chat__thumb--selected{background:linear-gradient(145deg,rgba(14,116,144,.72),rgba(8,145,178,.52));border-color:rgba(125,211,252,.58)}}" +
       "@media (max-width:440px){#ur-chat-root{right:max(8px,env(safe-area-inset-right))!important;bottom:max(8px,env(safe-area-inset-bottom))!important;max-width:100vw!important;width:min(100vw - 16px,440px)!important}#ur-chat-root.ur-chat--open{width:min(100vw - 16px,440px)!important}#ur-chat-root .ur-chat__panel,#ur-chat-root.ur-chat--open .ur-chat__panel{border-radius:12px!important;height:min(580px,76dvh)!important;max-height:min(580px,76dvh)!important;min-height:min(400px,58dvh)!important}}" +
       "@media (prefers-reduced-motion:reduce){#ur-chat-root .ur-chat__fab{transition:none}#ur-chat-root .ur-chat__wave-band--back,#ur-chat-root .ur-chat__wave-band--mid,#ur-chat-root .ur-chat__wave-band--front{animation:none!important}#ur-chat-root .ur-chat__wave-bg .ur-chat__wave-svg{animation:none}#ur-chat-root .ur-chat__wave-bg{opacity:.85}}";
     document.head.appendChild(style);
@@ -152,8 +163,41 @@
       : [];
   }
 
+  function normalizeAnswerPool(a) {
+    if (Array.isArray(a)) {
+      return a
+        .map(function (x) {
+          return String(x || "").trim();
+        })
+        .filter(Boolean);
+    }
+    var one = String(a || "").trim();
+    return one ? [one] : [];
+  }
+
+  function makeKbVariant(base, recent) {
+    var pool = normalizeAnswerPool(base);
+    if (!pool.length) return null;
+    var picked = pickUniqueFromPool(pool, recent || []);
+    var wrappers = [
+      function (txt) {
+        return txt;
+      },
+      function (txt) {
+        return "Short answer: " + txt;
+      },
+      function (txt) {
+        return txt + "\n\nIf helpful, I can explain this for your business use case in 2-3 lines.";
+      },
+    ];
+    var wrappedPool = wrappers.map(function (fn) {
+      return fn(picked);
+    });
+    return pickUniqueFromPool(wrappedPool, recent || []);
+  }
+
   /** Match visitor message to site Q&A (urbanrupee-chatbot-knowledge.js). */
-  function matchKnowledgeBase(raw) {
+  function matchKnowledgeBase(raw, recent) {
     var t = String(raw || "")
       .toLowerCase()
       .replace(/['’]/g, "")
@@ -167,6 +211,7 @@
     });
     var best = null;
     var bestScore = 0;
+    var secondBestScore = 0;
     var i;
     for (i = 0; i < list.length; i++) {
       var e = list[i];
@@ -205,12 +250,17 @@
         }
       }
       if (score > bestScore) {
+        secondBestScore = bestScore;
         bestScore = score;
-        best = e.a;
+        best = e;
+      } else if (score > secondBestScore) {
+        secondBestScore = score;
       }
     }
-    if (bestScore < 5) return null;
-    return best;
+    if (!best) return null;
+    if (bestScore < 6) return null;
+    if (bestScore - secondBestScore < 2) return null;
+    return makeKbVariant(best.a, recent || []);
   }
 
   function pickUniqueFromPool(pool, recent) {
@@ -232,15 +282,18 @@
   var SS_CTX = "urbanrupee_chat_ctx";
   var SS_SET = "urbanrupee_chat_settings";
   var SS_LANG = "urbanrupee_chat_lang";
+  var SUPPORTED_LANGS = ["en", "hi"];
 
   function analytics(ev, props) {
-    var p = props || {};
     try {
-      if (window.dataLayer) window.dataLayer.push(Object.assign({ event: String(ev) }, p));
-    } catch (e1) {}
-    try {
-      if (typeof window.plausible === "function") window.plausible(String(ev), { props: p });
-    } catch (e2) {}
+      var p = props || {};
+      try {
+        if (window.dataLayer) window.dataLayer.push(Object.assign({ event: String(ev) }, p));
+      } catch (e1) {}
+      try {
+        if (typeof window.plausible === "function") window.plausible(String(ev), { props: p });
+      } catch (e2) {}
+    } catch (e0) {}
   }
 
   function readSettings() {
@@ -281,7 +334,10 @@
   function getLang() {
     try {
       var l = sessionStorage.getItem(SS_LANG);
-      return l === "hi" ? "hi" : "en";
+      if (SUPPORTED_LANGS.indexOf(l) !== -1) return l;
+      var nav = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+      if (nav.indexOf("hi") === 0) return "hi";
+      return "en";
     } catch (e) {
       return "en";
     }
@@ -289,7 +345,7 @@
 
   function setLang(l) {
     try {
-      sessionStorage.setItem(SS_LANG, l === "hi" ? "hi" : "en");
+      sessionStorage.setItem(SS_LANG, SUPPORTED_LANGS.indexOf(l) !== -1 ? l : "en");
     } catch (e) {}
   }
 
@@ -816,6 +872,7 @@
 
     var I18N_PACK = {
       en: {
+        langName: "English",
         subtitle: "Ask us anything · we reply when online",
         typingLook: "Looking that up…",
         typingPrep: "Preparing a tailored reply…",
@@ -825,6 +882,7 @@
         jump: "↓ Latest",
         offline: "You appear offline — using built-in guidance (Wikipedia may be unavailable).",
         team: "Talk to the team",
+        teamSubject: "Urbanrupee assistant — request human follow-up",
         welcome:
           "Welcome to Urbanrupee. Ask anything about our platform, payments, or how we compare — I keep replies professional and vary wording so chats stay fresh.",
         rateLimited: "Please wait a moment before sending another message.",
@@ -833,8 +891,11 @@
           "\n\nIf you need a different angle on Urbanrupee itself, ask about checkout, settlements, or Contact for a human specialist.",
         wikiDedupeHi:
           "\n\nUrbanrupee पर दूसरा कोण चाहिए तो चेकआउट, सेटलमेंट या Contact से मानव विशेषज्ञ माँगें।",
+        feedbackThanks: "Thanks for the feedback.",
+        feedbackNoted: "Thanks — we'll use this to improve.",
       },
       hi: {
+        langName: "Hindi",
         subtitle: "कुछ भी पूछें · ऑनलाइन होने पर जवाब",
         typingLook: "खोज रहा हूँ…",
         typingPrep: "अनुकूल जवाब तैयार कर रहा हूँ…",
@@ -844,6 +905,7 @@
         jump: "↓ नवीनतम",
         offline: "ऑफ़लाइन लगते हैं — अंतर्निहित मार्गदर्शन (Wikipedia उपलब्ध नहीं हो सकता)।",
         team: "टीम से बात करें",
+        teamSubject: "Urbanrupee सहायक — मानव टीम से संपर्क",
         welcome:
           "Urbanrupee में आपका स्वागत है। प्लेटफ़ॉर्म, भुगतान या बाज़ार में तुलना — कुछ भी पूछें। मैं जवाब व्यावसायिक रखता हूँ और शब्द बदलता रहता हूँ।",
         rateLimited: "कृपया थोड़ा रुककर फिर भेजें।",
@@ -852,11 +914,17 @@
           "\n\nIf you need a different angle on Urbanrupee itself, ask about checkout, settlements, or Contact for a human specialist.",
         wikiDedupeHi:
           "\n\nUrbanrupee पर दूसरा कोण चाहिए तो चेकआउट, सेटलमेंट या Contact से मानव विशेषज्ञ माँगें।",
+        feedbackThanks: "प्रतिक्रिया के लिए धन्यवाद।",
+        feedbackNoted: "नोट किया — हम इससे सुधार करेंगे।",
       },
     };
 
+    var LANG_OPTIONS = SUPPORTED_LANGS.map(function (code) {
+      return { code: code, label: (I18N_PACK[code] && I18N_PACK[code].langName) || code.toUpperCase() };
+    });
+
     function T(key) {
-      var lang = getLang() === "hi" ? "hi" : "en";
+      var lang = getLang();
       var p = I18N_PACK[lang] || I18N_PACK.en;
       return p[key] || I18N_PACK.en[key] || "";
     }
@@ -919,8 +987,11 @@
       '<span id="ur-chat-subtitle"></span>' +
       "</div>" +
       '<div class="ur-chat__head-actions">' +
-      '<button type="button" class="ur-chat__lang-btn" id="ur-lang-en" aria-pressed="true">EN</button>' +
-      '<button type="button" class="ur-chat__lang-btn" id="ur-lang-hi" aria-pressed="false">HI</button>' +
+      '<button type="button" class="ur-chat__lang-trigger" id="ur-chat-lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select preferred language">' +
+      '<span class="ur-chat__lang-trigger-label" id="ur-chat-lang-label">English</span>' +
+      '<span class="ur-chat__lang-caret" aria-hidden="true">▾</span>' +
+      "</button>" +
+      '<div class="ur-chat__lang-menu" id="ur-chat-lang-menu" role="listbox" hidden></div>' +
       "</div>" +
       '<button type="button" class="ur-chat__close" id="ur-chat-close" aria-label="Close chat">&times;</button>' +
       "</div>" +
@@ -960,8 +1031,9 @@
     var teamWrap = root.querySelector("#ur-chat-team-wrap");
     var teamLink = root.querySelector("#ur-chat-team");
     var countEl = root.querySelector("#ur-chat-count");
-    var langEn = root.querySelector("#ur-lang-en");
-    var langHi = root.querySelector("#ur-lang-hi");
+    var langTrigger = root.querySelector("#ur-chat-lang-trigger");
+    var langLabel = root.querySelector("#ur-chat-lang-label");
+    var langMenu = root.querySelector("#ur-chat-lang-menu");
     var fabLogo = root.querySelector(".ur-chat__fab-logo");
     var headLogo = root.querySelector(".ur-chat__head-logo");
     var abortCtl = null;
@@ -983,14 +1055,12 @@
     }
 
     function teamHref() {
-      var subj =
-        getLang() === "hi"
-          ? "Urbanrupee सहायक — मानव टीम से संपर्क"
-          : "Urbanrupee assistant — request human follow-up";
+      var subj = T("teamSubject") || "Urbanrupee assistant — request human follow-up";
       return "contact.html?subject=" + encodeURIComponent(subj);
     }
 
     function applyI18n() {
+      root.setAttribute("dir", "ltr");
       if (subtitleEl) subtitleEl.textContent = T("subtitle");
       if (input) {
         input.placeholder = T("placeholder");
@@ -1005,10 +1075,46 @@
       }
     }
 
-    function applyLangButtons() {
+    function setLangMenuOpen(open) {
+      if (!langMenu || !langTrigger) return;
+      langMenu.hidden = !open;
+      langTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    function renderLangOptions() {
+      if (!langMenu) return;
+      langMenu.innerHTML = "";
+      LANG_OPTIONS.forEach(function (opt) {
+        var o = document.createElement("button");
+        o.type = "button";
+        o.className = "ur-chat__lang-option";
+        o.setAttribute("role", "option");
+        o.setAttribute("data-lang", opt.code);
+        o.textContent = opt.label;
+        o.addEventListener("click", function () {
+          setLang(opt.code);
+          applyLangUi();
+          setLangMenuOpen(false);
+        });
+        langMenu.appendChild(o);
+      });
+    }
+
+    function applyLangUi() {
       var l = getLang();
-      if (langEn) langEn.setAttribute("aria-pressed", l === "en" ? "true" : "false");
-      if (langHi) langHi.setAttribute("aria-pressed", l === "hi" ? "true" : "false");
+      if (langLabel) {
+        var match = LANG_OPTIONS.find(function (opt) {
+          return opt.code === l;
+        });
+        langLabel.textContent = match ? match.label : "English";
+      }
+      if (langMenu) {
+        [].forEach.call(langMenu.querySelectorAll(".ur-chat__lang-option"), function (btn) {
+          var active = btn.getAttribute("data-lang") === l;
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+          btn.classList.toggle("is-active", active);
+        });
+      }
       applyI18n();
     }
 
@@ -1044,6 +1150,10 @@
       var host = wrap.querySelector(".ur-chat__msg-col") || wrap;
       var tools = document.createElement("div");
       tools.className = "ur-chat__msg-tools";
+      var note = document.createElement("span");
+      note.className = "ur-chat__feedback-note";
+      note.setAttribute("aria-live", "polite");
+      note.hidden = true;
       var up = document.createElement("button");
       up.type = "button";
       up.className = "ur-chat__thumb";
@@ -1055,14 +1165,34 @@
       down.setAttribute("aria-label", "Not helpful");
       down.textContent = "👎";
       var sn = String(snippet || "").slice(0, 160);
-      up.addEventListener("click", function () {
-        analytics("ur_chat_feedback", { direction: "up", snippet_len: sn.length });
-      });
-      down.addEventListener("click", function () {
-        analytics("ur_chat_feedback", { direction: "down", snippet_len: sn.length });
-      });
+      function onPick(dir) {
+        return function (e) {
+          if (tools.getAttribute("data-ur-feedback-sent") === "1") return;
+          e.preventDefault();
+          e.stopPropagation();
+          tools.setAttribute("data-ur-feedback-sent", "1");
+          analytics("ur_chat_feedback", { direction: dir, snippet_len: sn.length });
+          try {
+            window.dispatchEvent(
+              new CustomEvent("urbanrupee:chat-feedback", {
+                bubbles: true,
+                detail: { direction: dir, snippet_len: sn.length },
+              })
+            );
+          } catch (e3) {}
+          up.classList.toggle("ur-chat__thumb--selected", dir === "up");
+          down.classList.toggle("ur-chat__thumb--selected", dir === "down");
+          up.disabled = true;
+          down.disabled = true;
+          note.textContent = dir === "up" ? T("feedbackThanks") : T("feedbackNoted");
+          note.hidden = false;
+        };
+      }
+      up.addEventListener("click", onPick("up"));
+      down.addEventListener("click", onPick("down"));
       tools.appendChild(up);
       tools.appendChild(down);
+      tools.appendChild(note);
       host.appendChild(tools);
     }
 
@@ -1210,7 +1340,7 @@
       var signal = abortCtl.signal;
 
       var local = localFastReply(safe, recentBotReplies);
-      var kbReply = !local ? matchKnowledgeBase(safe) : null;
+      var kbReply = !local ? matchKnowledgeBase(safe, recentBotReplies) : null;
       typingEl.textContent = local || kbReply ? T("typingLocal") : T("typingPrep");
       setBusy(true);
 
@@ -1325,19 +1455,21 @@
       });
     }
 
-    applyLangButtons();
-    if (langEn) {
-      langEn.addEventListener("click", function () {
-        setLang("en");
-        applyLangButtons();
+    renderLangOptions();
+    applyLangUi();
+    if (langTrigger) {
+      langTrigger.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        setLangMenuOpen(langMenu ? langMenu.hidden : false);
       });
     }
-    if (langHi) {
-      langHi.addEventListener("click", function () {
-        setLang("hi");
-        applyLangButtons();
-      });
-    }
+    document.addEventListener("click", function (e) {
+      if (!langMenu || !langTrigger) return;
+      if (!langMenu.hidden && !langMenu.contains(e.target) && !langTrigger.contains(e.target)) {
+        setLangMenuOpen(false);
+      }
+    });
 
     messagesEl.addEventListener("scroll", syncJumpVisibility);
     if (jumpBtn) {
