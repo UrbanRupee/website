@@ -501,18 +501,29 @@
     <script defer src="assets/js/main.js"></script>
     <script defer src="assets/js/urbanrupee-chatbot-knowledge.js"></script>
     <script defer src="assets/js/urbanrupee-chatbot.js"></script>
-    <!-- EmailJS Integration -->
     <script defer src="https://cdn.emailjs.com/dist/email.min.js"></script>
-
     <script>
       document.addEventListener("DOMContentLoaded", function () {
-        emailjs.init("44Tdt39ksnkJBnFHg"); // ✅ Your actual EmailJS public key
-
         const form = document.getElementById("contact-form");
 
         if (!form) return;
 
-        form.addEventListener("submit", function (e) {
+        const EMAILJS_PUBLIC_KEY = "44Tdt39ksnkJBnFHg";
+        const EMAILJS_SERVICE_ID = "service_r2cx6ur";
+        const EMAILJS_TEMPLATE_ID = "template_1p842rp";
+        const canUseEmailJs = typeof window.emailjs !== "undefined";
+        if (canUseEmailJs) {
+          window.emailjs.init(EMAILJS_PUBLIC_KEY);
+        }
+
+        async function sendWithEmailJsFallback() {
+          if (!canUseEmailJs) {
+            throw new Error("Message service is temporarily unavailable. Please try again in a moment.");
+          }
+          await window.emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form);
+        }
+
+        form.addEventListener("submit", async function (e) {
           e.preventDefault();
 
           const name = document.getElementById("inputName").value.trim();
@@ -551,17 +562,51 @@
             return; // Don't send form if not valid
           }
 
-          // ✅ If all fields are valid, send using EmailJS
-          emailjs
-            .sendForm("service_r2cx6ur", "template_1p842rp", form)
-            .then(function () {
+          const submitBtn = form.querySelector('button[type="submit"]');
+          const originalBtnText = submitBtn ? submitBtn.textContent : "";
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Sending...";
+          }
+
+          try {
+            const response = await fetch("/api/contact", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ name, email, phone, subject, message }),
+            });
+
+            const payload = await response.json().catch(() => ({}));
+            if (!response.ok || !payload.ok) {
+              const serverMessage = String(payload.message || "");
+              const smtpMissing = serverMessage.includes("Contact mail server is not configured");
+              if (smtpMissing) {
+                await sendWithEmailJsFallback();
+                alert("Message sent successfully");
+                form.reset();
+                return;
+              }
+              throw new Error("Failed to send message. Please try again.");
+            }
+
+            alert("Message sent successfully");
+            form.reset();
+          } catch (error) {
+            try {
+              await sendWithEmailJsFallback();
               alert("Message sent successfully");
               form.reset();
-            })
-            .catch(function (error) {
+            } catch (fallbackError) {
               alert("Failed to send message. Please try again.");
-              console.error("EmailJS Error:", error);
-            });
+              console.error("Contact submit fallback error:", fallbackError);
+            }
+            console.error("Contact submit error:", error);
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalBtnText || "Submit Now";
+            }
+          }
         });
       });
     </script>
