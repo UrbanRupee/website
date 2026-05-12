@@ -71,12 +71,66 @@
   // =============== Header Hide Click On Body Js End =========
 
   // // ========================= Header Sticky Js Start ==============
+  /** Sections whose backdrop sits behind the transparent header — desktop contrast probe */
+  var UR_NAV_DARK_BG_SELECTOR =
+    [
+      '.feature__area.ur-features-fintech',
+      '.why-choose-modern.ur-why-choose-dark',
+      '.banner__area.ur-services-banner',
+      '.banner__area.blog-banner',
+      '.contact__page.ur-contact-page-shell'
+    ].join(',');
+
+  function urHeaderOverlapsDarkBackdrop() {
+    if (window.innerWidth < 992) return false;
+    var header = document.querySelector('.header');
+    if (!header) return false;
+    var navMenu = header.querySelector('.nav-menu');
+    var rect = navMenu && navMenu.getBoundingClientRect().height > 0
+      ? navMenu.getBoundingClientRect()
+      : header.getBoundingClientRect();
+    var x = rect.left + rect.width * 0.5;
+    var y = rect.top + Math.min(Math.max(rect.height * 0.55, 20), rect.bottom - 2);
+    /*
+     * Bounding-box check — elementsFromPoint + closest() missed service banners because hit targets
+     * can be wrapper divs (#smooth-content, etc.) whose ancestors are not the banner section.
+     */
+    var roots;
+    try {
+      roots = document.querySelectorAll(UR_NAV_DARK_BG_SELECTOR);
+    } catch (e) {
+      return false;
+    }
+    for (var i = 0; i < roots.length; i++) {
+      var br = roots[i].getBoundingClientRect();
+      if (br.width < 2 || br.height < 2) continue;
+      if (x >= br.left && x <= br.right && y >= br.top && y <= br.bottom) return true;
+    }
+    return false;
+  }
+
+  function urUpdateHeaderDarkOverlap() {
+    var header = document.querySelector('.header');
+    if (!header || window.innerWidth < 992) {
+      if (header) header.classList.remove('header--over-dark');
+      return;
+    }
+    if (header.classList.contains('fixed-header')) {
+      header.classList.remove('header--over-dark');
+      return;
+    }
+    if (urHeaderOverlapsDarkBackdrop()) header.classList.add('header--over-dark');
+    else header.classList.remove('header--over-dark');
+  }
+
   var urUpdateHeaderSticky = urThrottleRaf(function () {
-    if ($(window).scrollTop() >= 300) {
+    /* Activate pill bar sooner so links rarely sit on dark mesh without the scrolled chrome */
+    if ($(window).scrollTop() >= 130) {
       $('.header').addClass('fixed-header');
     } else {
       $('.header').removeClass('fixed-header');
     }
+    urUpdateHeaderDarkOverlap();
   });
   // // ========================= Header Sticky Js End===================
 
@@ -84,7 +138,7 @@
   var btn = $('.scroll-top');
 
   var urUpdateScrollTopBtn = urThrottleRaf(function () {
-    if ($(window).scrollTop() > 300) {
+    if ($(window).scrollTop() > 130) {
       btn.addClass('show');
     } else {
       btn.removeClass('show');
@@ -388,10 +442,15 @@
 
   // --- Desktop: hover-based open/close so menu NEVER closes while moving cursor to menu items ---
   var navDropdownCloseTimer = null;
+  var closingFromOutsideClick = false;
   function closeAllNavDropdowns() {
     $('.navbar .nav-item.dropdown .dropdown-toggle').each(function() {
       var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance(this);
-      if (dd) dd.hide();
+      if (dd) {
+        closingFromOutsideClick = true;
+        dd.hide();
+        setTimeout(function() { closingFromOutsideClick = false; }, 0);
+      }
     });
   }
   function showNavDropdown($navItem) {
@@ -426,7 +485,11 @@
     if (!$nav.find('.dropdown-toggle').is(':hover') && !$nav.find('.dropdown-menu').is(':hover')) {
       var $t = $nav.find('.dropdown-toggle').eq(0);
       var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($t[0]);
-      if (dd) dd.hide();
+      if (dd) {
+        closingFromOutsideClick = true;
+        dd.hide();
+        setTimeout(function() { closingFromOutsideClick = false; }, 0);
+      }
     }
     navDropdownCloseTimer = null;
     }, 200);
@@ -443,13 +506,16 @@
     navDropdownCloseTimer = setTimeout(function() {
       var $t = $nav.find('.dropdown-toggle').eq(0);
       var dd = typeof bootstrap !== 'undefined' && bootstrap.Dropdown && bootstrap.Dropdown.getInstance($t[0]);
-      if (dd) dd.hide();
+      if (dd) {
+        closingFromOutsideClick = true;
+        dd.hide();
+        setTimeout(function() { closingFromOutsideClick = false; }, 0);
+      }
       navDropdownCloseTimer = null;
     }, 200);
   });
 
   // Block Bootstrap from closing dropdown when we're just moving the cursor (only allow our close)
-  var closingFromOutsideClick = false;
   $(document).on('hide.bs.dropdown', function(e) {
     if (window.innerWidth <= 991) return;
     if (closingFromOutsideClick) return;
@@ -496,6 +562,16 @@
     urOnNavScrollGuard();
   }
   window.addEventListener('scroll', urOnWindowScrollCombined, { passive: true });
+  window.addEventListener(
+    'resize',
+    urThrottleRaf(function () {
+      urUpdateHeaderDarkOverlap();
+    }),
+    { passive: true }
+  );
+
+  urUpdateHeaderSticky();
+  urUpdateScrollTopBtn();
   $(document).on('hide.bs.dropdown', '.navbar .nav-item.dropdown', function(e) {
     if (window.innerWidth <= 991) return;
     if (scrollJustHappened) e.preventDefault();

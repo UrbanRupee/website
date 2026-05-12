@@ -38,7 +38,7 @@ const KB = [
       "what can you do",
       "capabilities",
     ],
-    a: "Urbanrupee provides:\n\n• Unified Dashboard for centralized payment visibility\n• Payment Orchestration to route transactions intelligently across providers\n• Custom Checkout Solutions tailored to your business needs\n• Transaction Tracking & Monitoring\n• AML Detection Tools for risk and fraud monitoring\n• Automatic Reconciliation to simplify financial operations",
+    a: "Urbanrupee provides:\n\n• Unified Dashboard for centralized payment visibility\n• Payment Orchestration to route transactions intelligently across providers\n• Custom Checkout Solutions tailored to your business needs\n• Payout Portal for beneficiaries, bulk payouts, and disbursement controls\n• Close Route Wallet for policy-bound balances and in-route transfers\n• Transaction Tracking & Monitoring\n• AML Detection Tools for risk and fraud monitoring\n• Automatic Reconciliation to simplify financial operations",
   },
   {
     k: [
@@ -62,6 +62,29 @@ const KB = [
   {
     k: ["custom checkout", "what is custom checkout", "branded checkout", "checkout tailored"],
     a: "Custom checkout enables businesses to design and control the payment experience for their customers, ensuring a seamless, branded, and optimized checkout flow.",
+  },
+  {
+    k: [
+      "payout portal",
+      "what is payout portal",
+      "urbanrupee payouts",
+      "bulk payouts",
+      "vendor payouts",
+      "disbursement portal",
+      "payout dashboard",
+    ],
+    a: "The Urbanrupee Payout Portal is a secure hub for outbound money: manage beneficiaries, run instant or scheduled bulk payouts to bank accounts or wallets, track statuses end-to-end, and use controls like roles, approvals, and exports for finance and compliance.",
+  },
+  {
+    k: [
+      "close route wallet",
+      "what is close route wallet",
+      "closed loop wallet",
+      "urbanrupee wallet",
+      "programme wallet",
+      "ring fenced wallet",
+    ],
+    a: "Urbanrupee's Close Route Wallet is a controlled wallet product for programs that need balances, transfers, and spends to stay on approved paths only—paired with policies, ledgers, and APIs so you can run loyalty, marketplace, or B2B wallet flows with clear auditability.",
   },
   {
     k: [

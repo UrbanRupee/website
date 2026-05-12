@@ -9,9 +9,7 @@
     <title>AML Detector - Urbanrupee</title>
     <link rel="shortcut icon" href="assets/images/logo/favicon.jpeg" />
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="assets/css/fontasosome.min.css" />
-    <link rel="stylesheet" href="assets/css/clash-display.css" />
-    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/fontasosome.min.css" /><link rel="stylesheet" href="assets/css/nice-select.css" />
     <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
 <link rel="stylesheet" href="assets/css/line-awesome.min.css" />
@@ -27,11 +25,7 @@
     <header class="header" id="header">
       <div class="container">
         <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand logo" href="/">
-            <img
-              src="assets/images/logo/logo.jpeg"
-              alt="Urbanrupee Logo"
-          /></a>
+          <a class="navbar-brand logo" href="/"><span class="ur-header-logo-stack"><img class="ur-header-logo ur-header-logo--float" src="assets/images/urwhite.png" alt="Urbanrupee Logo" width="210" height="89" decoding="async" /><img class="ur-header-logo ur-header-logo--pill" src="assets/images/urwhite.png" alt="" width="210" height="89" decoding="async" aria-hidden="true" /><img class="ur-header-logo ur-header-logo--menu" src="assets/images/urwhite.png" alt="" width="210" height="89" decoding="async" role="presentation" /></span></a>
           <button
             class="navbar-toggler header-button"
             type="button"
@@ -88,6 +82,11 @@
                   <li><a class="dropdown-item" href="custom-checkout.html">Custom Checkout</a></li>
                   <li><a class="dropdown-item" href="hyper-checkout.html">Hyper Checkout</a></li>
                   <li><a class="dropdown-item" href="payment-orchestration.html">Orchestration</a></li>
+
+                  <li><a class="dropdown-item" href="payout-portal.html">Payout Portal</a></li>
+
+
+                  <li><a class="dropdown-item" href="close-route-wallet.html">Close Route Wallet</a></li>
                 </ul>
               </li>
               <li class="nav-item dropdown">
@@ -195,9 +194,7 @@
             <div class="col-lg-12 text-center">
               <div class="banner__topbar justify-content-center">
                 <div class="banner__title">
-                  <h1 class="ur-services-banner__title" data-aos="fade-up" data-aos-duration="1200">
-                    AML <span>Detector</span>
-                  </h1>
+                  <h1 class="ur-services-banner__title" data-aos="fade-up" data-aos-duration="1200">AML Detector</h1>
                   <p class="ur-services-banner__lead" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
                     Advanced Anti-Money Laundering detection system powered by AI and machine learning. Protect your business from financial crimes with real-time transaction monitoring and intelligent risk assessment.
                   </p>
@@ -214,13 +211,13 @@
           <div class="ur-aml-key-features__grid" aria-hidden="true"></div>
           <div class="container ur-aml-key-features__inner">
             <!-- Key Features Section -->
-            <div class="row mb-5 g-4">
+            <div class="row mb-3 g-4">
               <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1200">
                 <div class="ur-aml-key-features__card">
-                  <div class="mb-4">
-                    <i class="fa-solid fa-shield-halved ur-aml-key-features__icon-xl" aria-hidden="true"></i>
+                  <div class="ur-aml-key-features__card-head">
+                    <i class="fa-solid fa-shield-halved ur-aml-key-features__icon-xl flex-shrink-0" aria-hidden="true"></i>
+                    <h3 class="ur-aml-key-features__title">Real-Time Transaction Monitoring</h3>
                   </div>
-                  <h3 class="ur-aml-key-features__title">Real-Time Transaction Monitoring</h3>
                   <p class="ur-aml-key-features__lead">
                     Monitor every transaction in real-time with advanced pattern recognition. Our AI-powered system detects suspicious activities, unusual patterns, and potential money laundering attempts instantly.
                   </p>
@@ -254,10 +251,10 @@
               </div>
               <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1200">
                 <div class="ur-aml-key-features__card">
-                  <div class="mb-4">
-                    <i class="fa-solid fa-brain ur-aml-key-features__icon-xl" aria-hidden="true"></i>
+                  <div class="ur-aml-key-features__card-head">
+                    <i class="fa-solid fa-brain ur-aml-key-features__icon-xl flex-shrink-0" aria-hidden="true"></i>
+                    <h3 class="ur-aml-key-features__title">AI-Powered Risk Assessment</h3>
                   </div>
-                  <h3 class="ur-aml-key-features__title">AI-Powered Risk Assessment</h3>
                   <p class="ur-aml-key-features__lead">
                     Leverage machine learning algorithms that continuously learn and adapt to new threats. Our system analyzes thousands of data points to provide accurate risk assessments and reduce false positives.
                   </p>
@@ -290,40 +287,36 @@
         <div class="container ur-aml-main-section__body">
 
           <!-- Advanced Features Section -->
-          <div class="row mb-5">
+          <div class="row mb-4">
             <div class="col-lg-12">
-              <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: 60px; border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2);" data-aos="fade-up" data-aos-duration="1200">
-                <div class="row align-items-center">
-                  <div class="col-lg-2 text-center mb-4 mb-lg-0">
-                    <i class="fa-solid fa-file-shield" style="font-size: 72px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+              <div style="background: linear-gradient(135deg, rgba(93, 224, 230, 0.1), rgba(0, 120, 166, 0.1)); padding: clamp(28px, 4vw, 40px) clamp(24px, 3.5vw, 36px); border-radius: 16px; border: 1px solid rgba(93, 224, 230, 0.2);" data-aos="fade-up" data-aos-duration="1200">
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 20px;">
+                  <i class="fa-solid fa-file-shield flex-shrink-0" style="font-size: 72px; line-height: 1; background-image: var(--ur-gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                  <h3 style="margin: 0; font-size: 32px; font-weight: 600; color: #2d3748; flex: 1 1 16rem;">Compliance & Regulatory Framework</h3>
+                </div>
+                <p style="line-height: 1.9; color: #2d3748; font-size: 17px; margin-bottom: 20px;">
+                  Stay compliant with global AML regulations including KYC verification, customer due diligence, transaction reporting, and regulatory submissions. Automated compliance workflows reduce manual effort and ensure accuracy.
+                </p>
+                <div class="row mt-4">
+                  <div class="col-md-4 mb-3">
+                    <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                      <i class="fa-solid fa-user-check" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                      <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">KYC Verification</h5>
+                      <p style="font-size: 14px; color: #4a5568; margin: 0;">Automated identity verification</p>
+                    </div>
                   </div>
-                  <div class="col-lg-10">
-                    <h3 style="margin-bottom: 25px; font-size: 32px; font-weight: 600; color: #2d3748;">Compliance & Regulatory Framework</h3>
-                    <p style="line-height: 1.9; color: #2d3748; font-size: 17px; margin-bottom: 20px;">
-                      Stay compliant with global AML regulations including KYC verification, customer due diligence, transaction reporting, and regulatory submissions. Automated compliance workflows reduce manual effort and ensure accuracy.
-                    </p>
-                    <div class="row mt-4">
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-user-check" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">KYC Verification</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Automated identity verification</p>
-                        </div>
-                      </div>
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-file-contract" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">CDD/EDD</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Customer due diligence</p>
-                        </div>
-                      </div>
-                      <div class="col-md-4 mb-3">
-                        <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
-                          <i class="fa-solid fa-file-export" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
-                          <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Regulatory Reporting</h5>
-                          <p style="font-size: 14px; color: #4a5568; margin: 0;">Automated report generation</p>
-                        </div>
-                      </div>
+                  <div class="col-md-4 mb-3">
+                    <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                      <i class="fa-solid fa-file-contract" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                      <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">CDD/EDD</h5>
+                      <p style="font-size: 14px; color: #4a5568; margin: 0;">Customer due diligence</p>
+                    </div>
+                  </div>
+                  <div class="col-md-4 mb-3">
+                    <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.6); border-radius: 12px;">
+                      <i class="fa-solid fa-file-export" style="font-size: 32px; color: #0078a6; margin-bottom: 10px;"></i>
+                      <h5 style="font-size: 18px; font-weight: 600; color: #2d3748; margin-bottom: 8px;">Regulatory Reporting</h5>
+                      <p style="font-size: 14px; color: #4a5568; margin: 0;">Automated report generation</p>
                     </div>
                   </div>
                 </div>
@@ -336,7 +329,7 @@
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1200">
               <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
-                  <i class="fa-solid fa-stopwatch" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                  <i class="fa-solid fa-stopwatch" style="font-size: 48px; background-image: var(--ur-gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
                 <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Real-Time Detection</h4>
                 <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
@@ -347,7 +340,7 @@
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">
               <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
-                  <i class="fa-solid fa-filter-circle-dollar" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                  <i class="fa-solid fa-filter-circle-dollar" style="font-size: 48px; background-image: var(--ur-gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
                 <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Low False Positives</h4>
                 <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
@@ -358,7 +351,7 @@
             <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">
               <div style="background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); height: 100%; text-align: center;">
                 <div class="mb-3">
-                  <i class="fa-solid fa-globe" style="font-size: 48px; background: linear-gradient(135deg, #5de0e6, #0078a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
+                  <i class="fa-solid fa-globe" style="font-size: 48px; background-image: var(--ur-gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;"></i>
                 </div>
                 <h4 style="margin-bottom: 15px; font-size: 22px; font-weight: 600; color: #2d3748;">Global Coverage</h4>
                 <p style="line-height: 1.7; color: #4a5568; font-size: 15px;">
@@ -372,11 +365,58 @@
     </main>
 
     <!-- Footer -->
-    <div class="footer__menu">
+    <div class="footer__menu ur-footer-crush footer__bottombar">
       <div class="container">
-        <div class="row justify-content-center text-center">
+        <div class="row ur-footer-crush__row row-cols-1 gy-4 align-items-start justify-content-lg-between justify-content-center text-lg-start text-center">
+          <div class="col-12 col-lg-3 mb-4 mb-lg-0 ur-footer-crush__brand">
+            <a class="ur-footer-crush__logo-link" href="/"
+              ><img
+                class="ur-footer-crush__logo-img"
+                src="assets/images/urwhite.png"
+                alt="Urbanrupee"
+                width="280"
+                height="118"
+                decoding="async"
+                loading="lazy"
+            /></a>
+            <p class="ur-footer-crush__tagline">Enterprise payment infrastructure for modern businesses.</p>
+                        <div class="footer__iso-logo">
+              <img class="pcidss-logo" src="assets/images/footer/dss-2.png" alt="PCI DSS Compliant" />
+
+              <span class="footer__logo-divider"></span>
+
+              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
+            </div>
+            
+            <nav class="ur-footer-crush__social" aria-label="Urbanrupee on social media">
+              <h4 class="ur-footer-crush__social-title">Follow us on!</h4>
+              <ul>
+                <li>
+                  <a href="https://www.instagram.com/urbanrupee_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                    ><i class="fa-brands fa-lg fa-instagram" aria-hidden="true"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/company/urbanrupeex/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                    ><i class="fa-brands fa-lg fa-linkedin-in" aria-hidden="true"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://x.com/urbanrupee" target="_blank" rel="noopener noreferrer" aria-label="X"
+                    ><i class="fa-brands fa-lg fa-twitter" aria-hidden="true"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/@urbanrupee.1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+                    ><i class="fa-brands fa-lg fa-youtube" aria-hidden="true"></i
+                  ></a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
           <!-- Column 1: Company -->
-          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+          <div class="col-12 col-sm-6 col-lg-3 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Company</h4>
               <ul>
@@ -391,10 +431,11 @@
           </div>
 
           <!-- Column 2: Services -->
-          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+          <div class="col-12 col-sm-6 col-lg-3 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Services</h4>
               <ul>
+                <li><a href="services.html">All Services</a></li>
                 <li><a href="payment-services.html">Payment Services</a></li>
                 <li><a href="aml-detector.html">AML Detector</a></li>
                 <li><a href="automatic-reconciliation.html">Automatic Reconciliation</a></li>
@@ -403,7 +444,7 @@
           </div>
 
           <!-- Column 3: Products -->
-          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+          <div class="col-12 col-sm-6 col-lg-3 mb-3">
             <div class="footer__menu__wrap__item">
               <h4>Products</h4>
               <ul>
@@ -411,68 +452,24 @@
                 <li><a href="custom-checkout.html">Custom Checkout</a></li>
                 <li><a href="hyper-checkout.html">Hyper Checkout</a></li>
                 <li><a href="payment-orchestration.html">Orchestration</a></li>
+
+                <li><a href="payout-portal.html">Payout Portal</a></li>
+
+
+                <li><a href="close-route-wallet.html">Close Route Wallet</a></li>
               </ul>
             </div>
           </div>
         </div>
       </div>
-    </div>
-
-    <div class="footer__bottombar">
       <div class="container">
         <div class="row">
           <div class="col-lg-12 text-center">
-            <div class="footer__iso-logo">
-              <img class="pcidss-logo" src="assets/images/footer/dss-2.webp" alt="PCI DSS Compliant" />
-
-              <span class="footer__logo-divider"></span>
-
-              <img src="assets/images/footer/isooooo.webp" alt="ISO 27001:2022 Certification" />
-            </div>
-            <div class="footer__copy mt-2">
+<div class="footer__copy mt-2">
               <span>
                 Copyright © 2025
-                <a href="/">Urbanrupee Techsolution Pvt Ltd</a>. All
-                rights reserved.
+                <a href="/"><span class="ur-brand-name">Urbanrupee</span> Techsolution Pvt Ltd</a>. All rights reserved.
               </span>
-            </div>
-            
-            <!-- Social Media Icons -->
-            <div class="footer__social text-center mt-3">
-              <ul
-                style="
-                  display: inline-flex;
-                  gap: 20px;
-                  list-style: none;
-                  padding: 0;
-                  margin: 0;
-                "
-              >
-                <li>
-                  <a
-                    href="https://www.instagram.com/urbanrupee_/"
-                    target="_blank"
-                    ><i class="fa-brands fa-instagram fa-lg"></i
-                  ></a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/company/urbanrupeex/"
-                    target="_blank"
-                    ><i class="fa-brands fa-linkedin-in fa-lg"></i
-                  ></a>
-                </li>
-                <li>
-                  <a href="https://x.com/urbanrupee" target="_blank"
-                    ><i class="fa-brands fa-twitter fa-lg"></i
-                  ></a>
-                </li>
-                <li>
-                  <a href="https://www.youtube.com/@urbanrupee.1" target="_blank"
-                    ><i class="fa-brands fa-youtube fa-lg"></i
-                  ></a>
-                </li>
-              </ul>
             </div>
           </div>
         </div>

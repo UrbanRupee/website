@@ -30,11 +30,11 @@
   /** Site logo fallback (JPEG) if dedicated chatbot PNGs fail to load */
   function fallbackLogoUrl() {
     var base = scriptSrc();
-    if (!base) return "assets/images/logo/logo.jpeg";
+    if (!base) return "assets/images/logo/logo.png";
     try {
-      return new URL("../images/logo/logo.jpeg", base).href;
+      return new URL("../images/logo/logo.png", base).href;
     } catch (e) {
-      return "assets/images/logo/logo.jpeg";
+      return "assets/images/logo/logo.png";
     }
   }
 
@@ -54,6 +54,17 @@
     return chatbotMarkUrl();
   }
 
+  /** Bubble launcher logo */
+  function chatbotLauncherLogoUrl() {
+    var base = scriptSrc();
+    if (!base) return "assets/images/onlylogo.png";
+    try {
+      return new URL("../images/onlylogo.png", base).href;
+    } catch (e) {
+      return "assets/images/onlylogo.png";
+    }
+  }
+
   function injectCriticalCss() {
     if (document.getElementById(STYLE_ID)) return;
     var style = document.createElement("style");
@@ -62,11 +73,14 @@
       "#ur-chat-root{--ur-brand-l:#58d1d7;--ur-brand-m:#38a2c0;--ur-brand-d:#1a7ea2;--ur-chat-bg:#1a7ea2;--ur-chat-panel:#fff;--ur-chat-accent:#1a7ea2;--ur-chat-accent-hover:#38a2c0;--ur-chat-text:#0f172a;--ur-chat-muted:#64748b;--ur-chat-bot-bubble:#fff;--ur-chat-user-bubble:#c8eef2;--ur-chat-radius:12px;--ur-chat-shadow:0 12px 42px rgba(26,126,162,.22);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:clamp(.875rem,2.5vw,.9rem);line-height:1.45;position:fixed!important;right:max(12px,env(safe-area-inset-right))!important;bottom:max(12px,env(safe-area-inset-bottom))!important;left:auto!important;top:auto!important;z-index:2147483646!important;width:auto;max-width:min(100vw - 16px,440px);margin:0!important;padding:0!important;display:flex!important;flex-direction:column-reverse;align-items:flex-end;gap:10px;pointer-events:none;box-sizing:border-box;opacity:1!important;visibility:visible!important}" +
       "#ur-chat-root *,#ur-chat-root *::before,#ur-chat-root *::after{box-sizing:border-box}" +
       "#ur-chat-root.ur-chat--open{pointer-events:auto;align-items:stretch!important;flex-direction:column-reverse!important;gap:0!important;width:min(100vw - 24px,440px)!important;max-width:440px!important;background:transparent!important;padding:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}" +
-      "#ur-chat-root .ur-chat__fab{pointer-events:auto;position:relative;flex-shrink:0;width:clamp(58px,16vw,68px);height:clamp(58px,16vw,68px);border:none;border-radius:50%;cursor:pointer;background:linear-gradient(135deg,#58d1d7 0%,#38a2c0 48%,#1a7ea2 100%);box-shadow:var(--ur-chat-shadow);display:flex;align-items:center;justify-content:center;padding:0;color:#fff;transition:transform .2s ease,box-shadow .2s ease}" +
-      "#ur-chat-root .ur-chat__fab:hover{transform:scale(1.04);box-shadow:0 14px 44px rgba(15,23,42,.22)}" +
+      "#ur-chat-root .ur-chat__fab{pointer-events:auto;position:relative;flex-shrink:0;width:68px;height:68px;border:none;border-radius:50%;cursor:pointer;background:#020b1a;box-shadow:0 10px 28px rgba(2,11,26,.45),0 2px 10px rgba(6,182,212,.2);display:inline-flex;align-items:center;justify-content:center;padding:0;color:#fff;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;border:1px solid rgba(6,182,212,.42)}" +
+      "#ur-chat-root .ur-chat__fab:hover{transform:translateY(-1px);box-shadow:0 14px 34px rgba(2,11,26,.55),0 4px 14px rgba(6,182,212,.32)}" +
       "#ur-chat-root .ur-chat__fab:focus-visible{outline:3px solid #38a2c0;outline-offset:2px}" +
-      "#ur-chat-root .ur-chat__fab .ur-chat__fab-icon{width:54%;height:54%;flex-shrink:0;pointer-events:none}" +
-      "#ur-chat-root .ur-chat__fab .ur-chat__fab-logo{position:absolute;inset:5px;z-index:1;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:contain;object-position:center;background:#fff;border-radius:50%;border:2px solid rgba(255,255,255,.95);box-sizing:border-box;pointer-events:none}" +
+      "#ur-chat-root .ur-chat__fab .ur-chat__fab-logo{display:block!important;width:32px;height:32px;object-fit:contain;object-position:center;flex-shrink:0;pointer-events:none}" +
+      "#ur-chat-root .ur-chat__fab .ur-chat__fab-hint{position:absolute;right:16px;bottom:calc(100% + 10px);transform:translateY(8px);opacity:0;pointer-events:none;white-space:nowrap;padding:10px 14px;border-radius:14px;background:#020b1a;border:1px solid rgba(6,182,212,.42);color:#fff;font-size:.9rem;font-weight:700;letter-spacing:.01em;line-height:1.2;text-shadow:0 0 8px rgba(6,182,212,.55),0 0 14px rgba(6,182,212,.34),0 6px 14px rgba(6,182,212,.45);box-shadow:0 10px 28px rgba(2,11,26,.45),0 2px 10px rgba(6,182,212,.2);transition:opacity .18s ease,transform .18s ease}" +
+      "#ur-chat-root .ur-chat__fab .ur-chat__fab-hint::after{content:'';position:absolute;right:18px;bottom:-7px;width:12px;height:12px;transform:rotate(45deg);background:#020b1a;border-right:1px solid rgba(6,182,212,.42);border-bottom:1px solid rgba(6,182,212,.42)}" +
+      "#ur-chat-root .ur-chat__fab:hover .ur-chat__fab-hint,#ur-chat-root .ur-chat__fab:focus-visible .ur-chat__fab-hint,#ur-chat-root .ur-chat__fab.ur-chat__fab--hint-visible .ur-chat__fab-hint{opacity:1;transform:translateY(0)}" +
+      "#ur-chat-root .ur-chat__fab .ur-chat__fab-icon{display:none!important}" +
       "#ur-chat-root .ur-chat__fab .ur-chat__fab-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}" +
       "#ur-chat-root .ur-chat__panel{pointer-events:auto;display:none;flex-direction:column;flex-shrink:0;position:relative;width:100%;height:min(620px,80dvh);max-height:min(620px,80dvh);min-height:min(480px,64dvh);margin:0;background:#f8f9fb;border-radius:12px;box-shadow:0 12px 42px rgba(26,126,162,.2),0 2px 10px rgba(0,0,0,.06);overflow:hidden;border:1px solid rgba(26,126,162,.25)}" +
       "#ur-chat-root .ur-chat__wave-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;border-radius:inherit}" +
@@ -931,6 +945,7 @@
 
     var CHAT_MARK = chatbotMarkUrl();
     var CHAT_HEADER = chatbotHeaderLogoUrl();
+    var CHAT_LAUNCHER = chatbotLauncherLogoUrl();
     var LOGO_FALLBACK = fallbackLogoUrl();
     var root = document.createElement("div");
     root.id = "ur-chat-root";
@@ -944,9 +959,9 @@
     root.style.cssText = CLOSED_ROOT_STYLE;
 
     root.innerHTML =
-      '<button type="button" class="ur-chat__fab" id="ur-chat-fab" aria-expanded="false" aria-controls="ur-chat-panel">' +
-      FAB_SVG +
-      '<img class="ur-chat__fab-logo" alt="" width="48" height="48" decoding="async" />' +
+      '<button type="button" class="ur-chat__fab ur-chat__fab--hint-visible" id="ur-chat-fab" aria-expanded="false" aria-controls="ur-chat-panel">' +
+      '<img class="ur-chat__fab-logo" alt="" width="22" height="22" decoding="async" />' +
+      '<span class="ur-chat__fab-hint" aria-hidden="true">How Can I Help You?</span>' +
       '<span class="ur-chat__fab-label">Open Urbanrupee chat</span>' +
       '<span class="ur-chat__fab-badge" id="ur-chat-badge" hidden>0</span>' +
       "</button>" +
@@ -1039,6 +1054,7 @@
     var abortCtl = null;
     var unread = 0;
     var userPinnedToBottom = true;
+    var fabHintTimer = null;
 
     function bumpUnread() {
       if (root.classList.contains("ur-chat--open")) return;
@@ -1289,6 +1305,11 @@
 
     function openChat() {
       analytics("ur_chat_open", { lang: getLang() });
+      if (fabHintTimer) {
+        window.clearTimeout(fabHintTimer);
+        fabHintTimer = null;
+      }
+      fab.classList.remove("ur-chat__fab--hint-visible");
       root.classList.add("ur-chat--open");
       root.style.cssText = OPEN_ROOT_STYLE;
       panel.hidden = false;
@@ -1430,7 +1451,7 @@
       }, 280);
     }
 
-    if (fabLogo) fabLogo.src = CHAT_MARK;
+    if (fabLogo) fabLogo.src = CHAT_LAUNCHER;
     if (headLogo) headLogo.src = CHAT_HEADER;
 
     if (fabLogo) {
@@ -1509,6 +1530,10 @@
 
     updateCount();
     appendBubble(T("welcome"), "bot");
+    fabHintTimer = window.setTimeout(function () {
+      fab.classList.remove("ur-chat__fab--hint-visible");
+      fabHintTimer = null;
+    }, 10000);
   }
 
   function start() {

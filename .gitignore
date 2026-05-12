@@ -11,3 +11,6 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Over GitHub 100MB limit — add a compressed finlex-feedback.mp4 instead, or use Git LFS for the MOV
+assets/videos/finlex-feedback.MOV
+
