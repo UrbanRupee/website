@@ -101,7 +101,7 @@ body {
   background: transparent;
 }
 
-/* Three stacked marks: float logo.png / pill urwhite (scrolled bar) / menu urwhite; box aspect matches logo.png (500×212) */
+/* Stacked marks: float urwhite / optional home float-alt urblack (mobile) / pill urwhite (scrolled) / menu urwhite; aspect matches 500×212 */
 .header .navbar-brand.logo .ur-header-logo-stack {
   position: relative;
   display: inline-block;
@@ -129,6 +129,7 @@ body {
 }
 
 .header .navbar-brand.logo .ur-header-logo--float,
+.header .navbar-brand.logo .ur-header-logo--float-alt,
 .header .navbar-brand.logo .ur-header-logo--pill {
   z-index: 0;
 }
@@ -143,7 +144,14 @@ body {
   pointer-events: none;
 }
 
-.header.fixed-header .navbar-brand.logo .ur-header-logo--float {
+/* Optional dark mobile bar mark (see max-width mobile rules below) */
+.header .navbar-brand.logo .ur-header-logo--float-alt {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.header.fixed-header .navbar-brand.logo .ur-header-logo--float,
+.header.fixed-header .navbar-brand.logo .ur-header-logo--float-alt {
   opacity: 0;
   pointer-events: none;
 }
@@ -168,25 +176,34 @@ body {
   pointer-events: auto;
 }
 
-.header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--float,
-.header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--pill,
-.header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--float,
-.header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--pill {
-  opacity: 0;
-  pointer-events: none;
-}
-
 @media (max-width: 991.98px) {
   .header .navbar-brand.logo .ur-header-logo-stack {
     width: min(calc(12.25rem * 0.75), calc((100vw - 4.5rem) * 0.75));
   }
 
   /*
+   * Top bar (not scrolled pill): hide white --float, show urblack on --float-alt so the mark
+   * stays visible on light headers (About, etc.). Must run before the “menu open” overrides
+   * in this same block.
+   */
+  .header:not(.fixed-header) .navbar-brand.logo .ur-header-logo--float {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .header:not(.fixed-header) .navbar-brand.logo .ur-header-logo--float-alt {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /*
    * Burger open: light rim on hidden float/pill layers (menu layer shows urwhite).
    */
   .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--float,
+  .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--float-alt,
   .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--pill,
   .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--float,
+  .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--float-alt,
   .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--pill {
     filter:
       drop-shadow(0 0 0.5px rgba(255, 255, 255, 0.95))
@@ -196,6 +213,24 @@ body {
     transition:
       filter 0.2s ease,
       opacity 0.2s ease;
+  }
+
+  /* After bar swap: hide float/pill when menu is open (same specificity chain as swap + source order wins) */
+  .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--float,
+  .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--float-alt,
+  .header .navbar:has(.navbar-toggler[aria-expanded="true"]) .navbar-brand.logo .ur-header-logo--pill,
+  .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--float,
+  .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--float-alt,
+  .header .navbar:has(.navbar-collapse.show) .navbar-brand.logo .ur-header-logo--pill {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* main.css hides .navbar-brand on fixed header <992px; restore so scrolled pill + logo work */
+  .header.fixed-header .navbar-brand {
+    display: inline-flex !important;
+    align-items: center;
+    margin-right: 0;
   }
 }
 
@@ -5011,6 +5046,10 @@ div[style*="rgba(93, 224, 230, 0.1)"][style*="rgba(0, 120, 166, 0.1)"] {
     border-bottom-color: rgba(15, 23, 42, 0.12) !important;
   }
 
+  .header .nav-menu .nav-item .nav-link.flip-animate span {
+    color: #0f172a !important;
+  }
+
   .header .nav-item .nav-link.show[aria-expanded="true"] {
     color: #0078a6 !important;
   }
@@ -5277,23 +5316,45 @@ button.btn.btn-primary-gradient:disabled {
   background: rgba(15, 23, 42, 0.56) !important;
 }
 
-/* Header nav text: white by default, active item glows white */
-.header .nav-menu .nav-item .nav-link,
-.header .nav-menu .nav-item .nav-link.flip-animate span,
-.header .nav-menu .nav-item .nav-link.flip-animate span:before {
-  color: #ffffff !important;
-}
+/* Desktop only: white nav on transparent / dark hero (mobile menu uses light panel below) */
+@media (min-width: 992px) {
+  /* Header nav text: white by default, active item glows white */
+  .header .nav-menu .nav-item .nav-link,
+  .header .nav-menu .nav-item .nav-link.flip-animate span,
+  .header .nav-menu .nav-item .nav-link.flip-animate span:before {
+    color: #ffffff !important;
+  }
 
-.header .nav-menu .nav-item.active .nav-link,
-.header .nav-menu .nav-item.active .nav-link.flip-animate span,
-.header .nav-menu .nav-item.active .nav-link.flip-animate span:before,
-.header .nav-menu .nav-item .nav-link.active,
-.header .nav-menu .nav-item .nav-link.active span,
-.header .nav-menu .nav-item .nav-link.active span:before {
-  color: #ffffff !important;
-  text-shadow:
-    0 0 6px rgba(255, 255, 255, 0.55),
-    0 0 14px rgba(255, 255, 255, 0.35);
+  .header .nav-menu .nav-item.active .nav-link,
+  .header .nav-menu .nav-item.active .nav-link.flip-animate span,
+  .header .nav-menu .nav-item.active .nav-link.flip-animate span:before,
+  .header .nav-menu .nav-item .nav-link.active,
+  .header .nav-menu .nav-item .nav-link.active span,
+  .header .nav-menu .nav-item .nav-link.active span:before {
+    color: #ffffff !important;
+    text-shadow:
+      0 0 6px rgba(255, 255, 255, 0.55),
+      0 0 14px rgba(255, 255, 255, 0.35);
+  }
+
+  /* Hover state: glow text only, no highlighted box */
+  .header .nav-menu .nav-item .nav-link:hover,
+  .header .nav-menu .nav-item .nav-link:focus-visible,
+  .header .nav-menu .nav-item .nav-link.dropdown-toggle.show {
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow:
+      0 0 6px rgba(255, 255, 255, 0.55),
+      0 0 14px rgba(255, 255, 255, 0.35);
+  }
+
+  .header .nav-menu .nav-item .nav-link:hover span,
+  .header .nav-menu .nav-item .nav-link:focus-visible span,
+  .header .nav-menu .nav-item .nav-link.dropdown-toggle.show span {
+    text-shadow:
+      0 0 6px rgba(255, 255, 255, 0.55),
+      0 0 14px rgba(255, 255, 255, 0.35);
+  }
 }
 
 /* Disable flip/scroll text animation in header nav buttons */
@@ -5308,25 +5369,6 @@ button.btn.btn-primary-gradient:disabled {
 
 .header .nav-menu .nav-item .nav-link.flip-animate span:before {
   content: none !important;
-}
-
-/* Hover state: glow text only, no highlighted box */
-.header .nav-menu .nav-item .nav-link:hover,
-.header .nav-menu .nav-item .nav-link:focus-visible,
-.header .nav-menu .nav-item .nav-link.dropdown-toggle.show {
-  background: transparent !important;
-  box-shadow: none !important;
-  text-shadow:
-    0 0 6px rgba(255, 255, 255, 0.55),
-    0 0 14px rgba(255, 255, 255, 0.35);
-}
-
-.header .nav-menu .nav-item .nav-link:hover span,
-.header .nav-menu .nav-item .nav-link:focus-visible span,
-.header .nav-menu .nav-item .nav-link.dropdown-toggle.show span {
-  text-shadow:
-    0 0 6px rgba(255, 255, 255, 0.55),
-    0 0 14px rgba(255, 255, 255, 0.35);
 }
 
 /* Keep dropdown item text dark on hover/focus */
