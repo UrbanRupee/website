@@ -226,12 +226,6 @@ body {
     pointer-events: none;
   }
 
-  /* main.css hides .navbar-brand on fixed header <992px; restore so scrolled pill + logo work */
-  .header.fixed-header .navbar-brand {
-    display: inline-flex !important;
-    align-items: center;
-    margin-right: 0;
-  }
 }
 
 /* Header Sign In + banner split CTAs — single pill (arrow hidden; markup unchanged) */

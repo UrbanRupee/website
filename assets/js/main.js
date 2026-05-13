@@ -124,9 +124,14 @@
   }
 
   var urUpdateHeaderSticky = urThrottleRaf(function () {
-    /* Activate pill bar sooner so links rarely sit on dark mesh without the scrolled chrome */
-    if ($(window).scrollTop() >= 130) {
-      $('.header').addClass('fixed-header');
+    /* Sticky pill bar: desktop only — on mobile the header stays in the document and scrolls away */
+    var w = window.innerWidth || document.documentElement.clientWidth;
+    if (w >= 992) {
+      if ($(window).scrollTop() >= 130) {
+        $('.header').addClass('fixed-header');
+      } else {
+        $('.header').removeClass('fixed-header');
+      }
     } else {
       $('.header').removeClass('fixed-header');
     }
@@ -565,6 +570,7 @@
   window.addEventListener(
     'resize',
     urThrottleRaf(function () {
+      urUpdateHeaderSticky();
       urUpdateHeaderDarkOverlap();
     }),
     { passive: true }
